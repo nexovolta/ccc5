@@ -2699,6 +2699,40 @@
   vertical-cut-symmetric-serif
 
 [capital-k] tag=cv36 sampler="K"
+  asymmetric-bottom-bilateral-top-serifed
+  asymmetric-bottom-bottom-right-serifed
+  asymmetric-bottom-full-serifed
+  asymmetric-bottom-serifed
+  asymmetric-bottom-serifless
+  asymmetric-bottom-top-left-and-bottom-right-serifed
+  asymmetric-bottom-top-left-and-top-right-inner-and-bottom-right-serifed
+  asymmetric-bottom-top-left-and-top-right-inner-serifed
+  asymmetric-bottom-top-left-and-top-right-middle-and-bottom-right-serifed
+  asymmetric-bottom-top-left-and-top-right-middle-serifed
+  asymmetric-bottom-top-left-serifed
+  asymmetric-bottom-top-right-inner-and-bottom-right-serifed
+  asymmetric-bottom-top-right-inner-serifed
+  asymmetric-bottom-top-right-middle-and-bottom-right-serifed
+  asymmetric-bottom-top-right-middle-serifed
+  asymmetric-bottom-top-right-outer-serifed
+  asymmetric-bottom-tri-serifed
+  asymmetric-top-bilateral-top-serifed
+  asymmetric-top-bottom-right-serifed
+  asymmetric-top-full-serifed
+  asymmetric-top-serifed
+  asymmetric-top-serifless
+  asymmetric-top-top-left-and-bottom-right-serifed
+  asymmetric-top-top-left-and-top-right-inner-and-bottom-right-serifed
+  asymmetric-top-top-left-and-top-right-inner-serifed
+  asymmetric-top-top-left-and-top-right-middle-and-bottom-right-serifed
+  asymmetric-top-top-left-and-top-right-middle-serifed
+  asymmetric-top-top-left-serifed
+  asymmetric-top-top-right-inner-and-bottom-right-serifed
+  asymmetric-top-top-right-inner-serifed
+  asymmetric-top-top-right-middle-and-bottom-right-serifed
+  asymmetric-top-top-right-middle-serifed
+  asymmetric-top-top-right-outer-serifed
+  asymmetric-top-tri-serifed
   curly-bilateral-top-serifed
   curly-bottom-right-serifed
   curly-full-serifed
@@ -4661,6 +4695,40 @@
   standard-top-right-motion-serifed
 
 [cyrl-capital-ka] tag=VXCF sampler="К"
+  asymmetric-bottom-bilateral-serifed
+  asymmetric-bottom-bilateral-top-serifed
+  asymmetric-bottom-bottom-right-serifed
+  asymmetric-bottom-serifed
+  asymmetric-bottom-serifless
+  asymmetric-bottom-top-left-and-bottom-right-serifed
+  asymmetric-bottom-top-left-and-top-right-inner-and-bottom-right-serifed
+  asymmetric-bottom-top-left-and-top-right-inner-serifed
+  asymmetric-bottom-top-left-and-top-right-middle-and-bottom-right-serifed
+  asymmetric-bottom-top-left-and-top-right-middle-serifed
+  asymmetric-bottom-top-left-serifed
+  asymmetric-bottom-top-right-inner-and-bottom-right-serifed
+  asymmetric-bottom-top-right-inner-serifed
+  asymmetric-bottom-top-right-middle-and-bottom-right-serifed
+  asymmetric-bottom-top-right-middle-serifed
+  asymmetric-bottom-top-right-outer-serifed
+  asymmetric-bottom-tri-serifed
+  asymmetric-top-bilateral-serifed
+  asymmetric-top-bilateral-top-serifed
+  asymmetric-top-bottom-right-serifed
+  asymmetric-top-serifed
+  asymmetric-top-serifless
+  asymmetric-top-top-left-and-bottom-right-serifed
+  asymmetric-top-top-left-and-top-right-inner-and-bottom-right-serifed
+  asymmetric-top-top-left-and-top-right-inner-serifed
+  asymmetric-top-top-left-and-top-right-middle-and-bottom-right-serifed
+  asymmetric-top-top-left-and-top-right-middle-serifed
+  asymmetric-top-top-left-serifed
+  asymmetric-top-top-right-inner-and-bottom-right-serifed
+  asymmetric-top-top-right-inner-serifed
+  asymmetric-top-top-right-middle-and-bottom-right-serifed
+  asymmetric-top-top-right-middle-serifed
+  asymmetric-top-top-right-outer-serifed
+  asymmetric-top-tri-serifed
   curly-bilateral-serifed
   curly-bilateral-top-serifed
   curly-bottom-right-serifed
@@ -5323,6 +5391,40 @@
   unilateral-serifed-flat-hooked
 
 [cyrl-capital-zhe] tag=VXCY sampler="Ж"
+  asymmetric-bottom
+  asymmetric-bottom-bottom-left-and-bottom-right-serifed
+  asymmetric-bottom-bottom-left-serifed
+  asymmetric-bottom-bottom-right-serifed
+  asymmetric-bottom-full-serifed
+  asymmetric-bottom-serifless
+  asymmetric-bottom-top-left-and-bottom-left-and-bottom-right-serifed
+  asymmetric-bottom-top-left-and-bottom-left-serifed
+  asymmetric-bottom-top-left-and-bottom-right-serifed
+  asymmetric-bottom-top-left-and-top-right-and-bottom-left-serifed
+  asymmetric-bottom-top-left-and-top-right-and-bottom-right-serifed
+  asymmetric-bottom-top-left-and-top-right-serifed
+  asymmetric-bottom-top-left-serifed
+  asymmetric-bottom-top-right-and-bottom-left-and-bottom-right-serifed
+  asymmetric-bottom-top-right-and-bottom-left-serifed
+  asymmetric-bottom-top-right-and-bottom-right-serifed
+  asymmetric-bottom-top-right-serifed
+  asymmetric-top
+  asymmetric-top-bottom-left-and-bottom-right-serifed
+  asymmetric-top-bottom-left-serifed
+  asymmetric-top-bottom-right-serifed
+  asymmetric-top-full-serifed
+  asymmetric-top-serifless
+  asymmetric-top-top-left-and-bottom-left-and-bottom-right-serifed
+  asymmetric-top-top-left-and-bottom-left-serifed
+  asymmetric-top-top-left-and-bottom-right-serifed
+  asymmetric-top-top-left-and-top-right-and-bottom-left-serifed
+  asymmetric-top-top-left-and-top-right-and-bottom-right-serifed
+  asymmetric-top-top-left-and-top-right-serifed
+  asymmetric-top-top-left-serifed
+  asymmetric-top-top-right-and-bottom-left-and-bottom-right-serifed
+  asymmetric-top-top-right-and-bottom-left-serifed
+  asymmetric-top-top-right-and-bottom-right-serifed
+  asymmetric-top-top-right-serifed
   curly
   curly-bottom-left-and-bottom-right-serifed
   curly-bottom-left-serifed
@@ -6486,6 +6588,40 @@
   standard-top-right-motion-serifed
 
 [cyrl-ka] tag=VXCG sampler="к"
+  asymmetric-bottom-bilateral-serifed
+  asymmetric-bottom-bilateral-top-serifed
+  asymmetric-bottom-bottom-right-serifed
+  asymmetric-bottom-serifed
+  asymmetric-bottom-serifless
+  asymmetric-bottom-top-left-and-bottom-right-serifed
+  asymmetric-bottom-top-left-and-top-right-inner-and-bottom-right-serifed
+  asymmetric-bottom-top-left-and-top-right-inner-serifed
+  asymmetric-bottom-top-left-and-top-right-middle-and-bottom-right-serifed
+  asymmetric-bottom-top-left-and-top-right-middle-serifed
+  asymmetric-bottom-top-left-serifed
+  asymmetric-bottom-top-right-inner-and-bottom-right-serifed
+  asymmetric-bottom-top-right-inner-serifed
+  asymmetric-bottom-top-right-middle-and-bottom-right-serifed
+  asymmetric-bottom-top-right-middle-serifed
+  asymmetric-bottom-top-right-outer-serifed
+  asymmetric-bottom-tri-serifed
+  asymmetric-top-bilateral-serifed
+  asymmetric-top-bilateral-top-serifed
+  asymmetric-top-bottom-right-serifed
+  asymmetric-top-serifed
+  asymmetric-top-serifless
+  asymmetric-top-top-left-and-bottom-right-serifed
+  asymmetric-top-top-left-and-top-right-inner-and-bottom-right-serifed
+  asymmetric-top-top-left-and-top-right-inner-serifed
+  asymmetric-top-top-left-and-top-right-middle-and-bottom-right-serifed
+  asymmetric-top-top-left-and-top-right-middle-serifed
+  asymmetric-top-top-left-serifed
+  asymmetric-top-top-right-inner-and-bottom-right-serifed
+  asymmetric-top-top-right-inner-serifed
+  asymmetric-top-top-right-middle-and-bottom-right-serifed
+  asymmetric-top-top-right-middle-serifed
+  asymmetric-top-top-right-outer-serifed
+  asymmetric-top-tri-serifed
   curly-bilateral-serifed
   curly-bilateral-top-serifed
   curly-bottom-right-serifed
@@ -8052,6 +8188,40 @@
   unilateral-serifed-flat-hooked
 
 [cyrl-zhe] tag=VXCZ sampler="ж"
+  asymmetric-bottom
+  asymmetric-bottom-bottom-left-and-bottom-right-serifed
+  asymmetric-bottom-bottom-left-serifed
+  asymmetric-bottom-bottom-right-serifed
+  asymmetric-bottom-full-serifed
+  asymmetric-bottom-serifless
+  asymmetric-bottom-top-left-and-bottom-left-and-bottom-right-serifed
+  asymmetric-bottom-top-left-and-bottom-left-serifed
+  asymmetric-bottom-top-left-and-bottom-right-serifed
+  asymmetric-bottom-top-left-and-top-right-and-bottom-left-serifed
+  asymmetric-bottom-top-left-and-top-right-and-bottom-right-serifed
+  asymmetric-bottom-top-left-and-top-right-serifed
+  asymmetric-bottom-top-left-serifed
+  asymmetric-bottom-top-right-and-bottom-left-and-bottom-right-serifed
+  asymmetric-bottom-top-right-and-bottom-left-serifed
+  asymmetric-bottom-top-right-and-bottom-right-serifed
+  asymmetric-bottom-top-right-serifed
+  asymmetric-top
+  asymmetric-top-bottom-left-and-bottom-right-serifed
+  asymmetric-top-bottom-left-serifed
+  asymmetric-top-bottom-right-serifed
+  asymmetric-top-full-serifed
+  asymmetric-top-serifless
+  asymmetric-top-top-left-and-bottom-left-and-bottom-right-serifed
+  asymmetric-top-top-left-and-bottom-left-serifed
+  asymmetric-top-top-left-and-bottom-right-serifed
+  asymmetric-top-top-left-and-top-right-and-bottom-left-serifed
+  asymmetric-top-top-left-and-top-right-and-bottom-right-serifed
+  asymmetric-top-top-left-and-top-right-serifed
+  asymmetric-top-top-left-serifed
+  asymmetric-top-top-right-and-bottom-left-and-bottom-right-serifed
+  asymmetric-top-top-right-and-bottom-left-serifed
+  asymmetric-top-top-right-and-bottom-right-serifed
+  asymmetric-top-top-right-serifed
   curly
   curly-bottom-left-and-bottom-right-serifed
   curly-bottom-left-serifed
@@ -9216,6 +9386,42 @@
   top-tailed-vertical-cut
 
 [k] tag=cv37 sampler="k"
+  asymmetric-bottom-bilateral-serifed
+  asymmetric-bottom-bilateral-top-serifed
+  asymmetric-bottom-bottom-right-serifed
+  asymmetric-bottom-full-serifed
+  asymmetric-bottom-serifed
+  asymmetric-bottom-serifless
+  asymmetric-bottom-top-left-and-bottom-right-serifed
+  asymmetric-bottom-top-left-and-top-right-inner-and-bottom-right-serifed
+  asymmetric-bottom-top-left-and-top-right-inner-serifed
+  asymmetric-bottom-top-left-and-top-right-middle-and-bottom-right-serifed
+  asymmetric-bottom-top-left-and-top-right-middle-serifed
+  asymmetric-bottom-top-left-serifed
+  asymmetric-bottom-top-right-inner-and-bottom-right-serifed
+  asymmetric-bottom-top-right-inner-serifed
+  asymmetric-bottom-top-right-middle-and-bottom-right-serifed
+  asymmetric-bottom-top-right-middle-serifed
+  asymmetric-bottom-top-right-outer-serifed
+  asymmetric-bottom-tri-serifed
+  asymmetric-top-bilateral-serifed
+  asymmetric-top-bilateral-top-serifed
+  asymmetric-top-bottom-right-serifed
+  asymmetric-top-full-serifed
+  asymmetric-top-serifed
+  asymmetric-top-serifless
+  asymmetric-top-top-left-and-bottom-right-serifed
+  asymmetric-top-top-left-and-top-right-inner-and-bottom-right-serifed
+  asymmetric-top-top-left-and-top-right-inner-serifed
+  asymmetric-top-top-left-and-top-right-middle-and-bottom-right-serifed
+  asymmetric-top-top-left-and-top-right-middle-serifed
+  asymmetric-top-top-left-serifed
+  asymmetric-top-top-right-inner-and-bottom-right-serifed
+  asymmetric-top-top-right-inner-serifed
+  asymmetric-top-top-right-middle-and-bottom-right-serifed
+  asymmetric-top-top-right-middle-serifed
+  asymmetric-top-top-right-outer-serifed
+  asymmetric-top-tri-serifed
   curly-bilateral-serifed
   curly-bilateral-top-serifed
   curly-bottom-right-serifed
