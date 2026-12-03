@@ -650,8 +650,8 @@ periodSize = 'blend(weight, [260, 123], [303, 133], [389, 152], [530, 172], [618
 onumZeroHeightRatio = 1
 
 essRatio = 0.96
-archDepth = 144
-smallArchDepth = 216
+archDepth = 192
+smallArchDepth = 160
 
 winMetricAscenderPad = 144
 winMetricDescenderPad = 16
@@ -1308,8 +1308,8 @@ periodSize = 'blend(weight, [260, 123], [303, 133], [389, 152], [530, 172], [618
 onumZeroHeightRatio = 1
 
 essRatio = 0.96
-archDepth = 144
-smallArchDepth = 216
+archDepth = 192
+smallArchDepth = 160
 
 winMetricAscenderPad = 144
 winMetricDescenderPad = 16
