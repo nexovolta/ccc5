@@ -9459,9 +9459,99 @@
   curly-top-right-outer-serifed
   curly-tri-serifed
   cursive-bottom-right-serifed
+  cursive-broken-bottom-right-serifed-serifed
+  cursive-broken-bottom-right-serifed-serifless
+  cursive-broken-bottom-right-serifed-top-left-serifed
+  cursive-broken-flat-tailed-serifed
+  cursive-broken-flat-tailed-serifless
+  cursive-broken-flat-tailed-top-left-serifed
+  cursive-broken-plain-serifed
+  cursive-broken-plain-serifless
+  cursive-broken-plain-top-left-serifed
+  cursive-curly-bottom-right-serifed-serifed
+  cursive-curly-bottom-right-serifed-serifless
+  cursive-curly-bottom-right-serifed-top-left-serifed
+  cursive-curly-flat-tailed-serifed
+  cursive-curly-flat-tailed-serifless
+  cursive-curly-flat-tailed-top-left-serifed
+  cursive-curly-plain-serifed
+  cursive-curly-plain-serifless
+  cursive-curly-plain-top-left-serifed
+  cursive-diagonal-tailed-plain-serifed
+  cursive-diagonal-tailed-plain-serifless
+  cursive-diagonal-tailed-plain-top-left-serifed
+  cursive-flat-broken-bottom-right-serifed-serifed
+  cursive-flat-broken-bottom-right-serifed-serifless
+  cursive-flat-broken-bottom-right-serifed-top-left-serifed
+  cursive-flat-broken-flat-tailed-serifed
+  cursive-flat-broken-flat-tailed-serifless
+  cursive-flat-broken-flat-tailed-top-left-serifed
+  cursive-flat-broken-plain-serifed
+  cursive-flat-broken-plain-serifless
+  cursive-flat-broken-plain-top-left-serifed
+  cursive-flat-curly-bottom-right-serifed-serifed
+  cursive-flat-curly-bottom-right-serifed-serifless
+  cursive-flat-curly-bottom-right-serifed-top-left-serifed
+  cursive-flat-curly-flat-tailed-serifed
+  cursive-flat-curly-flat-tailed-serifless
+  cursive-flat-curly-flat-tailed-top-left-serifed
+  cursive-flat-curly-plain-serifed
+  cursive-flat-curly-plain-serifless
+  cursive-flat-curly-plain-top-left-serifed
+  cursive-flat-diagonal-tailed-plain-serifed
+  cursive-flat-diagonal-tailed-plain-serifless
+  cursive-flat-diagonal-tailed-plain-top-left-serifed
+  cursive-flat-open-bottom-right-serifed-serifed
+  cursive-flat-open-bottom-right-serifed-serifless
+  cursive-flat-open-bottom-right-serifed-top-left-serifed
+  cursive-flat-open-flat-tailed-serifed
+  cursive-flat-open-flat-tailed-serifless
+  cursive-flat-open-flat-tailed-top-left-serifed
+  cursive-flat-open-plain-serifed
+  cursive-flat-open-plain-serifless
+  cursive-flat-open-plain-top-left-serifed
+  cursive-flat-rounded-bottom-right-serifed-serifed
+  cursive-flat-rounded-bottom-right-serifed-serifless
+  cursive-flat-rounded-bottom-right-serifed-top-left-serifed
+  cursive-flat-rounded-plain-serifed
+  cursive-flat-rounded-plain-serifless
+  cursive-flat-rounded-plain-top-left-serifed
+  cursive-flat-straight-bottom-right-serifed-serifed
+  cursive-flat-straight-bottom-right-serifed-serifless
+  cursive-flat-straight-bottom-right-serifed-top-left-serifed
+  cursive-flat-straight-flat-tailed-serifed
+  cursive-flat-straight-flat-tailed-serifless
+  cursive-flat-straight-flat-tailed-top-left-serifed
+  cursive-flat-straight-plain-serifed
+  cursive-flat-straight-plain-serifless
+  cursive-flat-straight-plain-top-left-serifed
   cursive-full-serifed
+  cursive-open-bottom-right-serifed-serifed
+  cursive-open-bottom-right-serifed-serifless
+  cursive-open-bottom-right-serifed-top-left-serifed
+  cursive-open-flat-tailed-serifed
+  cursive-open-flat-tailed-serifless
+  cursive-open-flat-tailed-top-left-serifed
+  cursive-open-plain-serifed
+  cursive-open-plain-serifless
+  cursive-open-plain-top-left-serifed
+  cursive-rounded-bottom-right-serifed-serifed
+  cursive-rounded-bottom-right-serifed-serifless
+  cursive-rounded-bottom-right-serifed-top-left-serifed
+  cursive-rounded-plain-serifed
+  cursive-rounded-plain-serifless
+  cursive-rounded-plain-top-left-serifed
   cursive-serifed
   cursive-serifless
+  cursive-straight-bottom-right-serifed-serifed
+  cursive-straight-bottom-right-serifed-serifless
+  cursive-straight-bottom-right-serifed-top-left-serifed
+  cursive-straight-flat-tailed-serifed
+  cursive-straight-flat-tailed-serifless
+  cursive-straight-flat-tailed-top-left-serifed
+  cursive-straight-plain-serifed
+  cursive-straight-plain-serifless
+  cursive-straight-plain-top-left-serifed
   cursive-top-left-and-bottom-right-serifed
   cursive-top-left-serifed
   diagonal-tailed-cursive-serifless
