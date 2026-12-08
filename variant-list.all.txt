@@ -44,6 +44,11 @@
   double-storey-hook-corner-tailed-curved-bar-rising
   double-storey-hook-corner-tailed-diagonal-bar-falling
   double-storey-hook-corner-tailed-diagonal-bar-rising
+  double-storey-hook-corner-toothed-flat
+  double-storey-hook-corner-toothed-flat-curved-bar-falling
+  double-storey-hook-corner-toothed-flat-curved-bar-rising
+  double-storey-hook-corner-toothed-flat-diagonal-bar-falling
+  double-storey-hook-corner-toothed-flat-diagonal-bar-rising
   double-storey-hook-corner-toothless-corner
   double-storey-hook-corner-toothless-corner-curved-bar-falling
   double-storey-hook-corner-toothless-corner-curved-bar-rising
@@ -84,6 +89,11 @@
   double-storey-hook-diagonal-cut-tailed-curved-bar-rising
   double-storey-hook-diagonal-cut-tailed-diagonal-bar-falling
   double-storey-hook-diagonal-cut-tailed-diagonal-bar-rising
+  double-storey-hook-diagonal-cut-toothed-flat
+  double-storey-hook-diagonal-cut-toothed-flat-curved-bar-falling
+  double-storey-hook-diagonal-cut-toothed-flat-curved-bar-rising
+  double-storey-hook-diagonal-cut-toothed-flat-diagonal-bar-falling
+  double-storey-hook-diagonal-cut-toothed-flat-diagonal-bar-rising
   double-storey-hook-diagonal-cut-toothless-corner
   double-storey-hook-diagonal-cut-toothless-corner-curved-bar-falling
   double-storey-hook-diagonal-cut-toothless-corner-curved-bar-rising
@@ -124,6 +134,11 @@
   double-storey-hook-flat-tailed-curved-bar-rising
   double-storey-hook-flat-tailed-diagonal-bar-falling
   double-storey-hook-flat-tailed-diagonal-bar-rising
+  double-storey-hook-flat-toothed-flat
+  double-storey-hook-flat-toothed-flat-curved-bar-falling
+  double-storey-hook-flat-toothed-flat-curved-bar-rising
+  double-storey-hook-flat-toothed-flat-diagonal-bar-falling
+  double-storey-hook-flat-toothed-flat-diagonal-bar-rising
   double-storey-hook-flat-toothless-corner
   double-storey-hook-flat-toothless-corner-curved-bar-falling
   double-storey-hook-flat-toothless-corner-curved-bar-rising
@@ -164,6 +179,11 @@
   double-storey-hook-inward-serifed-tailed-curved-bar-rising
   double-storey-hook-inward-serifed-tailed-diagonal-bar-falling
   double-storey-hook-inward-serifed-tailed-diagonal-bar-rising
+  double-storey-hook-inward-serifed-toothed-flat
+  double-storey-hook-inward-serifed-toothed-flat-curved-bar-falling
+  double-storey-hook-inward-serifed-toothed-flat-curved-bar-rising
+  double-storey-hook-inward-serifed-toothed-flat-diagonal-bar-falling
+  double-storey-hook-inward-serifed-toothed-flat-diagonal-bar-rising
   double-storey-hook-inward-serifed-toothless-corner
   double-storey-hook-inward-serifed-toothless-corner-curved-bar-falling
   double-storey-hook-inward-serifed-toothless-corner-curved-bar-rising
@@ -204,6 +224,11 @@
   double-storey-hook-vertical-cut-tailed-curved-bar-rising
   double-storey-hook-vertical-cut-tailed-diagonal-bar-falling
   double-storey-hook-vertical-cut-tailed-diagonal-bar-rising
+  double-storey-hook-vertical-cut-toothed-flat
+  double-storey-hook-vertical-cut-toothed-flat-curved-bar-falling
+  double-storey-hook-vertical-cut-toothed-flat-curved-bar-rising
+  double-storey-hook-vertical-cut-toothed-flat-diagonal-bar-falling
+  double-storey-hook-vertical-cut-toothed-flat-diagonal-bar-rising
   double-storey-hook-vertical-cut-toothless-corner
   double-storey-hook-vertical-cut-toothless-corner-curved-bar-falling
   double-storey-hook-vertical-cut-toothless-corner-curved-bar-rising
@@ -229,6 +254,11 @@
   double-storey-tailed-curved-bar-rising
   double-storey-tailed-diagonal-bar-falling
   double-storey-tailed-diagonal-bar-rising
+  double-storey-toothed-flat
+  double-storey-toothed-flat-curved-bar-falling
+  double-storey-toothed-flat-curved-bar-rising
+  double-storey-toothed-flat-diagonal-bar-falling
+  double-storey-toothed-flat-diagonal-bar-rising
   double-storey-toothless-corner
   double-storey-toothless-corner-curved-bar-falling
   double-storey-toothless-corner-curved-bar-rising
@@ -245,26 +275,38 @@
   single-storey-earless-corner-serifed
   single-storey-earless-corner-serifless
   single-storey-earless-corner-tailed
+  single-storey-earless-corner-toothed-flat
   single-storey-earless-rounded-bottom-cut-serifless
   single-storey-earless-rounded-serifed
   single-storey-earless-rounded-serifless
   single-storey-earless-rounded-tailed
+  single-storey-earless-rounded-toothed-flat
+  single-storey-flat-eared-serifed
+  single-storey-flat-eared-serifless
+  single-storey-flat-eared-tailed
+  single-storey-flat-eared-toothed-flat
   single-storey-flat-top-bottom-cut-serifless
   single-storey-flat-top-double-serifed
   single-storey-flat-top-serifed
   single-storey-flat-top-serifless
   single-storey-flat-top-tailed
   single-storey-flat-top-tailed-serifed
+  single-storey-flat-top-toothed-flat
+  single-storey-flat-top-toothed-flat-top-serifed
   single-storey-flat-top-top-cut-serifed
   single-storey-flat-top-top-cut-serifless
   single-storey-flat-top-top-cut-tailed
+  single-storey-flat-top-top-cut-toothed-flat
   single-storey-serifed
   single-storey-serifless
   single-storey-tailed
   single-storey-tailed-serifed
+  single-storey-toothed-flat
+  single-storey-toothed-flat-top-serifed
   single-storey-top-cut-serifed
   single-storey-top-cut-serifless
   single-storey-top-cut-tailed
+  single-storey-top-cut-toothed-flat
 
 [ampersand] tag=VXAA sampler="&"
   closed
@@ -1429,6 +1471,10 @@
   motion-serifed
   serifed
   serifless
+  toothed-flat-flat-bowl-serifed
+  toothed-flat-flat-bowl-serifless
+  toothed-flat-serifed
+  toothed-flat-serifless
   toothless-corner-flat-bowl-serifed
   toothless-corner-flat-bowl-serifless
   toothless-corner-serifed
@@ -3485,6 +3531,10 @@
   toothed-bottom-cut-motion-serifed
   toothed-bottom-cut-serifless
   toothed-bottom-right-serifed
+  toothed-flat-bilateral-motion-serifed
+  toothed-flat-serifed
+  toothed-flat-serifless
+  toothed-flat-unilateral-motion-serifed
   toothed-motion-serifed
   toothed-serifed
   toothed-serifless
@@ -6674,6 +6724,107 @@
   top-right-motion-serifed-diagonal-crossbar-falling
   top-right-motion-serifed-diagonal-crossbar-rising
 
+[cyrl-ghe] tag=VXGK sampler="гғӷӻ"
+  cursive-straight-neck-top-corner-hooked-bottom-corner-hooked
+  cursive-straight-neck-top-corner-hooked-bottom-diagonal-cut
+  cursive-straight-neck-top-corner-hooked-bottom-flat-hooked
+  cursive-straight-neck-top-corner-hooked-bottom-inward-serifed
+  cursive-straight-neck-top-corner-hooked-bottom-rounded
+  cursive-straight-neck-top-corner-hooked-bottom-serifed
+  cursive-straight-neck-top-corner-hooked-bottom-vertical-cut
+  cursive-straight-neck-top-diagonal-cut-bottom-corner-hooked
+  cursive-straight-neck-top-diagonal-cut-bottom-diagonal-cut
+  cursive-straight-neck-top-diagonal-cut-bottom-flat-hooked
+  cursive-straight-neck-top-diagonal-cut-bottom-inward-serifed
+  cursive-straight-neck-top-diagonal-cut-bottom-rounded
+  cursive-straight-neck-top-diagonal-cut-bottom-serifed
+  cursive-straight-neck-top-diagonal-cut-bottom-vertical-cut
+  cursive-straight-neck-top-flat-hooked-bottom-corner-hooked
+  cursive-straight-neck-top-flat-hooked-bottom-diagonal-cut
+  cursive-straight-neck-top-flat-hooked-bottom-flat-hooked
+  cursive-straight-neck-top-flat-hooked-bottom-inward-serifed
+  cursive-straight-neck-top-flat-hooked-bottom-rounded
+  cursive-straight-neck-top-flat-hooked-bottom-serifed
+  cursive-straight-neck-top-flat-hooked-bottom-vertical-cut
+  cursive-straight-neck-top-inward-serifed-bottom-corner-hooked
+  cursive-straight-neck-top-inward-serifed-bottom-diagonal-cut
+  cursive-straight-neck-top-inward-serifed-bottom-flat-hooked
+  cursive-straight-neck-top-inward-serifed-bottom-inward-serifed
+  cursive-straight-neck-top-inward-serifed-bottom-rounded
+  cursive-straight-neck-top-inward-serifed-bottom-serifed
+  cursive-straight-neck-top-inward-serifed-bottom-vertical-cut
+  cursive-straight-neck-top-rounded-bottom-corner-hooked
+  cursive-straight-neck-top-rounded-bottom-diagonal-cut
+  cursive-straight-neck-top-rounded-bottom-flat-hooked
+  cursive-straight-neck-top-rounded-bottom-inward-serifed
+  cursive-straight-neck-top-rounded-bottom-rounded
+  cursive-straight-neck-top-rounded-bottom-serifed
+  cursive-straight-neck-top-rounded-bottom-vertical-cut
+  cursive-straight-neck-top-serifed-bottom-corner-hooked
+  cursive-straight-neck-top-serifed-bottom-diagonal-cut
+  cursive-straight-neck-top-serifed-bottom-flat-hooked
+  cursive-straight-neck-top-serifed-bottom-inward-serifed
+  cursive-straight-neck-top-serifed-bottom-rounded
+  cursive-straight-neck-top-serifed-bottom-serifed
+  cursive-straight-neck-top-serifed-bottom-vertical-cut
+  cursive-straight-neck-top-vertical-cut-bottom-corner-hooked
+  cursive-straight-neck-top-vertical-cut-bottom-diagonal-cut
+  cursive-straight-neck-top-vertical-cut-bottom-flat-hooked
+  cursive-straight-neck-top-vertical-cut-bottom-inward-serifed
+  cursive-straight-neck-top-vertical-cut-bottom-rounded
+  cursive-straight-neck-top-vertical-cut-bottom-serifed
+  cursive-straight-neck-top-vertical-cut-bottom-vertical-cut
+  cursive-top-corner-hooked-bottom-corner-hooked
+  cursive-top-corner-hooked-bottom-diagonal-cut
+  cursive-top-corner-hooked-bottom-flat-hooked
+  cursive-top-corner-hooked-bottom-inward-serifed
+  cursive-top-corner-hooked-bottom-rounded
+  cursive-top-corner-hooked-bottom-serifed
+  cursive-top-corner-hooked-bottom-vertical-cut
+  cursive-top-diagonal-cut-bottom-corner-hooked
+  cursive-top-diagonal-cut-bottom-diagonal-cut
+  cursive-top-diagonal-cut-bottom-flat-hooked
+  cursive-top-diagonal-cut-bottom-inward-serifed
+  cursive-top-diagonal-cut-bottom-rounded
+  cursive-top-diagonal-cut-bottom-serifed
+  cursive-top-diagonal-cut-bottom-vertical-cut
+  cursive-top-flat-hooked-bottom-corner-hooked
+  cursive-top-flat-hooked-bottom-diagonal-cut
+  cursive-top-flat-hooked-bottom-flat-hooked
+  cursive-top-flat-hooked-bottom-inward-serifed
+  cursive-top-flat-hooked-bottom-rounded
+  cursive-top-flat-hooked-bottom-serifed
+  cursive-top-flat-hooked-bottom-vertical-cut
+  cursive-top-inward-serifed-bottom-corner-hooked
+  cursive-top-inward-serifed-bottom-diagonal-cut
+  cursive-top-inward-serifed-bottom-flat-hooked
+  cursive-top-inward-serifed-bottom-inward-serifed
+  cursive-top-inward-serifed-bottom-rounded
+  cursive-top-inward-serifed-bottom-serifed
+  cursive-top-inward-serifed-bottom-vertical-cut
+  cursive-top-rounded-bottom-corner-hooked
+  cursive-top-rounded-bottom-diagonal-cut
+  cursive-top-rounded-bottom-flat-hooked
+  cursive-top-rounded-bottom-inward-serifed
+  cursive-top-rounded-bottom-rounded
+  cursive-top-rounded-bottom-serifed
+  cursive-top-rounded-bottom-vertical-cut
+  cursive-top-serifed-bottom-corner-hooked
+  cursive-top-serifed-bottom-diagonal-cut
+  cursive-top-serifed-bottom-flat-hooked
+  cursive-top-serifed-bottom-inward-serifed
+  cursive-top-serifed-bottom-rounded
+  cursive-top-serifed-bottom-serifed
+  cursive-top-serifed-bottom-vertical-cut
+  cursive-top-vertical-cut-bottom-corner-hooked
+  cursive-top-vertical-cut-bottom-diagonal-cut
+  cursive-top-vertical-cut-bottom-flat-hooked
+  cursive-top-vertical-cut-bottom-inward-serifed
+  cursive-top-vertical-cut-bottom-rounded
+  cursive-top-vertical-cut-bottom-serifed
+  cursive-top-vertical-cut-bottom-vertical-cut
+  default
+
 [cyrl-i] tag=VXCE sampler="и"
   asymmetric-bilateral-motion-serifed
   asymmetric-motion-serifed
@@ -6706,6 +6857,11 @@
   cursive-toothed-bottom-cut-serifless
   cursive-toothed-bottom-cut-top-right-motion-serifed
   cursive-toothed-bottom-right-serifed
+  cursive-toothed-flat-bilateral-motion-serifed
+  cursive-toothed-flat-motion-serifed
+  cursive-toothed-flat-serifed
+  cursive-toothed-flat-serifless
+  cursive-toothed-flat-top-right-motion-serifed
   cursive-toothed-motion-serifed
   cursive-toothed-serifed
   cursive-toothed-serifless
@@ -6979,6 +7135,11 @@
   cursive-earless-rounded-straight-serifless
   cursive-earless-rounded-tailed-serifed
   cursive-earless-rounded-tailed-serifless
+  cursive-flat-eared-straight-motion-serifed
+  cursive-flat-eared-straight-serifed
+  cursive-flat-eared-straight-serifless
+  cursive-flat-eared-tailed-serifed
+  cursive-flat-eared-tailed-serifless
   cursive-flat-top-straight-motion-serifed
   cursive-flat-top-straight-serifed
   cursive-flat-top-straight-serifless
@@ -7051,6 +7212,30 @@
   cursive-toothed-bottom-cut-top-right-motion-serifed
   cursive-toothed-bottom-cut-trilateral-motion-serifed
   cursive-toothed-bottom-right-serifed
+  cursive-toothed-flat-double-arch-bilateral-motion-serifed
+  cursive-toothed-flat-double-arch-motion-serifed
+  cursive-toothed-flat-double-arch-serifed
+  cursive-toothed-flat-double-arch-serifless
+  cursive-toothed-flat-double-arch-short-stem-bilateral-motion-serifed
+  cursive-toothed-flat-double-arch-short-stem-motion-serifed
+  cursive-toothed-flat-double-arch-short-stem-serifed
+  cursive-toothed-flat-double-arch-short-stem-serifless
+  cursive-toothed-flat-double-arch-short-stem-top-right-motion-serifed
+  cursive-toothed-flat-double-arch-short-stem-trilateral-motion-serifed
+  cursive-toothed-flat-double-arch-top-right-motion-serifed
+  cursive-toothed-flat-double-arch-trilateral-motion-serifed
+  cursive-toothed-flat-single-arch-bilateral-motion-serifed
+  cursive-toothed-flat-single-arch-motion-serifed
+  cursive-toothed-flat-single-arch-serifed
+  cursive-toothed-flat-single-arch-serifless
+  cursive-toothed-flat-single-arch-short-stem-bilateral-motion-serifed
+  cursive-toothed-flat-single-arch-short-stem-motion-serifed
+  cursive-toothed-flat-single-arch-short-stem-serifed
+  cursive-toothed-flat-single-arch-short-stem-serifless
+  cursive-toothed-flat-single-arch-short-stem-top-right-motion-serifed
+  cursive-toothed-flat-single-arch-short-stem-trilateral-motion-serifed
+  cursive-toothed-flat-single-arch-top-right-motion-serifed
+  cursive-toothed-flat-single-arch-trilateral-motion-serifed
   cursive-toothed-motion-serifed
   cursive-toothed-serifed
   cursive-toothed-serifless
@@ -7061,8 +7246,44 @@
   cursive-toothed-short-stem-serifless
   cursive-toothed-short-stem-top-right-motion-serifed
   cursive-toothed-short-stem-trilateral-motion-serifed
+  cursive-toothed-single-arch-bilateral-motion-serifed
+  cursive-toothed-single-arch-bottom-cut-bilateral-motion-serifed
+  cursive-toothed-single-arch-bottom-cut-motion-serifed
+  cursive-toothed-single-arch-bottom-cut-serifless
+  cursive-toothed-single-arch-bottom-cut-short-stem-bilateral-motion-serifed
+  cursive-toothed-single-arch-bottom-cut-short-stem-motion-serifed
+  cursive-toothed-single-arch-bottom-cut-short-stem-serifless
+  cursive-toothed-single-arch-bottom-cut-short-stem-top-right-motion-serifed
+  cursive-toothed-single-arch-bottom-cut-short-stem-trilateral-motion-serifed
+  cursive-toothed-single-arch-bottom-cut-top-right-motion-serifed
+  cursive-toothed-single-arch-bottom-cut-trilateral-motion-serifed
+  cursive-toothed-single-arch-bottom-right-serifed
+  cursive-toothed-single-arch-motion-serifed
+  cursive-toothed-single-arch-serifed
+  cursive-toothed-single-arch-serifless
+  cursive-toothed-single-arch-short-stem-bilateral-motion-serifed
+  cursive-toothed-single-arch-short-stem-bottom-right-serifed
+  cursive-toothed-single-arch-short-stem-motion-serifed
+  cursive-toothed-single-arch-short-stem-serifed
+  cursive-toothed-single-arch-short-stem-serifless
+  cursive-toothed-single-arch-short-stem-top-right-motion-serifed
+  cursive-toothed-single-arch-short-stem-trilateral-motion-serifed
+  cursive-toothed-single-arch-top-right-motion-serifed
+  cursive-toothed-single-arch-trilateral-motion-serifed
   cursive-toothed-top-right-motion-serifed
   cursive-toothed-trilateral-motion-serifed
+  cursive-toothless-corner-single-arch-bilateral-motion-serifed
+  cursive-toothless-corner-single-arch-motion-serifed
+  cursive-toothless-corner-single-arch-serifed
+  cursive-toothless-corner-single-arch-serifless
+  cursive-toothless-corner-single-arch-short-stem-bilateral-motion-serifed
+  cursive-toothless-corner-single-arch-short-stem-motion-serifed
+  cursive-toothless-corner-single-arch-short-stem-serifed
+  cursive-toothless-corner-single-arch-short-stem-serifless
+  cursive-toothless-corner-single-arch-short-stem-top-right-motion-serifed
+  cursive-toothless-corner-single-arch-short-stem-trilateral-motion-serifed
+  cursive-toothless-corner-single-arch-top-right-motion-serifed
+  cursive-toothless-corner-single-arch-trilateral-motion-serifed
   cursive-toothless-rounded-single-arch-bilateral-motion-serifed
   cursive-toothless-rounded-single-arch-motion-serifed
   cursive-toothless-rounded-single-arch-serifed
@@ -7128,6 +7349,26 @@
   cursive-earless-single-arch-short-leg-tailed-serifless
   cursive-earless-single-arch-tailed-serifed
   cursive-earless-single-arch-tailed-serifless
+  cursive-flat-eared-double-arch-bottom-right-serifed
+  cursive-flat-eared-double-arch-serifed
+  cursive-flat-eared-double-arch-serifless
+  cursive-flat-eared-double-arch-short-leg-bottom-right-serifed
+  cursive-flat-eared-double-arch-short-leg-serifed
+  cursive-flat-eared-double-arch-short-leg-serifless
+  cursive-flat-eared-double-arch-short-leg-tailed-serifed
+  cursive-flat-eared-double-arch-short-leg-tailed-serifless
+  cursive-flat-eared-double-arch-tailed-serifed
+  cursive-flat-eared-double-arch-tailed-serifless
+  cursive-flat-eared-single-arch-bottom-right-serifed
+  cursive-flat-eared-single-arch-serifed
+  cursive-flat-eared-single-arch-serifless
+  cursive-flat-eared-single-arch-short-leg-bottom-right-serifed
+  cursive-flat-eared-single-arch-short-leg-serifed
+  cursive-flat-eared-single-arch-short-leg-serifless
+  cursive-flat-eared-single-arch-short-leg-tailed-serifed
+  cursive-flat-eared-single-arch-short-leg-tailed-serifless
+  cursive-flat-eared-single-arch-tailed-serifed
+  cursive-flat-eared-single-arch-tailed-serifless
   cursive-flat-top-serifed
   cursive-flat-top-serifless
   cursive-flat-top-short-leg-serifed
@@ -7209,6 +7450,11 @@
   cursive-toothed-bottom-cut-serifless
   cursive-toothed-bottom-cut-top-right-motion-serifed
   cursive-toothed-bottom-right-serifed
+  cursive-toothed-flat-bilateral-motion-serifed
+  cursive-toothed-flat-motion-serifed
+  cursive-toothed-flat-serifed
+  cursive-toothed-flat-serifless
+  cursive-toothed-flat-top-right-motion-serifed
   cursive-toothed-motion-serifed
   cursive-toothed-serifed
   cursive-toothed-serifless
@@ -7390,6 +7636,30 @@
   earless-corner-flat-bottom-serifed-open-big-top-bowl-tall
   earless-corner-flat-bottom-serifed-open-short
   earless-corner-flat-bottom-serifed-open-tall
+  earless-corner-toothed-flat-broken-falling-big-bottom-bowl-short
+  earless-corner-toothed-flat-broken-falling-big-bottom-bowl-tall
+  earless-corner-toothed-flat-broken-falling-big-top-bowl-short
+  earless-corner-toothed-flat-broken-falling-big-top-bowl-tall
+  earless-corner-toothed-flat-broken-falling-short
+  earless-corner-toothed-flat-broken-falling-tall
+  earless-corner-toothed-flat-broken-rising-big-bottom-bowl-short
+  earless-corner-toothed-flat-broken-rising-big-bottom-bowl-tall
+  earless-corner-toothed-flat-broken-rising-big-top-bowl-short
+  earless-corner-toothed-flat-broken-rising-big-top-bowl-tall
+  earless-corner-toothed-flat-broken-rising-short
+  earless-corner-toothed-flat-broken-rising-tall
+  earless-corner-toothed-flat-closed-big-bottom-bowl-short
+  earless-corner-toothed-flat-closed-big-bottom-bowl-tall
+  earless-corner-toothed-flat-closed-big-top-bowl-short
+  earless-corner-toothed-flat-closed-big-top-bowl-tall
+  earless-corner-toothed-flat-closed-short
+  earless-corner-toothed-flat-closed-tall
+  earless-corner-toothed-flat-open-big-bottom-bowl-short
+  earless-corner-toothed-flat-open-big-bottom-bowl-tall
+  earless-corner-toothed-flat-open-big-top-bowl-short
+  earless-corner-toothed-flat-open-big-top-bowl-tall
+  earless-corner-toothed-flat-open-short
+  earless-corner-toothed-flat-open-tall
   earless-corner-toothless-corner-broken-falling-big-bottom-bowl-short
   earless-corner-toothless-corner-broken-falling-big-bottom-bowl-tall
   earless-corner-toothless-corner-broken-falling-big-top-bowl-short
@@ -7486,6 +7756,30 @@
   earless-rounded-flat-bottom-serifed-open-big-top-bowl-tall
   earless-rounded-flat-bottom-serifed-open-short
   earless-rounded-flat-bottom-serifed-open-tall
+  earless-rounded-toothed-flat-broken-falling-big-bottom-bowl-short
+  earless-rounded-toothed-flat-broken-falling-big-bottom-bowl-tall
+  earless-rounded-toothed-flat-broken-falling-big-top-bowl-short
+  earless-rounded-toothed-flat-broken-falling-big-top-bowl-tall
+  earless-rounded-toothed-flat-broken-falling-short
+  earless-rounded-toothed-flat-broken-falling-tall
+  earless-rounded-toothed-flat-broken-rising-big-bottom-bowl-short
+  earless-rounded-toothed-flat-broken-rising-big-bottom-bowl-tall
+  earless-rounded-toothed-flat-broken-rising-big-top-bowl-short
+  earless-rounded-toothed-flat-broken-rising-big-top-bowl-tall
+  earless-rounded-toothed-flat-broken-rising-short
+  earless-rounded-toothed-flat-broken-rising-tall
+  earless-rounded-toothed-flat-closed-big-bottom-bowl-short
+  earless-rounded-toothed-flat-closed-big-bottom-bowl-tall
+  earless-rounded-toothed-flat-closed-big-top-bowl-short
+  earless-rounded-toothed-flat-closed-big-top-bowl-tall
+  earless-rounded-toothed-flat-closed-short
+  earless-rounded-toothed-flat-closed-tall
+  earless-rounded-toothed-flat-open-big-bottom-bowl-short
+  earless-rounded-toothed-flat-open-big-bottom-bowl-tall
+  earless-rounded-toothed-flat-open-big-top-bowl-short
+  earless-rounded-toothed-flat-open-big-top-bowl-tall
+  earless-rounded-toothed-flat-open-short
+  earless-rounded-toothed-flat-open-tall
   earless-rounded-toothless-corner-broken-falling-big-bottom-bowl-short
   earless-rounded-toothless-corner-broken-falling-big-bottom-bowl-tall
   earless-rounded-toothless-corner-broken-falling-big-top-bowl-short
@@ -7630,6 +7924,30 @@
   flat-top-serifed-flat-bottom-serifed-open-big-top-bowl-tall
   flat-top-serifed-flat-bottom-serifed-open-short
   flat-top-serifed-flat-bottom-serifed-open-tall
+  flat-top-serifed-toothed-flat-broken-falling-big-bottom-bowl-short
+  flat-top-serifed-toothed-flat-broken-falling-big-bottom-bowl-tall
+  flat-top-serifed-toothed-flat-broken-falling-big-top-bowl-short
+  flat-top-serifed-toothed-flat-broken-falling-big-top-bowl-tall
+  flat-top-serifed-toothed-flat-broken-falling-short
+  flat-top-serifed-toothed-flat-broken-falling-tall
+  flat-top-serifed-toothed-flat-broken-rising-big-bottom-bowl-short
+  flat-top-serifed-toothed-flat-broken-rising-big-bottom-bowl-tall
+  flat-top-serifed-toothed-flat-broken-rising-big-top-bowl-short
+  flat-top-serifed-toothed-flat-broken-rising-big-top-bowl-tall
+  flat-top-serifed-toothed-flat-broken-rising-short
+  flat-top-serifed-toothed-flat-broken-rising-tall
+  flat-top-serifed-toothed-flat-closed-big-bottom-bowl-short
+  flat-top-serifed-toothed-flat-closed-big-bottom-bowl-tall
+  flat-top-serifed-toothed-flat-closed-big-top-bowl-short
+  flat-top-serifed-toothed-flat-closed-big-top-bowl-tall
+  flat-top-serifed-toothed-flat-closed-short
+  flat-top-serifed-toothed-flat-closed-tall
+  flat-top-serifed-toothed-flat-open-big-bottom-bowl-short
+  flat-top-serifed-toothed-flat-open-big-bottom-bowl-tall
+  flat-top-serifed-toothed-flat-open-big-top-bowl-short
+  flat-top-serifed-toothed-flat-open-big-top-bowl-tall
+  flat-top-serifed-toothed-flat-open-short
+  flat-top-serifed-toothed-flat-open-tall
   flat-top-serifed-toothless-corner-broken-falling-big-bottom-bowl-short
   flat-top-serifed-toothless-corner-broken-falling-big-bottom-bowl-tall
   flat-top-serifed-toothless-corner-broken-falling-big-top-bowl-short
@@ -7678,6 +7996,30 @@
   flat-top-serifed-toothless-rounded-open-big-top-bowl-tall
   flat-top-serifed-toothless-rounded-open-short
   flat-top-serifed-toothless-rounded-open-tall
+  flat-top-toothed-flat-broken-falling-big-bottom-bowl-short
+  flat-top-toothed-flat-broken-falling-big-bottom-bowl-tall
+  flat-top-toothed-flat-broken-falling-big-top-bowl-short
+  flat-top-toothed-flat-broken-falling-big-top-bowl-tall
+  flat-top-toothed-flat-broken-falling-short
+  flat-top-toothed-flat-broken-falling-tall
+  flat-top-toothed-flat-broken-rising-big-bottom-bowl-short
+  flat-top-toothed-flat-broken-rising-big-bottom-bowl-tall
+  flat-top-toothed-flat-broken-rising-big-top-bowl-short
+  flat-top-toothed-flat-broken-rising-big-top-bowl-tall
+  flat-top-toothed-flat-broken-rising-short
+  flat-top-toothed-flat-broken-rising-tall
+  flat-top-toothed-flat-closed-big-bottom-bowl-short
+  flat-top-toothed-flat-closed-big-bottom-bowl-tall
+  flat-top-toothed-flat-closed-big-top-bowl-short
+  flat-top-toothed-flat-closed-big-top-bowl-tall
+  flat-top-toothed-flat-closed-short
+  flat-top-toothed-flat-closed-tall
+  flat-top-toothed-flat-open-big-bottom-bowl-short
+  flat-top-toothed-flat-open-big-bottom-bowl-tall
+  flat-top-toothed-flat-open-big-top-bowl-short
+  flat-top-toothed-flat-open-big-top-bowl-tall
+  flat-top-toothed-flat-open-short
+  flat-top-toothed-flat-open-tall
   flat-top-toothless-corner-broken-falling-big-bottom-bowl-short
   flat-top-toothless-corner-broken-falling-big-bottom-bowl-tall
   flat-top-toothless-corner-broken-falling-big-top-bowl-short
@@ -8551,6 +8893,10 @@
   toothed-flat-bowl-serifed
   toothed-flat-bowl-serifless
   toothed-flat-bowl-top-serifed
+  toothed-flat-flat-bowl-serifed
+  toothed-flat-flat-bowl-serifless
+  toothed-flat-serifed
+  toothed-flat-serifless
   toothed-serifed
   toothed-serifless
   toothed-top-serifed
@@ -8716,6 +9062,12 @@
   corner-hooked-extended-asymmetric-crossbar-at-x-height
   corner-hooked-extended-crossbar-at-half-ascender-height
   corner-hooked-extended-crossbar-at-x-height
+  corner-hooked-extended-serifed
+  corner-hooked-extended-serifed-asymmetric
+  corner-hooked-extended-serifed-asymmetric-crossbar-at-half-ascender-height
+  corner-hooked-extended-serifed-asymmetric-crossbar-at-x-height
+  corner-hooked-extended-serifed-crossbar-at-half-ascender-height
+  corner-hooked-extended-serifed-crossbar-at-x-height
   corner-hooked-serifed
   corner-hooked-serifed-asymmetric
   corner-hooked-serifed-asymmetric-crossbar-at-half-ascender-height
@@ -8758,6 +9110,12 @@
   diagonal-cut-extended-asymmetric-crossbar-at-x-height
   diagonal-cut-extended-crossbar-at-half-ascender-height
   diagonal-cut-extended-crossbar-at-x-height
+  diagonal-cut-extended-serifed
+  diagonal-cut-extended-serifed-asymmetric
+  diagonal-cut-extended-serifed-asymmetric-crossbar-at-half-ascender-height
+  diagonal-cut-extended-serifed-asymmetric-crossbar-at-x-height
+  diagonal-cut-extended-serifed-crossbar-at-half-ascender-height
+  diagonal-cut-extended-serifed-crossbar-at-x-height
   diagonal-cut-serifed
   diagonal-cut-serifed-asymmetric
   diagonal-cut-serifed-asymmetric-crossbar-at-half-ascender-height
@@ -8788,6 +9146,12 @@
   extended-asymmetric-crossbar-at-x-height
   extended-crossbar-at-half-ascender-height
   extended-crossbar-at-x-height
+  extended-serifed
+  extended-serifed-asymmetric
+  extended-serifed-asymmetric-crossbar-at-half-ascender-height
+  extended-serifed-asymmetric-crossbar-at-x-height
+  extended-serifed-crossbar-at-half-ascender-height
+  extended-serifed-crossbar-at-x-height
   flat-hooked-bottom-diagonal-cut
   flat-hooked-bottom-diagonal-cut-asymmetric
   flat-hooked-bottom-diagonal-cut-asymmetric-crossbar-at-half-ascender-height
@@ -8812,6 +9176,12 @@
   flat-hooked-extended-asymmetric-crossbar-at-x-height
   flat-hooked-extended-crossbar-at-half-ascender-height
   flat-hooked-extended-crossbar-at-x-height
+  flat-hooked-extended-serifed
+  flat-hooked-extended-serifed-asymmetric
+  flat-hooked-extended-serifed-asymmetric-crossbar-at-half-ascender-height
+  flat-hooked-extended-serifed-asymmetric-crossbar-at-x-height
+  flat-hooked-extended-serifed-crossbar-at-half-ascender-height
+  flat-hooked-extended-serifed-crossbar-at-x-height
   flat-hooked-serifed
   flat-hooked-serifed-asymmetric
   flat-hooked-serifed-asymmetric-crossbar-at-half-ascender-height
@@ -8854,6 +9224,12 @@
   narrow-extended-asymmetric-crossbar-at-x-height
   narrow-extended-crossbar-at-half-ascender-height
   narrow-extended-crossbar-at-x-height
+  narrow-extended-serifed
+  narrow-extended-serifed-asymmetric
+  narrow-extended-serifed-asymmetric-crossbar-at-half-ascender-height
+  narrow-extended-serifed-asymmetric-crossbar-at-x-height
+  narrow-extended-serifed-crossbar-at-half-ascender-height
+  narrow-extended-serifed-crossbar-at-x-height
   narrow-serifed
   narrow-serifed-asymmetric
   narrow-serifed-asymmetric-crossbar-at-half-ascender-height
@@ -8914,6 +9290,12 @@
   vertical-cut-extended-asymmetric-crossbar-at-x-height
   vertical-cut-extended-crossbar-at-half-ascender-height
   vertical-cut-extended-crossbar-at-x-height
+  vertical-cut-extended-serifed
+  vertical-cut-extended-serifed-asymmetric
+  vertical-cut-extended-serifed-asymmetric-crossbar-at-half-ascender-height
+  vertical-cut-extended-serifed-asymmetric-crossbar-at-x-height
+  vertical-cut-extended-serifed-crossbar-at-half-ascender-height
+  vertical-cut-extended-serifed-crossbar-at-x-height
   vertical-cut-serifed
   vertical-cut-serifed-asymmetric
   vertical-cut-serifed-asymmetric-crossbar-at-half-ascender-height
@@ -9166,11 +9548,13 @@
   single-storey-corner-hooked-earless-rounded
   single-storey-corner-hooked-flat-bowl-earless-corner
   single-storey-corner-hooked-flat-bowl-earless-rounded
+  single-storey-corner-hooked-flat-bowl-flat-eared
   single-storey-corner-hooked-flat-bowl-flat-top-serifed
   single-storey-corner-hooked-flat-bowl-flat-top-serifless
   single-storey-corner-hooked-flat-bowl-serifed
   single-storey-corner-hooked-flat-bowl-serifless
   single-storey-corner-hooked-flat-bowl-top-cut
+  single-storey-corner-hooked-flat-eared
   single-storey-corner-hooked-flat-top-serifed
   single-storey-corner-hooked-flat-top-serifless
   single-storey-corner-hooked-serifed
@@ -9180,11 +9564,13 @@
   single-storey-diagonal-cut-earless-rounded
   single-storey-diagonal-cut-flat-bowl-earless-corner
   single-storey-diagonal-cut-flat-bowl-earless-rounded
+  single-storey-diagonal-cut-flat-bowl-flat-eared
   single-storey-diagonal-cut-flat-bowl-flat-top-serifed
   single-storey-diagonal-cut-flat-bowl-flat-top-serifless
   single-storey-diagonal-cut-flat-bowl-serifed
   single-storey-diagonal-cut-flat-bowl-serifless
   single-storey-diagonal-cut-flat-bowl-top-cut
+  single-storey-diagonal-cut-flat-eared
   single-storey-diagonal-cut-flat-top-serifed
   single-storey-diagonal-cut-flat-top-serifless
   single-storey-diagonal-cut-serifed
@@ -9194,20 +9580,24 @@
   single-storey-earless-rounded
   single-storey-flat-bowl-earless-corner
   single-storey-flat-bowl-earless-rounded
+  single-storey-flat-bowl-flat-eared
   single-storey-flat-bowl-flat-top-serifed
   single-storey-flat-bowl-flat-top-serifless
   single-storey-flat-bowl-serifed
   single-storey-flat-bowl-serifless
   single-storey-flat-bowl-top-cut
+  single-storey-flat-eared
   single-storey-flat-hooked-earless-corner
   single-storey-flat-hooked-earless-rounded
   single-storey-flat-hooked-flat-bowl-earless-corner
   single-storey-flat-hooked-flat-bowl-earless-rounded
+  single-storey-flat-hooked-flat-bowl-flat-eared
   single-storey-flat-hooked-flat-bowl-flat-top-serifed
   single-storey-flat-hooked-flat-bowl-flat-top-serifless
   single-storey-flat-hooked-flat-bowl-serifed
   single-storey-flat-hooked-flat-bowl-serifless
   single-storey-flat-hooked-flat-bowl-top-cut
+  single-storey-flat-hooked-flat-eared
   single-storey-flat-hooked-flat-top-serifed
   single-storey-flat-hooked-flat-top-serifless
   single-storey-flat-hooked-serifed
@@ -9222,11 +9612,13 @@
   single-storey-vertical-cut-earless-rounded
   single-storey-vertical-cut-flat-bowl-earless-corner
   single-storey-vertical-cut-flat-bowl-earless-rounded
+  single-storey-vertical-cut-flat-bowl-flat-eared
   single-storey-vertical-cut-flat-bowl-flat-top-serifed
   single-storey-vertical-cut-flat-bowl-flat-top-serifless
   single-storey-vertical-cut-flat-bowl-serifed
   single-storey-vertical-cut-flat-bowl-serifless
   single-storey-vertical-cut-flat-bowl-top-cut
+  single-storey-vertical-cut-flat-eared
   single-storey-vertical-cut-flat-top-serifed
   single-storey-vertical-cut-flat-top-serifless
   single-storey-vertical-cut-serifed
@@ -10036,6 +10428,10 @@
 [long-s] tag=cv44 sampler="ſ"
   bent-hook-bottom-serifed
   bent-hook-descending
+  bent-hook-descending-bottom-serifed
+  bent-hook-descending-double-serifed
+  bent-hook-descending-double-serifed-half-ascender
+  bent-hook-descending-double-serifed-xh
   bent-hook-descending-middle-serifed
   bent-hook-descending-middle-serifed-half-ascender
   bent-hook-descending-middle-serifed-xh
@@ -10056,6 +10452,10 @@
   bent-hook-tailed-middle-serifed-xh
   corner-hooked-bottom-serifed
   corner-hooked-descending
+  corner-hooked-descending-bottom-serifed
+  corner-hooked-descending-double-serifed
+  corner-hooked-descending-double-serifed-half-ascender
+  corner-hooked-descending-double-serifed-xh
   corner-hooked-descending-middle-serifed
   corner-hooked-descending-middle-serifed-half-ascender
   corner-hooked-descending-middle-serifed-xh
@@ -10076,6 +10476,10 @@
   corner-hooked-tailed-middle-serifed-xh
   diagonal-cut-bottom-serifed
   diagonal-cut-descending
+  diagonal-cut-descending-bottom-serifed
+  diagonal-cut-descending-double-serifed
+  diagonal-cut-descending-double-serifed-half-ascender
+  diagonal-cut-descending-double-serifed-xh
   diagonal-cut-descending-middle-serifed
   diagonal-cut-descending-middle-serifed-half-ascender
   diagonal-cut-descending-middle-serifed-xh
@@ -10096,6 +10500,10 @@
   diagonal-cut-tailed-middle-serifed-xh
   flat-hooked-bottom-serifed
   flat-hooked-descending
+  flat-hooked-descending-bottom-serifed
+  flat-hooked-descending-double-serifed
+  flat-hooked-descending-double-serifed-half-ascender
+  flat-hooked-descending-double-serifed-xh
   flat-hooked-descending-middle-serifed
   flat-hooked-descending-middle-serifed-half-ascender
   flat-hooked-descending-middle-serifed-xh
@@ -10116,6 +10524,10 @@
   flat-hooked-tailed-middle-serifed-xh
   vertical-cut-bottom-serifed
   vertical-cut-descending
+  vertical-cut-descending-bottom-serifed
+  vertical-cut-descending-double-serifed
+  vertical-cut-descending-double-serifed-half-ascender
+  vertical-cut-descending-double-serifed-xh
   vertical-cut-descending-middle-serifed
   vertical-cut-descending-middle-serifed-half-ascender
   vertical-cut-descending-middle-serifed-xh
@@ -10285,6 +10697,10 @@
 
 [lower-eszet] tag=cv23 sampler="ß"
   longs-s-lig-bottom-serifed
+  longs-s-lig-descending-bottom-serifed
+  longs-s-lig-descending-dual-serifed
+  longs-s-lig-descending-dual-serifed-half-ascender
+  longs-s-lig-descending-dual-serifed-xh
   longs-s-lig-descending-middle-serifed
   longs-s-lig-descending-middle-serifed-half-ascender
   longs-s-lig-descending-middle-serifed-xh
@@ -10305,6 +10721,10 @@
   longs-s-lig-tailed-middle-serifed-xh
   longs-s-lig-tailed-serifless
   sulzbacher-bottom-serifed
+  sulzbacher-descending-bottom-serifed
+  sulzbacher-descending-dual-serifed
+  sulzbacher-descending-dual-serifed-half-ascender
+  sulzbacher-descending-dual-serifed-xh
   sulzbacher-descending-middle-serifed
   sulzbacher-descending-middle-serifed-half-ascender
   sulzbacher-descending-middle-serifed-xh
@@ -10326,6 +10746,8 @@
   sulzbacher-tailed-serifless
   traditional-bottom-serifed
   traditional-corner-hooked-bottom-serifed
+  traditional-corner-hooked-descending-bottom-serifed
+  traditional-corner-hooked-descending-dual-serifed
   traditional-corner-hooked-descending-middle-serifed
   traditional-corner-hooked-descending-serifless
   traditional-corner-hooked-diagonal-tailed-middle-serifed
@@ -10335,9 +10757,13 @@
   traditional-corner-hooked-serifless
   traditional-corner-hooked-tailed-middle-serifed
   traditional-corner-hooked-tailed-serifless
+  traditional-descending-bottom-serifed
+  traditional-descending-dual-serifed
   traditional-descending-middle-serifed
   traditional-descending-serifless
   traditional-diagonal-cut-bottom-serifed
+  traditional-diagonal-cut-descending-bottom-serifed
+  traditional-diagonal-cut-descending-dual-serifed
   traditional-diagonal-cut-descending-middle-serifed
   traditional-diagonal-cut-descending-serifless
   traditional-diagonal-cut-diagonal-tailed-middle-serifed
@@ -10351,6 +10777,8 @@
   traditional-diagonal-tailed-serifless
   traditional-dual-serifed
   traditional-flat-hooked-bottom-serifed
+  traditional-flat-hooked-descending-bottom-serifed
+  traditional-flat-hooked-descending-dual-serifed
   traditional-flat-hooked-descending-middle-serifed
   traditional-flat-hooked-descending-serifless
   traditional-flat-hooked-diagonal-tailed-middle-serifed
@@ -10365,6 +10793,8 @@
   traditional-tailed-middle-serifed
   traditional-tailed-serifless
   traditional-vertical-cut-bottom-serifed
+  traditional-vertical-cut-descending-bottom-serifed
+  traditional-vertical-cut-descending-dual-serifed
   traditional-vertical-cut-descending-middle-serifed
   traditional-vertical-cut-descending-serifless
   traditional-vertical-cut-diagonal-tailed-middle-serifed
@@ -10380,6 +10810,8 @@
   earless-corner-serifless
   earless-rounded-serifed
   earless-rounded-serifless
+  flat-eared-serifed
+  flat-eared-serifless
   flat-top-motion-serifed
   flat-top-serifed
   flat-top-serifless
@@ -10852,6 +11284,9 @@
   tailed-serifed
   tailed-serifless
   toothed-bottom-right-serifed
+  toothed-flat-motion-serifed
+  toothed-flat-serifed
+  toothed-flat-serifless
   toothed-motion-serifed
   toothed-serifed
   toothed-serifless
@@ -11135,6 +11570,26 @@
   earless-rounded-single-arch-short-leg-tailed-serifless
   earless-rounded-single-arch-tailed-serifed
   earless-rounded-single-arch-tailed-serifless
+  flat-eared-double-arch-bottom-right-serifed
+  flat-eared-double-arch-serifed
+  flat-eared-double-arch-serifless
+  flat-eared-double-arch-short-leg-bottom-right-serifed
+  flat-eared-double-arch-short-leg-serifed
+  flat-eared-double-arch-short-leg-serifless
+  flat-eared-double-arch-short-leg-tailed-serifed
+  flat-eared-double-arch-short-leg-tailed-serifless
+  flat-eared-double-arch-tailed-serifed
+  flat-eared-double-arch-tailed-serifless
+  flat-eared-single-arch-bottom-right-serifed
+  flat-eared-single-arch-serifed
+  flat-eared-single-arch-serifless
+  flat-eared-single-arch-short-leg-bottom-right-serifed
+  flat-eared-single-arch-short-leg-serifed
+  flat-eared-single-arch-short-leg-serifless
+  flat-eared-single-arch-short-leg-tailed-serifed
+  flat-eared-single-arch-short-leg-tailed-serifless
+  flat-eared-single-arch-tailed-serifed
+  flat-eared-single-arch-tailed-serifless
   flat-top-serifed
   flat-top-serifless
   flat-top-short-leg-serifed
@@ -11220,6 +11675,11 @@
   earless-rounded-straight-serifless
   earless-rounded-tailed-serifed
   earless-rounded-tailed-serifless
+  flat-eared-straight-motion-serifed
+  flat-eared-straight-serifed
+  flat-eared-straight-serifless
+  flat-eared-tailed-serifed
+  flat-eared-tailed-serifless
   flat-top-straight-motion-serifed
   flat-top-straight-serifed
   flat-top-straight-serifless
@@ -11311,6 +11771,10 @@
   earless-rounded-flat-bowl-serifless
   earless-rounded-serifed
   earless-rounded-serifless
+  flat-eared-flat-bowl-serifed
+  flat-eared-flat-bowl-serifless
+  flat-eared-serifed
+  flat-eared-serifless
   flat-top-flat-bowl-motion-serifed
   flat-top-flat-bowl-serifed
   flat-top-flat-bowl-serifless
@@ -11420,6 +11884,16 @@
   flat-bowl-straight-serifless
   flat-bowl-tailed-motion-serifed
   flat-bowl-tailed-serifless
+  flat-eared-diagonal-tailed-serifless
+  flat-eared-flat-bowl-diagonal-tailed-serifless
+  flat-eared-flat-bowl-straight-motion-serifed
+  flat-eared-flat-bowl-straight-serifed
+  flat-eared-flat-bowl-straight-serifless
+  flat-eared-flat-bowl-tailed-serifless
+  flat-eared-straight-motion-serifed
+  flat-eared-straight-serifed
+  flat-eared-straight-serifless
+  flat-eared-tailed-serifless
   flat-top-diagonal-tailed-motion-serifed
   flat-top-diagonal-tailed-serifless
   flat-top-flat-bowl-diagonal-tailed-motion-serifed
@@ -11531,6 +12005,12 @@
   earless-rounded-serifless
   earless-rounded-vertical-cut-serifed
   earless-rounded-vertical-cut-serifless
+  flat-eared-base-serifed
+  flat-eared-diagonal-cut-base-serifed
+  flat-eared-diagonal-cut-serifless
+  flat-eared-serifless
+  flat-eared-vertical-cut-base-serifed
+  flat-eared-vertical-cut-serifless
   flat-tailed-base-serifed
   flat-tailed-compact-base-serifed
   flat-tailed-compact-serifed
@@ -12104,6 +12584,9 @@
   toothed-bottom-cut-motion-serifed
   toothed-bottom-cut-serifless
   toothed-bottom-right-serifed
+  toothed-flat-motion-serifed
+  toothed-flat-serifed
+  toothed-flat-serifless
   toothed-motion-serifed
   toothed-serifed
   toothed-serifless
