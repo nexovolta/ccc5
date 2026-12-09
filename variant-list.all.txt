@@ -6602,9 +6602,15 @@
   curly-motion-serifed
   curly-serifed
   curly-serifless
+  curly-tailed-motion-serifed
+  curly-tailed-serifed
+  curly-tailed-serifless
   square-motion-serifed
   square-serifed
   square-serifless
+  square-tailed-motion-serifed
+  square-tailed-serifed
+  square-tailed-serifless
   standard-motion-serifed
   standard-serifed
   standard-serifless
@@ -6614,6 +6620,9 @@
   triangular-motion-serifed
   triangular-serifed
   triangular-serifless
+  triangular-tailed-motion-serifed
+  triangular-tailed-serifed
+  triangular-tailed-serifless
 
 [cyrl-em] tag=VXCA sampler="м"
   almost-flat-bottom-motion-serifed
