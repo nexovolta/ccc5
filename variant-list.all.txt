@@ -3615,6 +3615,46 @@
   rounded-vertical-sides-serifed
   rounded-vertical-sides-serifless
   rounded-vertical-sides-top-right-motion-serifed
+  square-bottom-almost-flat-top-bilateral-motion-serifed
+  square-bottom-almost-flat-top-motion-serifed
+  square-bottom-almost-flat-top-serifed
+  square-bottom-almost-flat-top-serifless
+  square-bottom-almost-flat-top-top-right-motion-serifed
+  square-bottom-bilateral-motion-serifed
+  square-bottom-curly-almost-flat-top-bilateral-motion-serifed
+  square-bottom-curly-almost-flat-top-motion-serifed
+  square-bottom-curly-almost-flat-top-serifed
+  square-bottom-curly-almost-flat-top-serifless
+  square-bottom-curly-almost-flat-top-top-right-motion-serifed
+  square-bottom-curly-bilateral-motion-serifed
+  square-bottom-curly-flat-top-bilateral-motion-serifed
+  square-bottom-curly-flat-top-motion-serifed
+  square-bottom-curly-flat-top-serifed
+  square-bottom-curly-flat-top-serifless
+  square-bottom-curly-flat-top-top-right-motion-serifed
+  square-bottom-curly-motion-serifed
+  square-bottom-curly-serifed
+  square-bottom-curly-serifless
+  square-bottom-curly-short-stem-bilateral-motion-serifed
+  square-bottom-curly-short-stem-motion-serifed
+  square-bottom-curly-short-stem-serifed
+  square-bottom-curly-short-stem-serifless
+  square-bottom-curly-short-stem-top-right-motion-serifed
+  square-bottom-curly-top-right-motion-serifed
+  square-bottom-flat-top-bilateral-motion-serifed
+  square-bottom-flat-top-motion-serifed
+  square-bottom-flat-top-serifed
+  square-bottom-flat-top-serifless
+  square-bottom-flat-top-top-right-motion-serifed
+  square-bottom-motion-serifed
+  square-bottom-serifed
+  square-bottom-serifless
+  square-bottom-short-stem-bilateral-motion-serifed
+  square-bottom-short-stem-motion-serifed
+  square-bottom-short-stem-serifed
+  square-bottom-short-stem-serifless
+  square-bottom-short-stem-top-right-motion-serifed
+  square-bottom-top-right-motion-serifed
   square-top-almost-flat-top-bilateral-motion-serifed
   square-top-almost-flat-top-motion-serifed
   square-top-almost-flat-top-serifed
@@ -12326,6 +12366,54 @@
   curly-serifed-crossbar
   curly-serifless
   curly-serifless-crossbar
+  diagonal-top-bend-base-serifed
+  diagonal-top-bend-base-serifed-crossbar
+  diagonal-top-bend-full-serifed
+  diagonal-top-bend-full-serifed-crossbar
+  diagonal-top-bend-serifed
+  diagonal-top-bend-serifed-crossbar
+  diagonal-top-bend-serifless
+  diagonal-top-bend-serifless-crossbar
+  diagonal-top-curly-base-serifed
+  diagonal-top-curly-base-serifed-crossbar
+  diagonal-top-curly-full-serifed
+  diagonal-top-curly-full-serifed-crossbar
+  diagonal-top-curly-serifed
+  diagonal-top-curly-serifed-crossbar
+  diagonal-top-curly-serifless
+  diagonal-top-curly-serifless-crossbar
+  diagonal-top-square-base-serifed
+  diagonal-top-square-base-serifed-crossbar
+  diagonal-top-square-full-serifed
+  diagonal-top-square-full-serifed-crossbar
+  diagonal-top-square-serifed
+  diagonal-top-square-serifed-crossbar
+  diagonal-top-square-serifless
+  diagonal-top-square-serifless-crossbar
+  diagonal-top-straight-base-serifed
+  diagonal-top-straight-base-serifed-crossbar
+  diagonal-top-straight-full-serifed
+  diagonal-top-straight-full-serifed-crossbar
+  diagonal-top-straight-serifed
+  diagonal-top-straight-serifed-crossbar
+  diagonal-top-straight-serifless
+  diagonal-top-straight-serifless-crossbar
+  diagonal-top-vertical-bottom-base-serifed
+  diagonal-top-vertical-bottom-base-serifed-crossbar
+  diagonal-top-vertical-bottom-full-serifed
+  diagonal-top-vertical-bottom-full-serifed-crossbar
+  diagonal-top-vertical-bottom-serifed
+  diagonal-top-vertical-bottom-serifed-crossbar
+  diagonal-top-vertical-bottom-serifless
+  diagonal-top-vertical-bottom-serifless-crossbar
+  diagonal-top-vertical-top-base-serifed
+  diagonal-top-vertical-top-base-serifed-crossbar
+  diagonal-top-vertical-top-full-serifed
+  diagonal-top-vertical-top-full-serifed-crossbar
+  diagonal-top-vertical-top-serifed
+  diagonal-top-vertical-top-serifed-crossbar
+  diagonal-top-vertical-top-serifless
+  diagonal-top-vertical-top-serifless-crossbar
   square-base-serifed
   square-base-serifed-crossbar
   square-full-serifed
@@ -12455,6 +12543,18 @@
   flat-hooked
   flat-top
   flat-top-broken
+  flat-top-broken-alt
+  flat-top-broken-alt-corner-hooked
+  flat-top-broken-alt-diagonal-cut
+  flat-top-broken-alt-flat-hooked
+  flat-top-broken-alt-serifed
+  flat-top-broken-alt-serifed-corner-hooked
+  flat-top-broken-alt-serifed-diagonal-cut
+  flat-top-broken-alt-serifed-flat-hooked
+  flat-top-broken-alt-serifed-hooked
+  flat-top-broken-alt-serifed-serifed-hooked
+  flat-top-broken-alt-serifed-vertical-cut
+  flat-top-broken-alt-vertical-cut
   flat-top-broken-corner-hooked
   flat-top-broken-diagonal-cut
   flat-top-broken-flat-hooked
@@ -12553,6 +12653,20 @@
 [two] tag=cv03 sampler="2"
   curly-neck-corner-hooked-serifed
   curly-neck-corner-hooked-serifless
+  curly-neck-diagonal-bottom-corner-hooked-serifed
+  curly-neck-diagonal-bottom-corner-hooked-serifless
+  curly-neck-diagonal-bottom-diagonal-cut-serifed
+  curly-neck-diagonal-bottom-diagonal-cut-serifless
+  curly-neck-diagonal-bottom-flat-hooked-serifed
+  curly-neck-diagonal-bottom-flat-hooked-serifless
+  curly-neck-diagonal-bottom-inward-serifed-serifed
+  curly-neck-diagonal-bottom-inward-serifed-serifless
+  curly-neck-diagonal-bottom-serifed
+  curly-neck-diagonal-bottom-serifed-hooked-serifed
+  curly-neck-diagonal-bottom-serifed-hooked-serifless
+  curly-neck-diagonal-bottom-serifless
+  curly-neck-diagonal-bottom-vertical-cut-serifed
+  curly-neck-diagonal-bottom-vertical-cut-serifless
   curly-neck-diagonal-cut-serifed
   curly-neck-diagonal-cut-serifless
   curly-neck-flat-hooked-serifed
@@ -12567,6 +12681,20 @@
   curly-neck-vertical-cut-serifless
   straight-neck-corner-hooked-serifed
   straight-neck-corner-hooked-serifless
+  straight-neck-diagonal-bottom-corner-hooked-serifed
+  straight-neck-diagonal-bottom-corner-hooked-serifless
+  straight-neck-diagonal-bottom-diagonal-cut-serifed
+  straight-neck-diagonal-bottom-diagonal-cut-serifless
+  straight-neck-diagonal-bottom-flat-hooked-serifed
+  straight-neck-diagonal-bottom-flat-hooked-serifless
+  straight-neck-diagonal-bottom-inward-serifed-serifed
+  straight-neck-diagonal-bottom-inward-serifed-serifless
+  straight-neck-diagonal-bottom-serifed
+  straight-neck-diagonal-bottom-serifed-hooked-serifed
+  straight-neck-diagonal-bottom-serifed-hooked-serifless
+  straight-neck-diagonal-bottom-serifless
+  straight-neck-diagonal-bottom-vertical-cut-serifed
+  straight-neck-diagonal-bottom-vertical-cut-serifless
   straight-neck-diagonal-cut-serifed
   straight-neck-diagonal-cut-serifless
   straight-neck-flat-hooked-serifed
@@ -12690,6 +12818,46 @@
   rounded-vertical-sides-serifed
   rounded-vertical-sides-serifless
   rounded-vertical-sides-top-right-motion-serifed
+  square-bottom-almost-flat-top-bilateral-motion-serifed
+  square-bottom-almost-flat-top-motion-serifed
+  square-bottom-almost-flat-top-serifed
+  square-bottom-almost-flat-top-serifless
+  square-bottom-almost-flat-top-top-right-motion-serifed
+  square-bottom-bilateral-motion-serifed
+  square-bottom-curly-almost-flat-top-bilateral-motion-serifed
+  square-bottom-curly-almost-flat-top-motion-serifed
+  square-bottom-curly-almost-flat-top-serifed
+  square-bottom-curly-almost-flat-top-serifless
+  square-bottom-curly-almost-flat-top-top-right-motion-serifed
+  square-bottom-curly-bilateral-motion-serifed
+  square-bottom-curly-flat-top-bilateral-motion-serifed
+  square-bottom-curly-flat-top-motion-serifed
+  square-bottom-curly-flat-top-serifed
+  square-bottom-curly-flat-top-serifless
+  square-bottom-curly-flat-top-top-right-motion-serifed
+  square-bottom-curly-motion-serifed
+  square-bottom-curly-serifed
+  square-bottom-curly-serifless
+  square-bottom-curly-short-stem-bilateral-motion-serifed
+  square-bottom-curly-short-stem-motion-serifed
+  square-bottom-curly-short-stem-serifed
+  square-bottom-curly-short-stem-serifless
+  square-bottom-curly-short-stem-top-right-motion-serifed
+  square-bottom-curly-top-right-motion-serifed
+  square-bottom-flat-top-bilateral-motion-serifed
+  square-bottom-flat-top-motion-serifed
+  square-bottom-flat-top-serifed
+  square-bottom-flat-top-serifless
+  square-bottom-flat-top-top-right-motion-serifed
+  square-bottom-motion-serifed
+  square-bottom-serifed
+  square-bottom-serifless
+  square-bottom-short-stem-bilateral-motion-serifed
+  square-bottom-short-stem-motion-serifed
+  square-bottom-short-stem-serifed
+  square-bottom-short-stem-serifless
+  square-bottom-short-stem-top-right-motion-serifed
+  square-bottom-top-right-motion-serifed
   square-top-almost-flat-top-bilateral-motion-serifed
   square-top-almost-flat-top-motion-serifed
   square-top-almost-flat-top-serifed
