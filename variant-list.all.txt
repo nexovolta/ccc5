@@ -5192,6 +5192,18 @@
   top-right-motion-serifed
 
 [cyrl-capital-u] tag=VXCP sampler="У"
+  casual-bilateral-motion-serifed
+  casual-motion-serifed
+  casual-serifed
+  casual-serifless
+  casual-top-left-serifed
+  casual-top-right-motion-serifed
+  casual-turn-bilateral-motion-serifed
+  casual-turn-motion-serifed
+  casual-turn-serifed
+  casual-turn-serifless
+  casual-turn-top-left-serifed
+  casual-turn-top-right-motion-serifed
   curly-bilateral-motion-serifed
   curly-motion-serifed
   curly-serifed
@@ -11230,6 +11242,18 @@
   symmetric-touching-tri-serifed
 
 [lower-lambda] tag=cv98 sampler="λ"
+  casual-bilateral-motion-serifed
+  casual-motion-serifed
+  casual-serifed
+  casual-serifless
+  casual-top-left-serifed
+  casual-top-right-motion-serifed
+  casual-turn-bilateral-motion-serifed
+  casual-turn-motion-serifed
+  casual-turn-serifed
+  casual-turn-serifless
+  casual-turn-top-left-serifed
+  casual-turn-top-right-motion-serifed
   curly
   curly-bilateral-motion-serifed
   curly-motion-serifed
@@ -11795,11 +11819,47 @@
   base-flat-top-serif
   base-long-top-serif
   base-top-cut
+  blunt-base
+  blunt-no-base
+  curved-base
+  curved-no-base
+  flat-base
+  flat-falling-base
+  flat-falling-no-base
+  flat-no-base
+  flat-rising-base
+  flat-rising-no-base
+  flat-top-base
+  flat-top-no-base
+  grotesk-base
+  grotesk-no-base
+  legacy-base
+  legacy-no-base
   line
+  long-base
+  long-curved-base
+  long-curved-no-base
+  long-legacy-base
+  long-legacy-no-base
+  long-no-base
+  long-sharp-base
+  long-sharp-no-base
+  low-blunt-base
+  low-blunt-no-base
+  low-grotesk-base
+  low-grotesk-no-base
   no-base
   no-base-flat-top-serif
   no-base-long-top-serif
   no-base-top-cut
+  sharp-base
+  sharp-no-base
+  standard-base
+  standard-no-base
+  top-cut-base
+  top-cut-no-base
+  top-serifless-base
+  top-serifless-no-base
 
 [p] tag=cv53 sampler="p"
   eared-flat-bowl-motion-serifed
@@ -12740,6 +12800,12 @@
   low
 
 [v] tag=cv76 sampler="vѵ"
+  casual-bilateral-motion-serifed
+  casual-motion-serifed
+  casual-serifed
+  casual-serifless
+  casual-top-left-serifed
+  casual-top-right-motion-serifed
   curly-bilateral-motion-serifed
   curly-motion-serifed
   curly-serifed
@@ -12759,6 +12825,12 @@
   straight-top-right-motion-serifed
 
 [w] tag=cv78 sampler="wꟃ"
+  casual-bilateral-motion-serifed
+  casual-motion-serifed
+  casual-serifed
+  casual-serifless
+  casual-top-left-serifed
+  casual-top-right-motion-serifed
   curly-almost-flat-top-bilateral-motion-serifed
   curly-almost-flat-top-motion-serifed
   curly-almost-flat-top-serifed
@@ -12980,6 +13052,18 @@
   straight-unilateral-motion-serifed
 
 [y] tag=cv83 sampler="y"
+  casual-bilateral-motion-serifed
+  casual-motion-serifed
+  casual-serifed
+  casual-serifless
+  casual-top-left-serifed
+  casual-top-right-motion-serifed
+  casual-turn-bilateral-motion-serifed
+  casual-turn-motion-serifed
+  casual-turn-serifed
+  casual-turn-serifless
+  casual-turn-top-left-serifed
+  casual-turn-top-right-motion-serifed
   curly-bilateral-motion-serifed
   curly-motion-serifed
   curly-serifed
