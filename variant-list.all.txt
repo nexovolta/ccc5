@@ -3565,6 +3565,12 @@
   straight-top-right-motion-serifed
 
 [capital-w] tag=cv77 sampler="WꟂ"
+  casual-bilateral-motion-serifed
+  casual-motion-serifed
+  casual-serifed
+  casual-serifless
+  casual-top-left-serifed
+  casual-top-right-motion-serifed
   curly-almost-flat-top-bilateral-motion-serifed
   curly-almost-flat-top-motion-serifed
   curly-almost-flat-top-serifed
