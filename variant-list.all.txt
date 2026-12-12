@@ -3816,6 +3816,39 @@
   curly-bottom-serifed
   curly-bottom-serifed-with-crossbar
   curly-bottom-serifed-with-horizontal-crossbar
+  curly-diagonal-bottom-bottom-serifed
+  curly-diagonal-bottom-bottom-serifed-with-crossbar
+  curly-diagonal-bottom-bottom-serifed-with-horizontal-crossbar
+  curly-diagonal-bottom-serifed
+  curly-diagonal-bottom-serifed-with-crossbar
+  curly-diagonal-bottom-serifed-with-horizontal-crossbar
+  curly-diagonal-bottom-serifless
+  curly-diagonal-bottom-serifless-with-crossbar
+  curly-diagonal-bottom-serifless-with-horizontal-crossbar
+  curly-diagonal-bottom-top-serifed
+  curly-diagonal-bottom-top-serifed-with-crossbar
+  curly-diagonal-bottom-top-serifed-with-horizontal-crossbar
+  curly-diagonal-top-bottom-bottom-serifed
+  curly-diagonal-top-bottom-bottom-serifed-with-crossbar
+  curly-diagonal-top-bottom-bottom-serifed-with-horizontal-crossbar
+  curly-diagonal-top-bottom-serifed
+  curly-diagonal-top-bottom-serifed-with-crossbar
+  curly-diagonal-top-bottom-serifed-with-horizontal-crossbar
+  curly-diagonal-top-bottom-serifless
+  curly-diagonal-top-bottom-serifless-with-crossbar
+  curly-diagonal-top-bottom-serifless-with-horizontal-crossbar
+  curly-diagonal-top-bottom-top-serifed
+  curly-diagonal-top-bottom-top-serifed-with-crossbar
+  curly-diagonal-top-bottom-top-serifed-with-horizontal-crossbar
+  curly-semi-cursive-serifed
+  curly-semi-cursive-serifed-with-crossbar
+  curly-semi-cursive-serifed-with-horizontal-crossbar
+  curly-semi-cursive-serifless
+  curly-semi-cursive-serifless-with-crossbar
+  curly-semi-cursive-serifless-with-horizontal-crossbar
+  curly-semi-cursive-top-serifed
+  curly-semi-cursive-top-serifed-with-crossbar
+  curly-semi-cursive-top-serifed-with-horizontal-crossbar
   curly-serifed
   curly-serifed-with-crossbar
   curly-serifed-with-horizontal-crossbar
@@ -3828,6 +3861,30 @@
   cursive
   cursive-with-crossbar
   cursive-with-horizontal-crossbar
+  diagonal-bottom-bottom-serifed
+  diagonal-bottom-bottom-serifed-with-crossbar
+  diagonal-bottom-bottom-serifed-with-horizontal-crossbar
+  diagonal-bottom-serifed
+  diagonal-bottom-serifed-with-crossbar
+  diagonal-bottom-serifed-with-horizontal-crossbar
+  diagonal-bottom-serifless
+  diagonal-bottom-serifless-with-crossbar
+  diagonal-bottom-serifless-with-horizontal-crossbar
+  diagonal-bottom-top-serifed
+  diagonal-bottom-top-serifed-with-crossbar
+  diagonal-bottom-top-serifed-with-horizontal-crossbar
+  diagonal-top-bottom-bottom-serifed
+  diagonal-top-bottom-bottom-serifed-with-crossbar
+  diagonal-top-bottom-bottom-serifed-with-horizontal-crossbar
+  diagonal-top-bottom-serifed
+  diagonal-top-bottom-serifed-with-crossbar
+  diagonal-top-bottom-serifed-with-horizontal-crossbar
+  diagonal-top-bottom-serifless
+  diagonal-top-bottom-serifless-with-crossbar
+  diagonal-top-bottom-serifless-with-horizontal-crossbar
+  diagonal-top-bottom-top-serifed
+  diagonal-top-bottom-top-serifed-with-crossbar
+  diagonal-top-bottom-top-serifed-with-horizontal-crossbar
   semi-cursive-serifed
   semi-cursive-serifed-with-crossbar
   semi-cursive-serifed-with-horizontal-crossbar
@@ -13155,6 +13212,39 @@
   curly-bottom-serifed
   curly-bottom-serifed-with-crossbar
   curly-bottom-serifed-with-horizontal-crossbar
+  curly-diagonal-bottom-bottom-serifed
+  curly-diagonal-bottom-bottom-serifed-with-crossbar
+  curly-diagonal-bottom-bottom-serifed-with-horizontal-crossbar
+  curly-diagonal-bottom-serifed
+  curly-diagonal-bottom-serifed-with-crossbar
+  curly-diagonal-bottom-serifed-with-horizontal-crossbar
+  curly-diagonal-bottom-serifless
+  curly-diagonal-bottom-serifless-with-crossbar
+  curly-diagonal-bottom-serifless-with-horizontal-crossbar
+  curly-diagonal-bottom-top-serifed
+  curly-diagonal-bottom-top-serifed-with-crossbar
+  curly-diagonal-bottom-top-serifed-with-horizontal-crossbar
+  curly-diagonal-top-bottom-bottom-serifed
+  curly-diagonal-top-bottom-bottom-serifed-with-crossbar
+  curly-diagonal-top-bottom-bottom-serifed-with-horizontal-crossbar
+  curly-diagonal-top-bottom-serifed
+  curly-diagonal-top-bottom-serifed-with-crossbar
+  curly-diagonal-top-bottom-serifed-with-horizontal-crossbar
+  curly-diagonal-top-bottom-serifless
+  curly-diagonal-top-bottom-serifless-with-crossbar
+  curly-diagonal-top-bottom-serifless-with-horizontal-crossbar
+  curly-diagonal-top-bottom-top-serifed
+  curly-diagonal-top-bottom-top-serifed-with-crossbar
+  curly-diagonal-top-bottom-top-serifed-with-horizontal-crossbar
+  curly-semi-cursive-serifed
+  curly-semi-cursive-serifed-with-crossbar
+  curly-semi-cursive-serifed-with-horizontal-crossbar
+  curly-semi-cursive-serifless
+  curly-semi-cursive-serifless-with-crossbar
+  curly-semi-cursive-serifless-with-horizontal-crossbar
+  curly-semi-cursive-top-serifed
+  curly-semi-cursive-top-serifed-with-crossbar
+  curly-semi-cursive-top-serifed-with-horizontal-crossbar
   curly-serifed
   curly-serifed-with-crossbar
   curly-serifed-with-horizontal-crossbar
@@ -13167,6 +13257,30 @@
   cursive
   cursive-with-crossbar
   cursive-with-horizontal-crossbar
+  diagonal-bottom-bottom-serifed
+  diagonal-bottom-bottom-serifed-with-crossbar
+  diagonal-bottom-bottom-serifed-with-horizontal-crossbar
+  diagonal-bottom-serifed
+  diagonal-bottom-serifed-with-crossbar
+  diagonal-bottom-serifed-with-horizontal-crossbar
+  diagonal-bottom-serifless
+  diagonal-bottom-serifless-with-crossbar
+  diagonal-bottom-serifless-with-horizontal-crossbar
+  diagonal-bottom-top-serifed
+  diagonal-bottom-top-serifed-with-crossbar
+  diagonal-bottom-top-serifed-with-horizontal-crossbar
+  diagonal-top-bottom-bottom-serifed
+  diagonal-top-bottom-bottom-serifed-with-crossbar
+  diagonal-top-bottom-bottom-serifed-with-horizontal-crossbar
+  diagonal-top-bottom-serifed
+  diagonal-top-bottom-serifed-with-crossbar
+  diagonal-top-bottom-serifed-with-horizontal-crossbar
+  diagonal-top-bottom-serifless
+  diagonal-top-bottom-serifless-with-crossbar
+  diagonal-top-bottom-serifless-with-horizontal-crossbar
+  diagonal-top-bottom-top-serifed
+  diagonal-top-bottom-top-serifed-with-crossbar
+  diagonal-top-bottom-top-serifed-with-horizontal-crossbar
   semi-cursive-serifed
   semi-cursive-serifed-with-crossbar
   semi-cursive-serifed-with-horizontal-crossbar
