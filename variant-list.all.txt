@@ -1972,6 +1972,20 @@
   cursive-serifless-top-serifed
   cursive-vertical-cut-serifless
   cursive-vertical-cut-top-serifed
+  diagonal-top-corner-hooked-serifless
+  diagonal-top-corner-hooked-top-serifed
+  diagonal-top-diagonal-cut-serifless
+  diagonal-top-diagonal-cut-top-serifed
+  diagonal-top-flat-hooked-serifless
+  diagonal-top-flat-hooked-top-serifed
+  diagonal-top-inward-serifed-serifless
+  diagonal-top-inward-serifed-top-serifed
+  diagonal-top-serifed-serifless
+  diagonal-top-serifed-top-serifed
+  diagonal-top-serifless-serifless
+  diagonal-top-serifless-top-serifed
+  diagonal-top-vertical-cut-serifless
+  diagonal-top-vertical-cut-top-serifed
   straight-corner-hooked-serifless
   straight-corner-hooked-top-serifed
   straight-diagonal-cut-serifless
@@ -3855,6 +3869,18 @@
   curly-serifless
   curly-serifless-with-crossbar
   curly-serifless-with-horizontal-crossbar
+  curly-top-diagonal-bottom-serifed
+  curly-top-diagonal-bottom-serifed-with-crossbar
+  curly-top-diagonal-bottom-serifed-with-horizontal-crossbar
+  curly-top-diagonal-serifed
+  curly-top-diagonal-serifed-with-crossbar
+  curly-top-diagonal-serifed-with-horizontal-crossbar
+  curly-top-diagonal-serifless
+  curly-top-diagonal-serifless-with-crossbar
+  curly-top-diagonal-serifless-with-horizontal-crossbar
+  curly-top-diagonal-top-serifed
+  curly-top-diagonal-top-serifed-with-crossbar
+  curly-top-diagonal-top-serifed-with-horizontal-crossbar
   curly-top-serifed
   curly-top-serifed-with-crossbar
   curly-top-serifed-with-horizontal-crossbar
@@ -3906,6 +3932,18 @@
   straight-top-serifed
   straight-top-serifed-with-crossbar
   straight-top-serifed-with-horizontal-crossbar
+  top-diagonal-bottom-serifed
+  top-diagonal-bottom-serifed-with-crossbar
+  top-diagonal-bottom-serifed-with-horizontal-crossbar
+  top-diagonal-serifed
+  top-diagonal-serifed-with-crossbar
+  top-diagonal-serifed-with-horizontal-crossbar
+  top-diagonal-serifless
+  top-diagonal-serifless-with-crossbar
+  top-diagonal-serifless-with-horizontal-crossbar
+  top-diagonal-top-serifed
+  top-diagonal-top-serifed-with-crossbar
+  top-diagonal-top-serifed-with-horizontal-crossbar
 
 [caret] tag=VXAH sampler="^"
   high
@@ -10983,6 +11021,20 @@
   cursive-serifless-top-serifed
   cursive-vertical-cut-serifless
   cursive-vertical-cut-top-serifed
+  diagonal-top-corner-hooked-serifless
+  diagonal-top-corner-hooked-top-serifed
+  diagonal-top-diagonal-cut-serifless
+  diagonal-top-diagonal-cut-top-serifed
+  diagonal-top-flat-hooked-serifless
+  diagonal-top-flat-hooked-top-serifed
+  diagonal-top-inward-serifed-serifless
+  diagonal-top-inward-serifed-top-serifed
+  diagonal-top-serifed-serifless
+  diagonal-top-serifed-top-serifed
+  diagonal-top-serifless-serifless
+  diagonal-top-serifless-top-serifed
+  diagonal-top-vertical-cut-serifless
+  diagonal-top-vertical-cut-top-serifed
   straight-corner-hooked-serifless
   straight-corner-hooked-top-serifed
   straight-diagonal-cut-serifless
@@ -13251,6 +13303,18 @@
   curly-serifless
   curly-serifless-with-crossbar
   curly-serifless-with-horizontal-crossbar
+  curly-top-diagonal-bottom-serifed
+  curly-top-diagonal-bottom-serifed-with-crossbar
+  curly-top-diagonal-bottom-serifed-with-horizontal-crossbar
+  curly-top-diagonal-serifed
+  curly-top-diagonal-serifed-with-crossbar
+  curly-top-diagonal-serifed-with-horizontal-crossbar
+  curly-top-diagonal-serifless
+  curly-top-diagonal-serifless-with-crossbar
+  curly-top-diagonal-serifless-with-horizontal-crossbar
+  curly-top-diagonal-top-serifed
+  curly-top-diagonal-top-serifed-with-crossbar
+  curly-top-diagonal-top-serifed-with-horizontal-crossbar
   curly-top-serifed
   curly-top-serifed-with-crossbar
   curly-top-serifed-with-horizontal-crossbar
@@ -13302,6 +13366,18 @@
   straight-top-serifed
   straight-top-serifed-with-crossbar
   straight-top-serifed-with-horizontal-crossbar
+  top-diagonal-bottom-serifed
+  top-diagonal-bottom-serifed-with-crossbar
+  top-diagonal-bottom-serifed-with-horizontal-crossbar
+  top-diagonal-serifed
+  top-diagonal-serifed-with-crossbar
+  top-diagonal-serifed-with-horizontal-crossbar
+  top-diagonal-serifless
+  top-diagonal-serifless-with-crossbar
+  top-diagonal-serifless-with-horizontal-crossbar
+  top-diagonal-top-serifed
+  top-diagonal-top-serifed-with-crossbar
+  top-diagonal-top-serifed-with-horizontal-crossbar
 
 [zero] tag=cv01 sampler="0"
   broken-reverse-slash
