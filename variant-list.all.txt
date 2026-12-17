@@ -10850,17 +10850,67 @@
   chancery
   chancery-above-baseline
   curly-above-baseline-bilateral-motion-serifed
+  curly-above-baseline-bilateral-top-motion-serifed
+  curly-above-baseline-fully-serifed
   curly-above-baseline-serifed
   curly-above-baseline-serifless
+  curly-above-baseline-top-right-motion-serifed
   curly-above-baseline-unilateral-motion-serifed
   curly-bilateral-motion-serifed
+  curly-bilateral-top-motion-serifed
+  curly-fully-serifed
   curly-serifed
   curly-serifless
+  curly-top-right-motion-serifed
   curly-unilateral-motion-serifed
+  cursive
+  cursive-above-baseline
+  hshaped-above-baseline-bilateral-motion-serifed
+  hshaped-above-baseline-bilateral-top-motion-serifed
+  hshaped-above-baseline-fully-serifed
+  hshaped-above-baseline-serifed
+  hshaped-above-baseline-serifless
+  hshaped-above-baseline-top-right-motion-serifed
+  hshaped-above-baseline-unilateral-motion-serifed
+  hshaped-bilateral-motion-serifed
+  hshaped-bilateral-top-motion-serifed
+  hshaped-curly-above-baseline-bilateral-motion-serifed
+  hshaped-curly-above-baseline-bilateral-top-motion-serifed
+  hshaped-curly-above-baseline-fully-serifed
+  hshaped-curly-above-baseline-serifed
+  hshaped-curly-above-baseline-serifless
+  hshaped-curly-above-baseline-top-right-motion-serifed
+  hshaped-curly-above-baseline-unilateral-motion-serifed
+  hshaped-curly-bilateral-motion-serifed
+  hshaped-curly-bilateral-top-motion-serifed
+  hshaped-curly-fully-serifed
+  hshaped-curly-serifed
+  hshaped-curly-serifless
+  hshaped-curly-top-right-motion-serifed
+  hshaped-curly-unilateral-motion-serifed
+  hshaped-fully-serifed
+  hshaped-serifed
+  hshaped-serifless
+  hshaped-top-right-motion-serifed
+  hshaped-unilateral-motion-serifed
+  rounded-above-baseline-bilateral-motion-serifed
+  rounded-above-baseline-bilateral-top-motion-serifed
+  rounded-above-baseline-fully-serifed
+  rounded-above-baseline-serifed
+  rounded-above-baseline-serifless
+  rounded-above-baseline-top-right-motion-serifed
+  rounded-above-baseline-unilateral-motion-serifed
+  rounded-bilateral-motion-serifed
+  rounded-bilateral-top-motion-serifed
   rounded-chancery
   rounded-chancery-above-baseline
   rounded-chancery-serifed
   rounded-chancery-serifed-above-baseline
+  rounded-fully-serifed
+  rounded-serifed
+  rounded-serifless
+  rounded-top-right-motion-serifed
+  rounded-unilateral-motion-serifed
   semi-chancery-curly-above-baseline-serifed
   semi-chancery-curly-above-baseline-serifless
   semi-chancery-curly-serifed
@@ -10870,12 +10920,32 @@
   semi-chancery-straight-serifed
   semi-chancery-straight-serifless
   straight-above-baseline-bilateral-motion-serifed
+  straight-above-baseline-bilateral-top-motion-serifed
+  straight-above-baseline-fully-serifed
   straight-above-baseline-serifed
   straight-above-baseline-serifless
+  straight-above-baseline-top-right-motion-serifed
   straight-above-baseline-unilateral-motion-serifed
   straight-bilateral-motion-serifed
+  straight-bilateral-top-motion-serifed
+  straight-fully-serifed
   straight-serifed
   straight-serifless
+  straight-top-right-motion-serifed
+  straight-touching-above-baseline-bilateral-motion-serifed
+  straight-touching-above-baseline-bilateral-top-motion-serifed
+  straight-touching-above-baseline-fully-serifed
+  straight-touching-above-baseline-serifed
+  straight-touching-above-baseline-serifless
+  straight-touching-above-baseline-top-right-motion-serifed
+  straight-touching-above-baseline-unilateral-motion-serifed
+  straight-touching-bilateral-motion-serifed
+  straight-touching-bilateral-top-motion-serifed
+  straight-touching-fully-serifed
+  straight-touching-serifed
+  straight-touching-serifless
+  straight-touching-top-right-motion-serifed
+  straight-touching-unilateral-motion-serifed
   straight-unilateral-motion-serifed
 
 [lower-delta] tag=cv90 sampler="δ"
@@ -11200,11 +11270,17 @@
 
 [lower-gamma] tag=cv94 sampler="γ"
   casual
+  casual-bilateral-top-serifed
   casual-serifed
+  casual-top-right-serifed
   curly
+  curly-bilateral-top-serifed
   curly-serifed
+  curly-top-right-serifed
   straight
+  straight-bilateral-top-serifed
   straight-serifed
+  straight-top-right-serifed
 
 [lower-iota] tag=cv95 sampler="ι"
   base-serifed
@@ -11585,34 +11661,52 @@
   tailed-turn
 
 [lower-mu] tag=cv99 sampler="μ"
+  flat-bottom-bilateral-top-serifed
   flat-bottom-bottom-right-serifed
   flat-bottom-motion-serifed
   flat-bottom-serifed
   flat-bottom-serifless
+  flat-bottom-top-right-serifed
+  tailed-bilateral-top-serifed
   tailed-motion-serifed
   tailed-serifed
   tailed-serifless
+  tailed-top-right-serifed
+  toothed-bilateral-top-serifed
   toothed-bottom-right-serifed
+  toothed-flat-bilateral-top-serifed
   toothed-flat-motion-serifed
   toothed-flat-serifed
   toothed-flat-serifless
+  toothed-flat-top-right-serifed
   toothed-motion-serifed
   toothed-serifed
   toothed-serifless
+  toothed-top-right-serifed
+  toothless-corner-bilateral-top-serifed
   toothless-corner-motion-serifed
   toothless-corner-serifed
   toothless-corner-serifless
+  toothless-corner-top-right-serifed
+  toothless-rounded-bilateral-top-serifed
   toothless-rounded-motion-serifed
   toothless-rounded-serifed
   toothless-rounded-serifless
+  toothless-rounded-top-right-serifed
 
 [lower-nu] tag=VXBE sampler="ν"
   casual
+  casual-bilateral-top-serifed
   casual-serifed
+  casual-top-right-serifed
   curly
+  curly-bilateral-top-serifed
   curly-serifed
+  curly-top-right-serifed
   straight
+  straight-bilateral-top-serifed
   straight-serifed
+  straight-top-right-serifed
 
 [lower-o-bar] tag=cv50 sampler="ɵ"
   diagonal-crossbar-falling
@@ -11804,10 +11898,14 @@
   serifless
 
 [lower-upsilon] tag=VXBL sampler="υ"
+  casual-bilateral-top-serifed
   casual-serifed
   casual-serifless
+  casual-top-right-serifed
+  straight-bilateral-top-serifed
   straight-serifed
   straight-serifless
+  straight-top-right-serifed
 
 [lower-xi] tag=VXBM sampler="ξѮѯ"
   corner-hooked
@@ -11955,23 +12053,33 @@
   top-left-serifed
 
 [micro-sign] tag=VXAM sampler="µ"
+  flat-bottom-bilateral-top-serifed
   flat-bottom-bottom-right-serifed
   flat-bottom-motion-serifed
   flat-bottom-serifed
   flat-bottom-serifless
+  flat-bottom-top-right-serifed
+  tailed-bilateral-top-serifed
   tailed-motion-serifed
   tailed-serifed
   tailed-serifless
+  tailed-top-right-serifed
+  toothed-bilateral-top-serifed
   toothed-bottom-right-serifed
   toothed-motion-serifed
   toothed-serifed
   toothed-serifless
+  toothed-top-right-serifed
+  toothless-corner-bilateral-top-serifed
   toothless-corner-motion-serifed
   toothless-corner-serifed
   toothless-corner-serifless
+  toothless-corner-top-right-serifed
+  toothless-rounded-bilateral-top-serifed
   toothless-rounded-motion-serifed
   toothless-rounded-serifed
   toothless-rounded-serifless
+  toothless-rounded-top-right-serifed
 
 [n] tag=cv48 sampler="n"
   earless-corner-straight-motion-serifed
