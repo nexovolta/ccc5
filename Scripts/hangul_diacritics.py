@@ -1,7 +1,7 @@
 """Hangul corner diacritics from a multi-font mark stack.
 
-Inventory: `(\\p{Mn} ∩ stack) ∖ variation selectors` (VS1–16, IVS,
-Mongolian FVS). First font in the stack wins per codepoint. Wide thin
+Inventory: `(Unicode 18.0 \\p{Mn} ∩ stack) ∖ variation selectors`
+(VS1–16, IVS, Mongolian FVS). First font in the stack wins per codepoint. Wide thin
 marks (macron, overline) are box-fitted, not dropped. Spacing marks
 (`Mc`) and enclosing marks (`Me`) are excluded.
 
@@ -42,6 +42,7 @@ from __future__ import annotations
 import math
 import os
 import unicodedata
+from pathlib import Path
 from typing import Callable, Dict, Iterable, List, Optional, Sequence, Tuple
 
 from fontTools.misc.roundTools import otRound
@@ -98,9 +99,20 @@ DROID_SANS_FILENAMES: Tuple[str, ...] = (
     "DroidSans.ttf",
 )
 
-# Unicode Nonspacing_Mark only (regex \p{Mn}). Spacing (Mc) / enclosing (Me)
-# marks are excluded from the shared dakuten inventory.
-MARK_CATS = frozenset({"Mn"})
+def _load_unicode_18_nonspacing_marks() -> dict[int, str]:
+    path = Path(__file__).with_name("unicode_18_nonspacing_marks.txt")
+    marks: dict[int, str] = {}
+    with path.open(encoding="utf-8") as data:
+        for line in data:
+            if line.startswith("#") or not line.strip():
+                continue
+            codepoint, name = line.rstrip("\n").split(";", 1)
+            marks[int(codepoint, 16)] = name
+    return marks
+
+
+# Spacing (Mc) and enclosing (Me) marks are excluded from this inventory.
+UNICODE_18_NONSPACING_MARKS = _load_unicode_18_nonspacing_marks()
 
 # Variation_Selector — Mn, but they drive GSUB slices / IVS, not dakuten.
 VS_RANGES: Tuple[Tuple[int, int], ...] = (
@@ -270,12 +282,12 @@ def _glyph_ink_size(glyph_set, glyph_name: str) -> Optional[Tuple[float, float]]
 
 
 def iter_dakuten_codepoints(cmap: Dict[int, str]) -> List[int]:
-    """All `\\p{Mn}` in `cmap` except variation selectors."""
+    """Unicode 18.0 `\\p{Mn}` in `cmap`, except variation selectors."""
     out: List[int] = []
     for cp in sorted(cmap):
         if is_variation_selector(cp):
             continue
-        if unicodedata.category(chr(cp)) not in MARK_CATS:
+        if cp not in UNICODE_18_NONSPACING_MARKS:
             continue
         out.append(cp)
     return out
@@ -356,10 +368,9 @@ def dakuten_mark_label(cp: int) -> Tuple[str, str, str]:
     ch = chr(cp)
     if cp == CGJ_CP:
         return ch, "COMBINING GRAPHEME JOINER", "CGJ"
-    try:
-        name = unicodedata.name(ch)
-    except ValueError:
-        name = f"U+{cp:04X}"
+    name = UNICODE_18_NONSPACING_MARKS.get(cp) or unicodedata.name(
+        ch, f"U+{cp:04X}"
+    )
     short = name.split()[-1].replace("-", "") if name else f"{cp:04X}"
     return ch, name, short
 
