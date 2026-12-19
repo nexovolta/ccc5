@@ -3747,6 +3747,12 @@
   curly-serifed
   curly-serifless
   curly-top-right-motion-serifed
+  curly-touching-bilateral-motion-serifed
+  curly-touching-bilateral-top-motion-serifed
+  curly-touching-serifed
+  curly-touching-serifless
+  curly-touching-top-right-motion-serifed
+  curly-touching-unilateral-motion-serifed
   curly-unilateral-motion-serifed
   hshaped-bilateral-motion-serifed
   hshaped-bilateral-top-motion-serifed
@@ -3808,6 +3814,24 @@
   curly-serifed
   curly-serifless
   curly-top-right-motion-serifed
+  curly-touching-base-bilateral-motion-serifed
+  curly-touching-base-motion-serifed
+  curly-touching-base-serifed
+  curly-touching-base-top-right-motion-serifed
+  curly-touching-bend-base-bilateral-motion-serifed
+  curly-touching-bend-base-motion-serifed
+  curly-touching-bend-base-serifed
+  curly-touching-bend-base-top-right-motion-serifed
+  curly-touching-bend-bilateral-motion-serifed
+  curly-touching-bend-motion-serifed
+  curly-touching-bend-serifed
+  curly-touching-bend-serifless
+  curly-touching-bend-top-right-motion-serifed
+  curly-touching-bilateral-motion-serifed
+  curly-touching-motion-serifed
+  curly-touching-serifed
+  curly-touching-serifless
+  curly-touching-top-right-motion-serifed
   rounded-base-bilateral-motion-serifed
   rounded-base-motion-serifed
   rounded-base-serifed
@@ -3826,6 +3850,24 @@
   straight-serifed
   straight-serifless
   straight-top-right-motion-serifed
+  straight-touching-base-bilateral-motion-serifed
+  straight-touching-base-motion-serifed
+  straight-touching-base-serifed
+  straight-touching-base-top-right-motion-serifed
+  straight-touching-bend-base-bilateral-motion-serifed
+  straight-touching-bend-base-motion-serifed
+  straight-touching-bend-base-serifed
+  straight-touching-bend-base-top-right-motion-serifed
+  straight-touching-bend-bilateral-motion-serifed
+  straight-touching-bend-motion-serifed
+  straight-touching-bend-serifed
+  straight-touching-bend-serifless
+  straight-touching-bend-top-right-motion-serifed
+  straight-touching-bilateral-motion-serifed
+  straight-touching-motion-serifed
+  straight-touching-serifed
+  straight-touching-serifless
+  straight-touching-top-right-motion-serifed
 
 [capital-z] tag=cv84 sampler="Z"
   curly-bottom-serifed
@@ -5311,6 +5353,16 @@
   curly-serifed
   curly-serifless
   curly-top-right-motion-serifed
+  curly-touching-bend-bilateral-motion-serifed
+  curly-touching-bend-motion-serifed
+  curly-touching-bend-serifed
+  curly-touching-bend-serifless
+  curly-touching-bend-top-right-motion-serifed
+  curly-touching-bilateral-motion-serifed
+  curly-touching-motion-serifed
+  curly-touching-serifed
+  curly-touching-serifless
+  curly-touching-top-right-motion-serifed
   curly-turn-bilateral-motion-serifed
   curly-turn-motion-serifed
   curly-turn-serifed
@@ -5381,6 +5433,16 @@
   straight-serifed
   straight-serifless
   straight-top-right-motion-serifed
+  straight-touching-bend-bilateral-motion-serifed
+  straight-touching-bend-motion-serifed
+  straight-touching-bend-serifed
+  straight-touching-bend-serifless
+  straight-touching-bend-top-right-motion-serifed
+  straight-touching-bilateral-motion-serifed
+  straight-touching-motion-serifed
+  straight-touching-serifed
+  straight-touching-serifless
+  straight-touching-top-right-motion-serifed
   straight-turn-bilateral-motion-serifed
   straight-turn-motion-serifed
   straight-turn-serifed
@@ -7633,6 +7695,16 @@
   curly-serifed
   curly-serifless
   curly-top-right-motion-serifed
+  curly-touching-bend-bilateral-motion-serifed
+  curly-touching-bend-motion-serifed
+  curly-touching-bend-serifed
+  curly-touching-bend-serifless
+  curly-touching-bend-top-right-motion-serifed
+  curly-touching-bilateral-motion-serifed
+  curly-touching-motion-serifed
+  curly-touching-serifed
+  curly-touching-serifless
+  curly-touching-top-right-motion-serifed
   curly-turn-bilateral-motion-serifed
   curly-turn-motion-serifed
   curly-turn-serifed
@@ -7703,6 +7775,16 @@
   straight-serifed
   straight-serifless
   straight-top-right-motion-serifed
+  straight-touching-bend-bilateral-motion-serifed
+  straight-touching-bend-motion-serifed
+  straight-touching-bend-serifed
+  straight-touching-bend-serifless
+  straight-touching-bend-top-right-motion-serifed
+  straight-touching-bilateral-motion-serifed
+  straight-touching-motion-serifed
+  straight-touching-serifed
+  straight-touching-serifless
+  straight-touching-top-right-motion-serifed
   straight-turn-bilateral-motion-serifed
   straight-turn-motion-serifed
   straight-turn-serifed
@@ -10862,6 +10944,20 @@
   curly-serifed
   curly-serifless
   curly-top-right-motion-serifed
+  curly-touching-above-baseline-bilateral-motion-serifed
+  curly-touching-above-baseline-bilateral-top-motion-serifed
+  curly-touching-above-baseline-fully-serifed
+  curly-touching-above-baseline-serifed
+  curly-touching-above-baseline-serifless
+  curly-touching-above-baseline-top-right-motion-serifed
+  curly-touching-above-baseline-unilateral-motion-serifed
+  curly-touching-bilateral-motion-serifed
+  curly-touching-bilateral-top-motion-serifed
+  curly-touching-fully-serifed
+  curly-touching-serifed
+  curly-touching-serifless
+  curly-touching-top-right-motion-serifed
+  curly-touching-unilateral-motion-serifed
   curly-unilateral-motion-serifed
   cursive
   cursive-above-baseline
@@ -11573,6 +11669,16 @@
   curly-serifless
   curly-tailed-turn
   curly-top-right-motion-serifed
+  curly-touching-bend-bilateral-motion-serifed
+  curly-touching-bend-motion-serifed
+  curly-touching-bend-serifed
+  curly-touching-bend-serifless
+  curly-touching-bend-top-right-motion-serifed
+  curly-touching-bilateral-motion-serifed
+  curly-touching-motion-serifed
+  curly-touching-serifed
+  curly-touching-serifless
+  curly-touching-top-right-motion-serifed
   curly-turn
   curly-turn-bilateral-motion-serifed
   curly-turn-motion-serifed
@@ -11652,6 +11758,16 @@
   straight-serifed
   straight-serifless
   straight-top-right-motion-serifed
+  straight-touching-bend-bilateral-motion-serifed
+  straight-touching-bend-motion-serifed
+  straight-touching-bend-serifed
+  straight-touching-bend-serifless
+  straight-touching-bend-top-right-motion-serifed
+  straight-touching-bilateral-motion-serifed
+  straight-touching-motion-serifed
+  straight-touching-serifed
+  straight-touching-serifless
+  straight-touching-top-right-motion-serifed
   straight-turn
   straight-turn-bilateral-motion-serifed
   straight-turn-motion-serifed
@@ -13357,6 +13473,12 @@
   curly-serifed
   curly-serifless
   curly-top-right-motion-serifed
+  curly-touching-bilateral-motion-serifed
+  curly-touching-bilateral-top-motion-serifed
+  curly-touching-serifed
+  curly-touching-serifless
+  curly-touching-top-right-motion-serifed
+  curly-touching-unilateral-motion-serifed
   curly-unilateral-motion-serifed
   cursive
   hshaped-bilateral-motion-serifed
@@ -13414,6 +13536,16 @@
   curly-serifed
   curly-serifless
   curly-top-right-motion-serifed
+  curly-touching-bend-bilateral-motion-serifed
+  curly-touching-bend-motion-serifed
+  curly-touching-bend-serifed
+  curly-touching-bend-serifless
+  curly-touching-bend-top-right-motion-serifed
+  curly-touching-bilateral-motion-serifed
+  curly-touching-motion-serifed
+  curly-touching-serifed
+  curly-touching-serifless
+  curly-touching-top-right-motion-serifed
   curly-turn-bilateral-motion-serifed
   curly-turn-motion-serifed
   curly-turn-serifed
@@ -13484,6 +13616,16 @@
   straight-serifed
   straight-serifless
   straight-top-right-motion-serifed
+  straight-touching-bend-bilateral-motion-serifed
+  straight-touching-bend-motion-serifed
+  straight-touching-bend-serifed
+  straight-touching-bend-serifless
+  straight-touching-bend-top-right-motion-serifed
+  straight-touching-bilateral-motion-serifed
+  straight-touching-motion-serifed
+  straight-touching-serifed
+  straight-touching-serifless
+  straight-touching-top-right-motion-serifed
   straight-turn-bilateral-motion-serifed
   straight-turn-motion-serifed
   straight-turn-serifed
