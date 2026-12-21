@@ -80,7 +80,7 @@ _REPO_ROOT = os.path.dirname(_SCRIPTS_DIR)
 
 LXGW_NEO_XIHEI_SCREEN_FULL_FILENAMES: Tuple[str, ...] = ("LXGWNeoXiHeiScreenFull.ttf",)
 MKANAPLUS_FILENAMES: Tuple[str, ...] = ("mkanaplus.ttf", "mkanaplus-regular.ttf")
-NEXSEVKA_FILENAME = "Nexsevka-Regular.ttf"
+NEXSEVKA_FILENAME = "Nexsevka-SemiLight.ttf"
 ARIAL_FILENAMES: Tuple[str, ...] = ("arial.ttf", "Arial.ttf", "ARIAL.TTF")
 JULIAMONO_FILENAME = "JuliaMono-Regular.ttf"
 SEGOE_UI_FILENAMES: Tuple[str, ...] = ("segoeui.ttf", "SegoeUI.ttf", "SEGOEUI.TTF")
@@ -98,6 +98,7 @@ DROID_SANS_FILENAMES: Tuple[str, ...] = (
     "DroidSansFallback.ttf",
     "DroidSans.ttf",
 )
+
 
 def _load_unicode_18_nonspacing_marks() -> dict[int, str]:
     path = Path(__file__).with_name("unicode_18_nonspacing_marks.txt")
@@ -368,9 +369,7 @@ def dakuten_mark_label(cp: int) -> Tuple[str, str, str]:
     ch = chr(cp)
     if cp == CGJ_CP:
         return ch, "COMBINING GRAPHEME JOINER", "CGJ"
-    name = UNICODE_18_NONSPACING_MARKS.get(cp) or unicodedata.name(
-        ch, f"U+{cp:04X}"
-    )
+    name = UNICODE_18_NONSPACING_MARKS.get(cp) or unicodedata.name(ch, f"U+{cp:04X}")
     short = name.split()[-1].replace("-", "") if name else f"{cp:04X}"
     return ch, name, short
 
