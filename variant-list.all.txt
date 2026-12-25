@@ -1500,11 +1500,14 @@
   square
 
 [c] tag=cv16 sampler="c"
-  bilateral-inward-serifed
-  bilateral-serifed
   corner-hooked
   diagonal-cut
-  diamond-body-top-corner-hooked-bottom-corner-hooked
+  diamond-body-corner-hooked
+  diamond-body-diagonal-cut
+  diamond-body-flat-hooked
+  diamond-body-inward-serifed
+  diamond-body-serifed
+  diamond-body-serifless
   diamond-body-top-corner-hooked-bottom-diagonal-cut
   diamond-body-top-corner-hooked-bottom-flat-hooked
   diamond-body-top-corner-hooked-bottom-inward-serifed
@@ -1512,7 +1515,6 @@
   diamond-body-top-corner-hooked-bottom-serifed
   diamond-body-top-corner-hooked-bottom-vertical-cut
   diamond-body-top-diagonal-cut-bottom-corner-hooked
-  diamond-body-top-diagonal-cut-bottom-diagonal-cut
   diamond-body-top-diagonal-cut-bottom-flat-hooked
   diamond-body-top-diagonal-cut-bottom-inward-serifed
   diamond-body-top-diagonal-cut-bottom-rounded
@@ -1520,7 +1522,6 @@
   diamond-body-top-diagonal-cut-bottom-vertical-cut
   diamond-body-top-flat-hooked-bottom-corner-hooked
   diamond-body-top-flat-hooked-bottom-diagonal-cut
-  diamond-body-top-flat-hooked-bottom-flat-hooked
   diamond-body-top-flat-hooked-bottom-inward-serifed
   diamond-body-top-flat-hooked-bottom-rounded
   diamond-body-top-flat-hooked-bottom-serifed
@@ -1528,7 +1529,6 @@
   diamond-body-top-inward-serifed-bottom-corner-hooked
   diamond-body-top-inward-serifed-bottom-diagonal-cut
   diamond-body-top-inward-serifed-bottom-flat-hooked
-  diamond-body-top-inward-serifed-bottom-inward-serifed
   diamond-body-top-inward-serifed-bottom-rounded
   diamond-body-top-inward-serifed-bottom-serifed
   diamond-body-top-inward-serifed-bottom-vertical-cut
@@ -1536,7 +1536,6 @@
   diamond-body-top-rounded-bottom-diagonal-cut
   diamond-body-top-rounded-bottom-flat-hooked
   diamond-body-top-rounded-bottom-inward-serifed
-  diamond-body-top-rounded-bottom-rounded
   diamond-body-top-rounded-bottom-serifed
   diamond-body-top-rounded-bottom-vertical-cut
   diamond-body-top-serifed-bottom-corner-hooked
@@ -1544,7 +1543,6 @@
   diamond-body-top-serifed-bottom-flat-hooked
   diamond-body-top-serifed-bottom-inward-serifed
   diamond-body-top-serifed-bottom-rounded
-  diamond-body-top-serifed-bottom-serifed
   diamond-body-top-serifed-bottom-vertical-cut
   diamond-body-top-vertical-cut-bottom-corner-hooked
   diamond-body-top-vertical-cut-bottom-diagonal-cut
@@ -1552,9 +1550,15 @@
   diamond-body-top-vertical-cut-bottom-inward-serifed
   diamond-body-top-vertical-cut-bottom-rounded
   diamond-body-top-vertical-cut-bottom-serifed
-  diamond-body-top-vertical-cut-bottom-vertical-cut
+  diamond-body-vertical-cut
   flat-hooked
-  round-body-top-corner-hooked-bottom-corner-hooked
+  inward-serifed
+  round-body-corner-hooked
+  round-body-diagonal-cut
+  round-body-flat-hooked
+  round-body-inward-serifed
+  round-body-serifed
+  round-body-serifless
   round-body-top-corner-hooked-bottom-diagonal-cut
   round-body-top-corner-hooked-bottom-flat-hooked
   round-body-top-corner-hooked-bottom-inward-serifed
@@ -1562,7 +1566,6 @@
   round-body-top-corner-hooked-bottom-serifed
   round-body-top-corner-hooked-bottom-vertical-cut
   round-body-top-diagonal-cut-bottom-corner-hooked
-  round-body-top-diagonal-cut-bottom-diagonal-cut
   round-body-top-diagonal-cut-bottom-flat-hooked
   round-body-top-diagonal-cut-bottom-inward-serifed
   round-body-top-diagonal-cut-bottom-rounded
@@ -1570,7 +1573,6 @@
   round-body-top-diagonal-cut-bottom-vertical-cut
   round-body-top-flat-hooked-bottom-corner-hooked
   round-body-top-flat-hooked-bottom-diagonal-cut
-  round-body-top-flat-hooked-bottom-flat-hooked
   round-body-top-flat-hooked-bottom-inward-serifed
   round-body-top-flat-hooked-bottom-rounded
   round-body-top-flat-hooked-bottom-serifed
@@ -1578,7 +1580,6 @@
   round-body-top-inward-serifed-bottom-corner-hooked
   round-body-top-inward-serifed-bottom-diagonal-cut
   round-body-top-inward-serifed-bottom-flat-hooked
-  round-body-top-inward-serifed-bottom-inward-serifed
   round-body-top-inward-serifed-bottom-rounded
   round-body-top-inward-serifed-bottom-serifed
   round-body-top-inward-serifed-bottom-vertical-cut
@@ -1586,7 +1587,6 @@
   round-body-top-rounded-bottom-diagonal-cut
   round-body-top-rounded-bottom-flat-hooked
   round-body-top-rounded-bottom-inward-serifed
-  round-body-top-rounded-bottom-rounded
   round-body-top-rounded-bottom-serifed
   round-body-top-rounded-bottom-vertical-cut
   round-body-top-serifed-bottom-corner-hooked
@@ -1594,7 +1594,6 @@
   round-body-top-serifed-bottom-flat-hooked
   round-body-top-serifed-bottom-inward-serifed
   round-body-top-serifed-bottom-rounded
-  round-body-top-serifed-bottom-serifed
   round-body-top-serifed-bottom-vertical-cut
   round-body-top-vertical-cut-bottom-corner-hooked
   round-body-top-vertical-cut-bottom-diagonal-cut
@@ -1602,9 +1601,9 @@
   round-body-top-vertical-cut-bottom-inward-serifed
   round-body-top-vertical-cut-bottom-rounded
   round-body-top-vertical-cut-bottom-serifed
-  round-body-top-vertical-cut-bottom-vertical-cut
+  round-body-vertical-cut
+  serifed
   serifless
-  top-corner-hooked-bottom-corner-hooked
   top-corner-hooked-bottom-diagonal-cut
   top-corner-hooked-bottom-flat-hooked
   top-corner-hooked-bottom-inward-serifed
@@ -1612,7 +1611,6 @@
   top-corner-hooked-bottom-serifed
   top-corner-hooked-bottom-vertical-cut
   top-diagonal-cut-bottom-corner-hooked
-  top-diagonal-cut-bottom-diagonal-cut
   top-diagonal-cut-bottom-flat-hooked
   top-diagonal-cut-bottom-inward-serifed
   top-diagonal-cut-bottom-rounded
@@ -1620,7 +1618,6 @@
   top-diagonal-cut-bottom-vertical-cut
   top-flat-hooked-bottom-corner-hooked
   top-flat-hooked-bottom-diagonal-cut
-  top-flat-hooked-bottom-flat-hooked
   top-flat-hooked-bottom-inward-serifed
   top-flat-hooked-bottom-rounded
   top-flat-hooked-bottom-serifed
@@ -1628,7 +1625,6 @@
   top-inward-serifed-bottom-corner-hooked
   top-inward-serifed-bottom-diagonal-cut
   top-inward-serifed-bottom-flat-hooked
-  top-inward-serifed-bottom-inward-serifed
   top-inward-serifed-bottom-rounded
   top-inward-serifed-bottom-serifed
   top-inward-serifed-bottom-vertical-cut
@@ -1636,7 +1632,6 @@
   top-rounded-bottom-diagonal-cut
   top-rounded-bottom-flat-hooked
   top-rounded-bottom-inward-serifed
-  top-rounded-bottom-rounded
   top-rounded-bottom-serifed
   top-rounded-bottom-vertical-cut
   top-serifed-bottom-corner-hooked
@@ -1644,7 +1639,6 @@
   top-serifed-bottom-flat-hooked
   top-serifed-bottom-inward-serifed
   top-serifed-bottom-rounded
-  top-serifed-bottom-serifed
   top-serifed-bottom-vertical-cut
   top-vertical-cut-bottom-corner-hooked
   top-vertical-cut-bottom-diagonal-cut
@@ -1652,13 +1646,6 @@
   top-vertical-cut-bottom-inward-serifed
   top-vertical-cut-bottom-rounded
   top-vertical-cut-bottom-serifed
-  top-vertical-cut-bottom-vertical-cut
-  unilateral-inward-serifed
-  unilateral-inward-serifed-corner-hooked
-  unilateral-inward-serifed-flat-hooked
-  unilateral-serifed
-  unilateral-serifed-corner-hooked
-  unilateral-serifed-flat-hooked
   vertical-cut
 
 [capital-a] tag=cv11 sampler="A"
@@ -1744,11 +1731,14 @@
   standard-unilateral-serifed
 
 [capital-c] tag=cv15 sampler="C"
-  bilateral-inward-serifed
-  bilateral-serifed
   corner-hooked
   diagonal-cut
-  diamond-body-top-corner-hooked-bottom-corner-hooked
+  diamond-body-corner-hooked
+  diamond-body-diagonal-cut
+  diamond-body-flat-hooked
+  diamond-body-inward-serifed
+  diamond-body-serifed
+  diamond-body-serifless
   diamond-body-top-corner-hooked-bottom-diagonal-cut
   diamond-body-top-corner-hooked-bottom-flat-hooked
   diamond-body-top-corner-hooked-bottom-inward-serifed
@@ -1756,7 +1746,6 @@
   diamond-body-top-corner-hooked-bottom-serifed
   diamond-body-top-corner-hooked-bottom-vertical-cut
   diamond-body-top-diagonal-cut-bottom-corner-hooked
-  diamond-body-top-diagonal-cut-bottom-diagonal-cut
   diamond-body-top-diagonal-cut-bottom-flat-hooked
   diamond-body-top-diagonal-cut-bottom-inward-serifed
   diamond-body-top-diagonal-cut-bottom-rounded
@@ -1764,7 +1753,6 @@
   diamond-body-top-diagonal-cut-bottom-vertical-cut
   diamond-body-top-flat-hooked-bottom-corner-hooked
   diamond-body-top-flat-hooked-bottom-diagonal-cut
-  diamond-body-top-flat-hooked-bottom-flat-hooked
   diamond-body-top-flat-hooked-bottom-inward-serifed
   diamond-body-top-flat-hooked-bottom-rounded
   diamond-body-top-flat-hooked-bottom-serifed
@@ -1772,7 +1760,6 @@
   diamond-body-top-inward-serifed-bottom-corner-hooked
   diamond-body-top-inward-serifed-bottom-diagonal-cut
   diamond-body-top-inward-serifed-bottom-flat-hooked
-  diamond-body-top-inward-serifed-bottom-inward-serifed
   diamond-body-top-inward-serifed-bottom-rounded
   diamond-body-top-inward-serifed-bottom-serifed
   diamond-body-top-inward-serifed-bottom-vertical-cut
@@ -1780,7 +1767,6 @@
   diamond-body-top-rounded-bottom-diagonal-cut
   diamond-body-top-rounded-bottom-flat-hooked
   diamond-body-top-rounded-bottom-inward-serifed
-  diamond-body-top-rounded-bottom-rounded
   diamond-body-top-rounded-bottom-serifed
   diamond-body-top-rounded-bottom-vertical-cut
   diamond-body-top-serifed-bottom-corner-hooked
@@ -1788,7 +1774,6 @@
   diamond-body-top-serifed-bottom-flat-hooked
   diamond-body-top-serifed-bottom-inward-serifed
   diamond-body-top-serifed-bottom-rounded
-  diamond-body-top-serifed-bottom-serifed
   diamond-body-top-serifed-bottom-vertical-cut
   diamond-body-top-vertical-cut-bottom-corner-hooked
   diamond-body-top-vertical-cut-bottom-diagonal-cut
@@ -1796,9 +1781,15 @@
   diamond-body-top-vertical-cut-bottom-inward-serifed
   diamond-body-top-vertical-cut-bottom-rounded
   diamond-body-top-vertical-cut-bottom-serifed
-  diamond-body-top-vertical-cut-bottom-vertical-cut
+  diamond-body-vertical-cut
   flat-hooked
-  round-body-top-corner-hooked-bottom-corner-hooked
+  inward-serifed
+  round-body-corner-hooked
+  round-body-diagonal-cut
+  round-body-flat-hooked
+  round-body-inward-serifed
+  round-body-serifed
+  round-body-serifless
   round-body-top-corner-hooked-bottom-diagonal-cut
   round-body-top-corner-hooked-bottom-flat-hooked
   round-body-top-corner-hooked-bottom-inward-serifed
@@ -1806,7 +1797,6 @@
   round-body-top-corner-hooked-bottom-serifed
   round-body-top-corner-hooked-bottom-vertical-cut
   round-body-top-diagonal-cut-bottom-corner-hooked
-  round-body-top-diagonal-cut-bottom-diagonal-cut
   round-body-top-diagonal-cut-bottom-flat-hooked
   round-body-top-diagonal-cut-bottom-inward-serifed
   round-body-top-diagonal-cut-bottom-rounded
@@ -1814,7 +1804,6 @@
   round-body-top-diagonal-cut-bottom-vertical-cut
   round-body-top-flat-hooked-bottom-corner-hooked
   round-body-top-flat-hooked-bottom-diagonal-cut
-  round-body-top-flat-hooked-bottom-flat-hooked
   round-body-top-flat-hooked-bottom-inward-serifed
   round-body-top-flat-hooked-bottom-rounded
   round-body-top-flat-hooked-bottom-serifed
@@ -1822,7 +1811,6 @@
   round-body-top-inward-serifed-bottom-corner-hooked
   round-body-top-inward-serifed-bottom-diagonal-cut
   round-body-top-inward-serifed-bottom-flat-hooked
-  round-body-top-inward-serifed-bottom-inward-serifed
   round-body-top-inward-serifed-bottom-rounded
   round-body-top-inward-serifed-bottom-serifed
   round-body-top-inward-serifed-bottom-vertical-cut
@@ -1830,7 +1818,6 @@
   round-body-top-rounded-bottom-diagonal-cut
   round-body-top-rounded-bottom-flat-hooked
   round-body-top-rounded-bottom-inward-serifed
-  round-body-top-rounded-bottom-rounded
   round-body-top-rounded-bottom-serifed
   round-body-top-rounded-bottom-vertical-cut
   round-body-top-serifed-bottom-corner-hooked
@@ -1838,7 +1825,6 @@
   round-body-top-serifed-bottom-flat-hooked
   round-body-top-serifed-bottom-inward-serifed
   round-body-top-serifed-bottom-rounded
-  round-body-top-serifed-bottom-serifed
   round-body-top-serifed-bottom-vertical-cut
   round-body-top-vertical-cut-bottom-corner-hooked
   round-body-top-vertical-cut-bottom-diagonal-cut
@@ -1846,9 +1832,9 @@
   round-body-top-vertical-cut-bottom-inward-serifed
   round-body-top-vertical-cut-bottom-rounded
   round-body-top-vertical-cut-bottom-serifed
-  round-body-top-vertical-cut-bottom-vertical-cut
+  round-body-vertical-cut
+  serifed
   serifless
-  top-corner-hooked-bottom-corner-hooked
   top-corner-hooked-bottom-diagonal-cut
   top-corner-hooked-bottom-flat-hooked
   top-corner-hooked-bottom-inward-serifed
@@ -1856,7 +1842,6 @@
   top-corner-hooked-bottom-serifed
   top-corner-hooked-bottom-vertical-cut
   top-diagonal-cut-bottom-corner-hooked
-  top-diagonal-cut-bottom-diagonal-cut
   top-diagonal-cut-bottom-flat-hooked
   top-diagonal-cut-bottom-inward-serifed
   top-diagonal-cut-bottom-rounded
@@ -1864,7 +1849,6 @@
   top-diagonal-cut-bottom-vertical-cut
   top-flat-hooked-bottom-corner-hooked
   top-flat-hooked-bottom-diagonal-cut
-  top-flat-hooked-bottom-flat-hooked
   top-flat-hooked-bottom-inward-serifed
   top-flat-hooked-bottom-rounded
   top-flat-hooked-bottom-serifed
@@ -1872,7 +1856,6 @@
   top-inward-serifed-bottom-corner-hooked
   top-inward-serifed-bottom-diagonal-cut
   top-inward-serifed-bottom-flat-hooked
-  top-inward-serifed-bottom-inward-serifed
   top-inward-serifed-bottom-rounded
   top-inward-serifed-bottom-serifed
   top-inward-serifed-bottom-vertical-cut
@@ -1880,7 +1863,6 @@
   top-rounded-bottom-diagonal-cut
   top-rounded-bottom-flat-hooked
   top-rounded-bottom-inward-serifed
-  top-rounded-bottom-rounded
   top-rounded-bottom-serifed
   top-rounded-bottom-vertical-cut
   top-serifed-bottom-corner-hooked
@@ -1888,7 +1870,6 @@
   top-serifed-bottom-flat-hooked
   top-serifed-bottom-inward-serifed
   top-serifed-bottom-rounded
-  top-serifed-bottom-serifed
   top-serifed-bottom-vertical-cut
   top-vertical-cut-bottom-corner-hooked
   top-vertical-cut-bottom-diagonal-cut
@@ -1896,13 +1877,6 @@
   top-vertical-cut-bottom-inward-serifed
   top-vertical-cut-bottom-rounded
   top-vertical-cut-bottom-serifed
-  top-vertical-cut-bottom-vertical-cut
-  unilateral-inward-serifed
-  unilateral-inward-serifed-corner-hooked
-  unilateral-inward-serifed-flat-hooked
-  unilateral-serifed
-  unilateral-serifed-corner-hooked
-  unilateral-serifed-flat-hooked
   vertical-cut
 
 [capital-d] tag=cv17 sampler="D"
@@ -3157,13 +3131,18 @@
   straight-top-left-serifed
 
 [capital-s] tag=cv62 sampler="S"
-  bilateral-inward-serifed
-  bilateral-serifed
   corner-hooked
+  diagonal-cut
   flat-hooked
+  inward-serifed
+  serifed
   serifless
-  straight-neck
-  straight-neck-top-corner-hooked-bottom-corner-hooked
+  straight-neck-corner-hooked
+  straight-neck-diagonal-cut
+  straight-neck-flat-hooked
+  straight-neck-inward-serifed
+  straight-neck-serifed
+  straight-neck-serifless
   straight-neck-top-corner-hooked-bottom-diagonal-cut
   straight-neck-top-corner-hooked-bottom-flat-hooked
   straight-neck-top-corner-hooked-bottom-inward-serifed
@@ -3171,7 +3150,6 @@
   straight-neck-top-corner-hooked-bottom-serifed
   straight-neck-top-corner-hooked-bottom-vertical-cut
   straight-neck-top-diagonal-cut-bottom-corner-hooked
-  straight-neck-top-diagonal-cut-bottom-diagonal-cut
   straight-neck-top-diagonal-cut-bottom-flat-hooked
   straight-neck-top-diagonal-cut-bottom-inward-serifed
   straight-neck-top-diagonal-cut-bottom-rounded
@@ -3179,7 +3157,6 @@
   straight-neck-top-diagonal-cut-bottom-vertical-cut
   straight-neck-top-flat-hooked-bottom-corner-hooked
   straight-neck-top-flat-hooked-bottom-diagonal-cut
-  straight-neck-top-flat-hooked-bottom-flat-hooked
   straight-neck-top-flat-hooked-bottom-inward-serifed
   straight-neck-top-flat-hooked-bottom-rounded
   straight-neck-top-flat-hooked-bottom-serifed
@@ -3187,7 +3164,6 @@
   straight-neck-top-inward-serifed-bottom-corner-hooked
   straight-neck-top-inward-serifed-bottom-diagonal-cut
   straight-neck-top-inward-serifed-bottom-flat-hooked
-  straight-neck-top-inward-serifed-bottom-inward-serifed
   straight-neck-top-inward-serifed-bottom-rounded
   straight-neck-top-inward-serifed-bottom-serifed
   straight-neck-top-inward-serifed-bottom-vertical-cut
@@ -3195,7 +3171,6 @@
   straight-neck-top-rounded-bottom-diagonal-cut
   straight-neck-top-rounded-bottom-flat-hooked
   straight-neck-top-rounded-bottom-inward-serifed
-  straight-neck-top-rounded-bottom-rounded
   straight-neck-top-rounded-bottom-serifed
   straight-neck-top-rounded-bottom-vertical-cut
   straight-neck-top-serifed-bottom-corner-hooked
@@ -3203,7 +3178,6 @@
   straight-neck-top-serifed-bottom-flat-hooked
   straight-neck-top-serifed-bottom-inward-serifed
   straight-neck-top-serifed-bottom-rounded
-  straight-neck-top-serifed-bottom-serifed
   straight-neck-top-serifed-bottom-vertical-cut
   straight-neck-top-vertical-cut-bottom-corner-hooked
   straight-neck-top-vertical-cut-bottom-diagonal-cut
@@ -3211,8 +3185,7 @@
   straight-neck-top-vertical-cut-bottom-inward-serifed
   straight-neck-top-vertical-cut-bottom-rounded
   straight-neck-top-vertical-cut-bottom-serifed
-  straight-neck-top-vertical-cut-bottom-vertical-cut
-  top-corner-hooked-bottom-corner-hooked
+  straight-neck-vertical-cut
   top-corner-hooked-bottom-diagonal-cut
   top-corner-hooked-bottom-flat-hooked
   top-corner-hooked-bottom-inward-serifed
@@ -3220,7 +3193,6 @@
   top-corner-hooked-bottom-serifed
   top-corner-hooked-bottom-vertical-cut
   top-diagonal-cut-bottom-corner-hooked
-  top-diagonal-cut-bottom-diagonal-cut
   top-diagonal-cut-bottom-flat-hooked
   top-diagonal-cut-bottom-inward-serifed
   top-diagonal-cut-bottom-rounded
@@ -3228,7 +3200,6 @@
   top-diagonal-cut-bottom-vertical-cut
   top-flat-hooked-bottom-corner-hooked
   top-flat-hooked-bottom-diagonal-cut
-  top-flat-hooked-bottom-flat-hooked
   top-flat-hooked-bottom-inward-serifed
   top-flat-hooked-bottom-rounded
   top-flat-hooked-bottom-serifed
@@ -3236,7 +3207,6 @@
   top-inward-serifed-bottom-corner-hooked
   top-inward-serifed-bottom-diagonal-cut
   top-inward-serifed-bottom-flat-hooked
-  top-inward-serifed-bottom-inward-serifed
   top-inward-serifed-bottom-rounded
   top-inward-serifed-bottom-serifed
   top-inward-serifed-bottom-vertical-cut
@@ -3244,7 +3214,6 @@
   top-rounded-bottom-diagonal-cut
   top-rounded-bottom-flat-hooked
   top-rounded-bottom-inward-serifed
-  top-rounded-bottom-rounded
   top-rounded-bottom-serifed
   top-rounded-bottom-vertical-cut
   top-serifed-bottom-corner-hooked
@@ -3252,7 +3221,6 @@
   top-serifed-bottom-flat-hooked
   top-serifed-bottom-inward-serifed
   top-serifed-bottom-rounded
-  top-serifed-bottom-serifed
   top-serifed-bottom-vertical-cut
   top-vertical-cut-bottom-corner-hooked
   top-vertical-cut-bottom-diagonal-cut
@@ -3260,13 +3228,7 @@
   top-vertical-cut-bottom-inward-serifed
   top-vertical-cut-bottom-rounded
   top-vertical-cut-bottom-serifed
-  top-vertical-cut-bottom-vertical-cut
-  unilateral-inward-serifed
-  unilateral-inward-serifed-corner-hooked
-  unilateral-inward-serifed-flat-hooked
-  unilateral-serifed
-  unilateral-serifed-corner-hooked
-  unilateral-serifed-flat-hooked
+  vertical-cut
 
 [capital-schwa] tag=cv64 sampler="Ə"
   diagonal-crossbar-falling
@@ -3814,24 +3776,6 @@
   curly-serifed
   curly-serifless
   curly-top-right-motion-serifed
-  curly-touching-base-bilateral-motion-serifed
-  curly-touching-base-motion-serifed
-  curly-touching-base-serifed
-  curly-touching-base-top-right-motion-serifed
-  curly-touching-bend-base-bilateral-motion-serifed
-  curly-touching-bend-base-motion-serifed
-  curly-touching-bend-base-serifed
-  curly-touching-bend-base-top-right-motion-serifed
-  curly-touching-bend-bilateral-motion-serifed
-  curly-touching-bend-motion-serifed
-  curly-touching-bend-serifed
-  curly-touching-bend-serifless
-  curly-touching-bend-top-right-motion-serifed
-  curly-touching-bilateral-motion-serifed
-  curly-touching-motion-serifed
-  curly-touching-serifed
-  curly-touching-serifless
-  curly-touching-top-right-motion-serifed
   rounded-base-bilateral-motion-serifed
   rounded-base-motion-serifed
   rounded-base-serifed
@@ -3850,24 +3794,6 @@
   straight-serifed
   straight-serifless
   straight-top-right-motion-serifed
-  straight-touching-base-bilateral-motion-serifed
-  straight-touching-base-motion-serifed
-  straight-touching-base-serifed
-  straight-touching-base-top-right-motion-serifed
-  straight-touching-bend-base-bilateral-motion-serifed
-  straight-touching-bend-base-motion-serifed
-  straight-touching-bend-base-serifed
-  straight-touching-bend-base-top-right-motion-serifed
-  straight-touching-bend-bilateral-motion-serifed
-  straight-touching-bend-motion-serifed
-  straight-touching-bend-serifed
-  straight-touching-bend-serifless
-  straight-touching-bend-top-right-motion-serifed
-  straight-touching-bilateral-motion-serifed
-  straight-touching-motion-serifed
-  straight-touching-serifed
-  straight-touching-serifless
-  straight-touching-top-right-motion-serifed
 
 [capital-z] tag=cv84 sampler="Z"
   curly-bottom-serifed
@@ -4077,22 +4003,20 @@
   triangular-serifless
 
 [cyrl-capital-e] tag=VXBV sampler="Э"
-  bilateral-inward-mid-serifed
-  bilateral-inward-serifed
-  bilateral-mid-serifed
-  bilateral-serifed
   corner-hooked
-  diagonal-crossbar-falling
-  diagonal-crossbar-falling-bilateral-inward-mid-serifed
-  diagonal-crossbar-falling-bilateral-inward-serifed
-  diagonal-crossbar-falling-bilateral-mid-serifed
-  diagonal-crossbar-falling-bilateral-serifed
+  corner-hooked-middle-serifed
   diagonal-crossbar-falling-corner-hooked
+  diagonal-crossbar-falling-corner-hooked-middle-serifed
   diagonal-crossbar-falling-diagonal-cut
+  diagonal-crossbar-falling-diagonal-cut-middle-serifed
   diagonal-crossbar-falling-flat-hooked
-  diagonal-crossbar-falling-middle-serifed
-  diagonal-crossbar-falling-top-corner-hooked-bottom-corner-hooked
-  diagonal-crossbar-falling-top-corner-hooked-bottom-corner-hooked-middle-serifed
+  diagonal-crossbar-falling-flat-hooked-middle-serifed
+  diagonal-crossbar-falling-inward-serifed
+  diagonal-crossbar-falling-inward-serifed-middle-serifed
+  diagonal-crossbar-falling-serifed
+  diagonal-crossbar-falling-serifed-middle-serifed
+  diagonal-crossbar-falling-serifless
+  diagonal-crossbar-falling-serifless-middle-serifed
   diagonal-crossbar-falling-top-corner-hooked-bottom-diagonal-cut
   diagonal-crossbar-falling-top-corner-hooked-bottom-diagonal-cut-middle-serifed
   diagonal-crossbar-falling-top-corner-hooked-bottom-flat-hooked
@@ -4107,8 +4031,6 @@
   diagonal-crossbar-falling-top-corner-hooked-bottom-vertical-cut-middle-serifed
   diagonal-crossbar-falling-top-diagonal-cut-bottom-corner-hooked
   diagonal-crossbar-falling-top-diagonal-cut-bottom-corner-hooked-middle-serifed
-  diagonal-crossbar-falling-top-diagonal-cut-bottom-diagonal-cut
-  diagonal-crossbar-falling-top-diagonal-cut-bottom-diagonal-cut-middle-serifed
   diagonal-crossbar-falling-top-diagonal-cut-bottom-flat-hooked
   diagonal-crossbar-falling-top-diagonal-cut-bottom-flat-hooked-middle-serifed
   diagonal-crossbar-falling-top-diagonal-cut-bottom-inward-serifed
@@ -4123,8 +4045,6 @@
   diagonal-crossbar-falling-top-flat-hooked-bottom-corner-hooked-middle-serifed
   diagonal-crossbar-falling-top-flat-hooked-bottom-diagonal-cut
   diagonal-crossbar-falling-top-flat-hooked-bottom-diagonal-cut-middle-serifed
-  diagonal-crossbar-falling-top-flat-hooked-bottom-flat-hooked
-  diagonal-crossbar-falling-top-flat-hooked-bottom-flat-hooked-middle-serifed
   diagonal-crossbar-falling-top-flat-hooked-bottom-inward-serifed
   diagonal-crossbar-falling-top-flat-hooked-bottom-inward-serifed-middle-serifed
   diagonal-crossbar-falling-top-flat-hooked-bottom-rounded
@@ -4139,8 +4059,6 @@
   diagonal-crossbar-falling-top-inward-serifed-bottom-diagonal-cut-middle-serifed
   diagonal-crossbar-falling-top-inward-serifed-bottom-flat-hooked
   diagonal-crossbar-falling-top-inward-serifed-bottom-flat-hooked-middle-serifed
-  diagonal-crossbar-falling-top-inward-serifed-bottom-inward-serifed
-  diagonal-crossbar-falling-top-inward-serifed-bottom-inward-serifed-middle-serifed
   diagonal-crossbar-falling-top-inward-serifed-bottom-rounded
   diagonal-crossbar-falling-top-inward-serifed-bottom-rounded-middle-serifed
   diagonal-crossbar-falling-top-inward-serifed-bottom-serifed
@@ -4155,8 +4073,6 @@
   diagonal-crossbar-falling-top-rounded-bottom-flat-hooked-middle-serifed
   diagonal-crossbar-falling-top-rounded-bottom-inward-serifed
   diagonal-crossbar-falling-top-rounded-bottom-inward-serifed-middle-serifed
-  diagonal-crossbar-falling-top-rounded-bottom-rounded
-  diagonal-crossbar-falling-top-rounded-bottom-rounded-middle-serifed
   diagonal-crossbar-falling-top-rounded-bottom-serifed
   diagonal-crossbar-falling-top-rounded-bottom-serifed-middle-serifed
   diagonal-crossbar-falling-top-rounded-bottom-vertical-cut
@@ -4171,8 +4087,6 @@
   diagonal-crossbar-falling-top-serifed-bottom-inward-serifed-middle-serifed
   diagonal-crossbar-falling-top-serifed-bottom-rounded
   diagonal-crossbar-falling-top-serifed-bottom-rounded-middle-serifed
-  diagonal-crossbar-falling-top-serifed-bottom-serifed
-  diagonal-crossbar-falling-top-serifed-bottom-serifed-middle-serifed
   diagonal-crossbar-falling-top-serifed-bottom-vertical-cut
   diagonal-crossbar-falling-top-serifed-bottom-vertical-cut-middle-serifed
   diagonal-crossbar-falling-top-vertical-cut-bottom-corner-hooked
@@ -4187,32 +4101,20 @@
   diagonal-crossbar-falling-top-vertical-cut-bottom-rounded-middle-serifed
   diagonal-crossbar-falling-top-vertical-cut-bottom-serifed
   diagonal-crossbar-falling-top-vertical-cut-bottom-serifed-middle-serifed
-  diagonal-crossbar-falling-top-vertical-cut-bottom-vertical-cut
-  diagonal-crossbar-falling-top-vertical-cut-bottom-vertical-cut-middle-serifed
-  diagonal-crossbar-falling-unilateral-bottom-inward-mid-serifed
-  diagonal-crossbar-falling-unilateral-bottom-inward-serifed
-  diagonal-crossbar-falling-unilateral-bottom-mid-serifed
-  diagonal-crossbar-falling-unilateral-bottom-serifed
-  diagonal-crossbar-falling-unilateral-inward-mid-serifed
-  diagonal-crossbar-falling-unilateral-inward-serifed
-  diagonal-crossbar-falling-unilateral-inward-serifed-corner-hooked
-  diagonal-crossbar-falling-unilateral-inward-serifed-flat-hooked
-  diagonal-crossbar-falling-unilateral-mid-serifed
-  diagonal-crossbar-falling-unilateral-serifed
-  diagonal-crossbar-falling-unilateral-serifed-corner-hooked
-  diagonal-crossbar-falling-unilateral-serifed-flat-hooked
   diagonal-crossbar-falling-vertical-cut
-  diagonal-crossbar-rising
-  diagonal-crossbar-rising-bilateral-inward-mid-serifed
-  diagonal-crossbar-rising-bilateral-inward-serifed
-  diagonal-crossbar-rising-bilateral-mid-serifed
-  diagonal-crossbar-rising-bilateral-serifed
+  diagonal-crossbar-falling-vertical-cut-middle-serifed
   diagonal-crossbar-rising-corner-hooked
+  diagonal-crossbar-rising-corner-hooked-middle-serifed
   diagonal-crossbar-rising-diagonal-cut
+  diagonal-crossbar-rising-diagonal-cut-middle-serifed
   diagonal-crossbar-rising-flat-hooked
-  diagonal-crossbar-rising-middle-serifed
-  diagonal-crossbar-rising-top-corner-hooked-bottom-corner-hooked
-  diagonal-crossbar-rising-top-corner-hooked-bottom-corner-hooked-middle-serifed
+  diagonal-crossbar-rising-flat-hooked-middle-serifed
+  diagonal-crossbar-rising-inward-serifed
+  diagonal-crossbar-rising-inward-serifed-middle-serifed
+  diagonal-crossbar-rising-serifed
+  diagonal-crossbar-rising-serifed-middle-serifed
+  diagonal-crossbar-rising-serifless
+  diagonal-crossbar-rising-serifless-middle-serifed
   diagonal-crossbar-rising-top-corner-hooked-bottom-diagonal-cut
   diagonal-crossbar-rising-top-corner-hooked-bottom-diagonal-cut-middle-serifed
   diagonal-crossbar-rising-top-corner-hooked-bottom-flat-hooked
@@ -4227,8 +4129,6 @@
   diagonal-crossbar-rising-top-corner-hooked-bottom-vertical-cut-middle-serifed
   diagonal-crossbar-rising-top-diagonal-cut-bottom-corner-hooked
   diagonal-crossbar-rising-top-diagonal-cut-bottom-corner-hooked-middle-serifed
-  diagonal-crossbar-rising-top-diagonal-cut-bottom-diagonal-cut
-  diagonal-crossbar-rising-top-diagonal-cut-bottom-diagonal-cut-middle-serifed
   diagonal-crossbar-rising-top-diagonal-cut-bottom-flat-hooked
   diagonal-crossbar-rising-top-diagonal-cut-bottom-flat-hooked-middle-serifed
   diagonal-crossbar-rising-top-diagonal-cut-bottom-inward-serifed
@@ -4243,8 +4143,6 @@
   diagonal-crossbar-rising-top-flat-hooked-bottom-corner-hooked-middle-serifed
   diagonal-crossbar-rising-top-flat-hooked-bottom-diagonal-cut
   diagonal-crossbar-rising-top-flat-hooked-bottom-diagonal-cut-middle-serifed
-  diagonal-crossbar-rising-top-flat-hooked-bottom-flat-hooked
-  diagonal-crossbar-rising-top-flat-hooked-bottom-flat-hooked-middle-serifed
   diagonal-crossbar-rising-top-flat-hooked-bottom-inward-serifed
   diagonal-crossbar-rising-top-flat-hooked-bottom-inward-serifed-middle-serifed
   diagonal-crossbar-rising-top-flat-hooked-bottom-rounded
@@ -4259,8 +4157,6 @@
   diagonal-crossbar-rising-top-inward-serifed-bottom-diagonal-cut-middle-serifed
   diagonal-crossbar-rising-top-inward-serifed-bottom-flat-hooked
   diagonal-crossbar-rising-top-inward-serifed-bottom-flat-hooked-middle-serifed
-  diagonal-crossbar-rising-top-inward-serifed-bottom-inward-serifed
-  diagonal-crossbar-rising-top-inward-serifed-bottom-inward-serifed-middle-serifed
   diagonal-crossbar-rising-top-inward-serifed-bottom-rounded
   diagonal-crossbar-rising-top-inward-serifed-bottom-rounded-middle-serifed
   diagonal-crossbar-rising-top-inward-serifed-bottom-serifed
@@ -4275,8 +4171,6 @@
   diagonal-crossbar-rising-top-rounded-bottom-flat-hooked-middle-serifed
   diagonal-crossbar-rising-top-rounded-bottom-inward-serifed
   diagonal-crossbar-rising-top-rounded-bottom-inward-serifed-middle-serifed
-  diagonal-crossbar-rising-top-rounded-bottom-rounded
-  diagonal-crossbar-rising-top-rounded-bottom-rounded-middle-serifed
   diagonal-crossbar-rising-top-rounded-bottom-serifed
   diagonal-crossbar-rising-top-rounded-bottom-serifed-middle-serifed
   diagonal-crossbar-rising-top-rounded-bottom-vertical-cut
@@ -4291,8 +4185,6 @@
   diagonal-crossbar-rising-top-serifed-bottom-inward-serifed-middle-serifed
   diagonal-crossbar-rising-top-serifed-bottom-rounded
   diagonal-crossbar-rising-top-serifed-bottom-rounded-middle-serifed
-  diagonal-crossbar-rising-top-serifed-bottom-serifed
-  diagonal-crossbar-rising-top-serifed-bottom-serifed-middle-serifed
   diagonal-crossbar-rising-top-serifed-bottom-vertical-cut
   diagonal-crossbar-rising-top-serifed-bottom-vertical-cut-middle-serifed
   diagonal-crossbar-rising-top-vertical-cut-bottom-corner-hooked
@@ -4307,24 +4199,24 @@
   diagonal-crossbar-rising-top-vertical-cut-bottom-rounded-middle-serifed
   diagonal-crossbar-rising-top-vertical-cut-bottom-serifed
   diagonal-crossbar-rising-top-vertical-cut-bottom-serifed-middle-serifed
-  diagonal-crossbar-rising-top-vertical-cut-bottom-vertical-cut
-  diagonal-crossbar-rising-top-vertical-cut-bottom-vertical-cut-middle-serifed
-  diagonal-crossbar-rising-unilateral-bottom-inward-mid-serifed
-  diagonal-crossbar-rising-unilateral-bottom-inward-serifed
-  diagonal-crossbar-rising-unilateral-bottom-mid-serifed
-  diagonal-crossbar-rising-unilateral-bottom-serifed
-  diagonal-crossbar-rising-unilateral-inward-mid-serifed
-  diagonal-crossbar-rising-unilateral-inward-serifed
-  diagonal-crossbar-rising-unilateral-inward-serifed-corner-hooked
-  diagonal-crossbar-rising-unilateral-inward-serifed-flat-hooked
-  diagonal-crossbar-rising-unilateral-mid-serifed
-  diagonal-crossbar-rising-unilateral-serifed
-  diagonal-crossbar-rising-unilateral-serifed-corner-hooked
-  diagonal-crossbar-rising-unilateral-serifed-flat-hooked
   diagonal-crossbar-rising-vertical-cut
+  diagonal-crossbar-rising-vertical-cut-middle-serifed
   diagonal-cut
-  diamond-body-diagonal-crossbar-falling-top-corner-hooked-bottom-corner-hooked
-  diamond-body-diagonal-crossbar-falling-top-corner-hooked-bottom-corner-hooked-middle-serifed
+  diagonal-cut-middle-serifed
+  diamond-body-corner-hooked
+  diamond-body-corner-hooked-middle-serifed
+  diamond-body-diagonal-crossbar-falling-corner-hooked
+  diamond-body-diagonal-crossbar-falling-corner-hooked-middle-serifed
+  diamond-body-diagonal-crossbar-falling-diagonal-cut
+  diamond-body-diagonal-crossbar-falling-diagonal-cut-middle-serifed
+  diamond-body-diagonal-crossbar-falling-flat-hooked
+  diamond-body-diagonal-crossbar-falling-flat-hooked-middle-serifed
+  diamond-body-diagonal-crossbar-falling-inward-serifed
+  diamond-body-diagonal-crossbar-falling-inward-serifed-middle-serifed
+  diamond-body-diagonal-crossbar-falling-serifed
+  diamond-body-diagonal-crossbar-falling-serifed-middle-serifed
+  diamond-body-diagonal-crossbar-falling-serifless
+  diamond-body-diagonal-crossbar-falling-serifless-middle-serifed
   diamond-body-diagonal-crossbar-falling-top-corner-hooked-bottom-diagonal-cut
   diamond-body-diagonal-crossbar-falling-top-corner-hooked-bottom-diagonal-cut-middle-serifed
   diamond-body-diagonal-crossbar-falling-top-corner-hooked-bottom-flat-hooked
@@ -4339,8 +4231,6 @@
   diamond-body-diagonal-crossbar-falling-top-corner-hooked-bottom-vertical-cut-middle-serifed
   diamond-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-corner-hooked
   diamond-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-corner-hooked-middle-serifed
-  diamond-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-diagonal-cut
-  diamond-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-diagonal-cut-middle-serifed
   diamond-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-flat-hooked
   diamond-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-flat-hooked-middle-serifed
   diamond-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-inward-serifed
@@ -4355,8 +4245,6 @@
   diamond-body-diagonal-crossbar-falling-top-flat-hooked-bottom-corner-hooked-middle-serifed
   diamond-body-diagonal-crossbar-falling-top-flat-hooked-bottom-diagonal-cut
   diamond-body-diagonal-crossbar-falling-top-flat-hooked-bottom-diagonal-cut-middle-serifed
-  diamond-body-diagonal-crossbar-falling-top-flat-hooked-bottom-flat-hooked
-  diamond-body-diagonal-crossbar-falling-top-flat-hooked-bottom-flat-hooked-middle-serifed
   diamond-body-diagonal-crossbar-falling-top-flat-hooked-bottom-inward-serifed
   diamond-body-diagonal-crossbar-falling-top-flat-hooked-bottom-inward-serifed-middle-serifed
   diamond-body-diagonal-crossbar-falling-top-flat-hooked-bottom-rounded
@@ -4371,8 +4259,6 @@
   diamond-body-diagonal-crossbar-falling-top-inward-serifed-bottom-diagonal-cut-middle-serifed
   diamond-body-diagonal-crossbar-falling-top-inward-serifed-bottom-flat-hooked
   diamond-body-diagonal-crossbar-falling-top-inward-serifed-bottom-flat-hooked-middle-serifed
-  diamond-body-diagonal-crossbar-falling-top-inward-serifed-bottom-inward-serifed
-  diamond-body-diagonal-crossbar-falling-top-inward-serifed-bottom-inward-serifed-middle-serifed
   diamond-body-diagonal-crossbar-falling-top-inward-serifed-bottom-rounded
   diamond-body-diagonal-crossbar-falling-top-inward-serifed-bottom-rounded-middle-serifed
   diamond-body-diagonal-crossbar-falling-top-inward-serifed-bottom-serifed
@@ -4387,8 +4273,6 @@
   diamond-body-diagonal-crossbar-falling-top-rounded-bottom-flat-hooked-middle-serifed
   diamond-body-diagonal-crossbar-falling-top-rounded-bottom-inward-serifed
   diamond-body-diagonal-crossbar-falling-top-rounded-bottom-inward-serifed-middle-serifed
-  diamond-body-diagonal-crossbar-falling-top-rounded-bottom-rounded
-  diamond-body-diagonal-crossbar-falling-top-rounded-bottom-rounded-middle-serifed
   diamond-body-diagonal-crossbar-falling-top-rounded-bottom-serifed
   diamond-body-diagonal-crossbar-falling-top-rounded-bottom-serifed-middle-serifed
   diamond-body-diagonal-crossbar-falling-top-rounded-bottom-vertical-cut
@@ -4403,8 +4287,6 @@
   diamond-body-diagonal-crossbar-falling-top-serifed-bottom-inward-serifed-middle-serifed
   diamond-body-diagonal-crossbar-falling-top-serifed-bottom-rounded
   diamond-body-diagonal-crossbar-falling-top-serifed-bottom-rounded-middle-serifed
-  diamond-body-diagonal-crossbar-falling-top-serifed-bottom-serifed
-  diamond-body-diagonal-crossbar-falling-top-serifed-bottom-serifed-middle-serifed
   diamond-body-diagonal-crossbar-falling-top-serifed-bottom-vertical-cut
   diamond-body-diagonal-crossbar-falling-top-serifed-bottom-vertical-cut-middle-serifed
   diamond-body-diagonal-crossbar-falling-top-vertical-cut-bottom-corner-hooked
@@ -4419,10 +4301,20 @@
   diamond-body-diagonal-crossbar-falling-top-vertical-cut-bottom-rounded-middle-serifed
   diamond-body-diagonal-crossbar-falling-top-vertical-cut-bottom-serifed
   diamond-body-diagonal-crossbar-falling-top-vertical-cut-bottom-serifed-middle-serifed
-  diamond-body-diagonal-crossbar-falling-top-vertical-cut-bottom-vertical-cut
-  diamond-body-diagonal-crossbar-falling-top-vertical-cut-bottom-vertical-cut-middle-serifed
-  diamond-body-diagonal-crossbar-rising-top-corner-hooked-bottom-corner-hooked
-  diamond-body-diagonal-crossbar-rising-top-corner-hooked-bottom-corner-hooked-middle-serifed
+  diamond-body-diagonal-crossbar-falling-vertical-cut
+  diamond-body-diagonal-crossbar-falling-vertical-cut-middle-serifed
+  diamond-body-diagonal-crossbar-rising-corner-hooked
+  diamond-body-diagonal-crossbar-rising-corner-hooked-middle-serifed
+  diamond-body-diagonal-crossbar-rising-diagonal-cut
+  diamond-body-diagonal-crossbar-rising-diagonal-cut-middle-serifed
+  diamond-body-diagonal-crossbar-rising-flat-hooked
+  diamond-body-diagonal-crossbar-rising-flat-hooked-middle-serifed
+  diamond-body-diagonal-crossbar-rising-inward-serifed
+  diamond-body-diagonal-crossbar-rising-inward-serifed-middle-serifed
+  diamond-body-diagonal-crossbar-rising-serifed
+  diamond-body-diagonal-crossbar-rising-serifed-middle-serifed
+  diamond-body-diagonal-crossbar-rising-serifless
+  diamond-body-diagonal-crossbar-rising-serifless-middle-serifed
   diamond-body-diagonal-crossbar-rising-top-corner-hooked-bottom-diagonal-cut
   diamond-body-diagonal-crossbar-rising-top-corner-hooked-bottom-diagonal-cut-middle-serifed
   diamond-body-diagonal-crossbar-rising-top-corner-hooked-bottom-flat-hooked
@@ -4437,8 +4329,6 @@
   diamond-body-diagonal-crossbar-rising-top-corner-hooked-bottom-vertical-cut-middle-serifed
   diamond-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-corner-hooked
   diamond-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-corner-hooked-middle-serifed
-  diamond-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-diagonal-cut
-  diamond-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-diagonal-cut-middle-serifed
   diamond-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-flat-hooked
   diamond-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-flat-hooked-middle-serifed
   diamond-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-inward-serifed
@@ -4453,8 +4343,6 @@
   diamond-body-diagonal-crossbar-rising-top-flat-hooked-bottom-corner-hooked-middle-serifed
   diamond-body-diagonal-crossbar-rising-top-flat-hooked-bottom-diagonal-cut
   diamond-body-diagonal-crossbar-rising-top-flat-hooked-bottom-diagonal-cut-middle-serifed
-  diamond-body-diagonal-crossbar-rising-top-flat-hooked-bottom-flat-hooked
-  diamond-body-diagonal-crossbar-rising-top-flat-hooked-bottom-flat-hooked-middle-serifed
   diamond-body-diagonal-crossbar-rising-top-flat-hooked-bottom-inward-serifed
   diamond-body-diagonal-crossbar-rising-top-flat-hooked-bottom-inward-serifed-middle-serifed
   diamond-body-diagonal-crossbar-rising-top-flat-hooked-bottom-rounded
@@ -4469,8 +4357,6 @@
   diamond-body-diagonal-crossbar-rising-top-inward-serifed-bottom-diagonal-cut-middle-serifed
   diamond-body-diagonal-crossbar-rising-top-inward-serifed-bottom-flat-hooked
   diamond-body-diagonal-crossbar-rising-top-inward-serifed-bottom-flat-hooked-middle-serifed
-  diamond-body-diagonal-crossbar-rising-top-inward-serifed-bottom-inward-serifed
-  diamond-body-diagonal-crossbar-rising-top-inward-serifed-bottom-inward-serifed-middle-serifed
   diamond-body-diagonal-crossbar-rising-top-inward-serifed-bottom-rounded
   diamond-body-diagonal-crossbar-rising-top-inward-serifed-bottom-rounded-middle-serifed
   diamond-body-diagonal-crossbar-rising-top-inward-serifed-bottom-serifed
@@ -4485,8 +4371,6 @@
   diamond-body-diagonal-crossbar-rising-top-rounded-bottom-flat-hooked-middle-serifed
   diamond-body-diagonal-crossbar-rising-top-rounded-bottom-inward-serifed
   diamond-body-diagonal-crossbar-rising-top-rounded-bottom-inward-serifed-middle-serifed
-  diamond-body-diagonal-crossbar-rising-top-rounded-bottom-rounded
-  diamond-body-diagonal-crossbar-rising-top-rounded-bottom-rounded-middle-serifed
   diamond-body-diagonal-crossbar-rising-top-rounded-bottom-serifed
   diamond-body-diagonal-crossbar-rising-top-rounded-bottom-serifed-middle-serifed
   diamond-body-diagonal-crossbar-rising-top-rounded-bottom-vertical-cut
@@ -4501,8 +4385,6 @@
   diamond-body-diagonal-crossbar-rising-top-serifed-bottom-inward-serifed-middle-serifed
   diamond-body-diagonal-crossbar-rising-top-serifed-bottom-rounded
   diamond-body-diagonal-crossbar-rising-top-serifed-bottom-rounded-middle-serifed
-  diamond-body-diagonal-crossbar-rising-top-serifed-bottom-serifed
-  diamond-body-diagonal-crossbar-rising-top-serifed-bottom-serifed-middle-serifed
   diamond-body-diagonal-crossbar-rising-top-serifed-bottom-vertical-cut
   diamond-body-diagonal-crossbar-rising-top-serifed-bottom-vertical-cut-middle-serifed
   diamond-body-diagonal-crossbar-rising-top-vertical-cut-bottom-corner-hooked
@@ -4517,10 +4399,18 @@
   diamond-body-diagonal-crossbar-rising-top-vertical-cut-bottom-rounded-middle-serifed
   diamond-body-diagonal-crossbar-rising-top-vertical-cut-bottom-serifed
   diamond-body-diagonal-crossbar-rising-top-vertical-cut-bottom-serifed-middle-serifed
-  diamond-body-diagonal-crossbar-rising-top-vertical-cut-bottom-vertical-cut
-  diamond-body-diagonal-crossbar-rising-top-vertical-cut-bottom-vertical-cut-middle-serifed
-  diamond-body-top-corner-hooked-bottom-corner-hooked
-  diamond-body-top-corner-hooked-bottom-corner-hooked-middle-serifed
+  diamond-body-diagonal-crossbar-rising-vertical-cut
+  diamond-body-diagonal-crossbar-rising-vertical-cut-middle-serifed
+  diamond-body-diagonal-cut
+  diamond-body-diagonal-cut-middle-serifed
+  diamond-body-flat-hooked
+  diamond-body-flat-hooked-middle-serifed
+  diamond-body-inward-serifed
+  diamond-body-inward-serifed-middle-serifed
+  diamond-body-serifed
+  diamond-body-serifed-middle-serifed
+  diamond-body-serifless
+  diamond-body-serifless-middle-serifed
   diamond-body-top-corner-hooked-bottom-diagonal-cut
   diamond-body-top-corner-hooked-bottom-diagonal-cut-middle-serifed
   diamond-body-top-corner-hooked-bottom-flat-hooked
@@ -4535,8 +4425,6 @@
   diamond-body-top-corner-hooked-bottom-vertical-cut-middle-serifed
   diamond-body-top-diagonal-cut-bottom-corner-hooked
   diamond-body-top-diagonal-cut-bottom-corner-hooked-middle-serifed
-  diamond-body-top-diagonal-cut-bottom-diagonal-cut
-  diamond-body-top-diagonal-cut-bottom-diagonal-cut-middle-serifed
   diamond-body-top-diagonal-cut-bottom-flat-hooked
   diamond-body-top-diagonal-cut-bottom-flat-hooked-middle-serifed
   diamond-body-top-diagonal-cut-bottom-inward-serifed
@@ -4551,8 +4439,6 @@
   diamond-body-top-flat-hooked-bottom-corner-hooked-middle-serifed
   diamond-body-top-flat-hooked-bottom-diagonal-cut
   diamond-body-top-flat-hooked-bottom-diagonal-cut-middle-serifed
-  diamond-body-top-flat-hooked-bottom-flat-hooked
-  diamond-body-top-flat-hooked-bottom-flat-hooked-middle-serifed
   diamond-body-top-flat-hooked-bottom-inward-serifed
   diamond-body-top-flat-hooked-bottom-inward-serifed-middle-serifed
   diamond-body-top-flat-hooked-bottom-rounded
@@ -4567,8 +4453,6 @@
   diamond-body-top-inward-serifed-bottom-diagonal-cut-middle-serifed
   diamond-body-top-inward-serifed-bottom-flat-hooked
   diamond-body-top-inward-serifed-bottom-flat-hooked-middle-serifed
-  diamond-body-top-inward-serifed-bottom-inward-serifed
-  diamond-body-top-inward-serifed-bottom-inward-serifed-middle-serifed
   diamond-body-top-inward-serifed-bottom-rounded
   diamond-body-top-inward-serifed-bottom-rounded-middle-serifed
   diamond-body-top-inward-serifed-bottom-serifed
@@ -4583,8 +4467,6 @@
   diamond-body-top-rounded-bottom-flat-hooked-middle-serifed
   diamond-body-top-rounded-bottom-inward-serifed
   diamond-body-top-rounded-bottom-inward-serifed-middle-serifed
-  diamond-body-top-rounded-bottom-rounded
-  diamond-body-top-rounded-bottom-rounded-middle-serifed
   diamond-body-top-rounded-bottom-serifed
   diamond-body-top-rounded-bottom-serifed-middle-serifed
   diamond-body-top-rounded-bottom-vertical-cut
@@ -4599,8 +4481,6 @@
   diamond-body-top-serifed-bottom-inward-serifed-middle-serifed
   diamond-body-top-serifed-bottom-rounded
   diamond-body-top-serifed-bottom-rounded-middle-serifed
-  diamond-body-top-serifed-bottom-serifed
-  diamond-body-top-serifed-bottom-serifed-middle-serifed
   diamond-body-top-serifed-bottom-vertical-cut
   diamond-body-top-serifed-bottom-vertical-cut-middle-serifed
   diamond-body-top-vertical-cut-bottom-corner-hooked
@@ -4615,12 +4495,26 @@
   diamond-body-top-vertical-cut-bottom-rounded-middle-serifed
   diamond-body-top-vertical-cut-bottom-serifed
   diamond-body-top-vertical-cut-bottom-serifed-middle-serifed
-  diamond-body-top-vertical-cut-bottom-vertical-cut
-  diamond-body-top-vertical-cut-bottom-vertical-cut-middle-serifed
+  diamond-body-vertical-cut
+  diamond-body-vertical-cut-middle-serifed
   flat-hooked
-  middle-serifed
-  round-body-diagonal-crossbar-falling-top-corner-hooked-bottom-corner-hooked
-  round-body-diagonal-crossbar-falling-top-corner-hooked-bottom-corner-hooked-middle-serifed
+  flat-hooked-middle-serifed
+  inward-serifed
+  inward-serifed-middle-serifed
+  round-body-corner-hooked
+  round-body-corner-hooked-middle-serifed
+  round-body-diagonal-crossbar-falling-corner-hooked
+  round-body-diagonal-crossbar-falling-corner-hooked-middle-serifed
+  round-body-diagonal-crossbar-falling-diagonal-cut
+  round-body-diagonal-crossbar-falling-diagonal-cut-middle-serifed
+  round-body-diagonal-crossbar-falling-flat-hooked
+  round-body-diagonal-crossbar-falling-flat-hooked-middle-serifed
+  round-body-diagonal-crossbar-falling-inward-serifed
+  round-body-diagonal-crossbar-falling-inward-serifed-middle-serifed
+  round-body-diagonal-crossbar-falling-serifed
+  round-body-diagonal-crossbar-falling-serifed-middle-serifed
+  round-body-diagonal-crossbar-falling-serifless
+  round-body-diagonal-crossbar-falling-serifless-middle-serifed
   round-body-diagonal-crossbar-falling-top-corner-hooked-bottom-diagonal-cut
   round-body-diagonal-crossbar-falling-top-corner-hooked-bottom-diagonal-cut-middle-serifed
   round-body-diagonal-crossbar-falling-top-corner-hooked-bottom-flat-hooked
@@ -4635,8 +4529,6 @@
   round-body-diagonal-crossbar-falling-top-corner-hooked-bottom-vertical-cut-middle-serifed
   round-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-corner-hooked
   round-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-corner-hooked-middle-serifed
-  round-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-diagonal-cut
-  round-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-diagonal-cut-middle-serifed
   round-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-flat-hooked
   round-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-flat-hooked-middle-serifed
   round-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-inward-serifed
@@ -4651,8 +4543,6 @@
   round-body-diagonal-crossbar-falling-top-flat-hooked-bottom-corner-hooked-middle-serifed
   round-body-diagonal-crossbar-falling-top-flat-hooked-bottom-diagonal-cut
   round-body-diagonal-crossbar-falling-top-flat-hooked-bottom-diagonal-cut-middle-serifed
-  round-body-diagonal-crossbar-falling-top-flat-hooked-bottom-flat-hooked
-  round-body-diagonal-crossbar-falling-top-flat-hooked-bottom-flat-hooked-middle-serifed
   round-body-diagonal-crossbar-falling-top-flat-hooked-bottom-inward-serifed
   round-body-diagonal-crossbar-falling-top-flat-hooked-bottom-inward-serifed-middle-serifed
   round-body-diagonal-crossbar-falling-top-flat-hooked-bottom-rounded
@@ -4667,8 +4557,6 @@
   round-body-diagonal-crossbar-falling-top-inward-serifed-bottom-diagonal-cut-middle-serifed
   round-body-diagonal-crossbar-falling-top-inward-serifed-bottom-flat-hooked
   round-body-diagonal-crossbar-falling-top-inward-serifed-bottom-flat-hooked-middle-serifed
-  round-body-diagonal-crossbar-falling-top-inward-serifed-bottom-inward-serifed
-  round-body-diagonal-crossbar-falling-top-inward-serifed-bottom-inward-serifed-middle-serifed
   round-body-diagonal-crossbar-falling-top-inward-serifed-bottom-rounded
   round-body-diagonal-crossbar-falling-top-inward-serifed-bottom-rounded-middle-serifed
   round-body-diagonal-crossbar-falling-top-inward-serifed-bottom-serifed
@@ -4683,8 +4571,6 @@
   round-body-diagonal-crossbar-falling-top-rounded-bottom-flat-hooked-middle-serifed
   round-body-diagonal-crossbar-falling-top-rounded-bottom-inward-serifed
   round-body-diagonal-crossbar-falling-top-rounded-bottom-inward-serifed-middle-serifed
-  round-body-diagonal-crossbar-falling-top-rounded-bottom-rounded
-  round-body-diagonal-crossbar-falling-top-rounded-bottom-rounded-middle-serifed
   round-body-diagonal-crossbar-falling-top-rounded-bottom-serifed
   round-body-diagonal-crossbar-falling-top-rounded-bottom-serifed-middle-serifed
   round-body-diagonal-crossbar-falling-top-rounded-bottom-vertical-cut
@@ -4699,8 +4585,6 @@
   round-body-diagonal-crossbar-falling-top-serifed-bottom-inward-serifed-middle-serifed
   round-body-diagonal-crossbar-falling-top-serifed-bottom-rounded
   round-body-diagonal-crossbar-falling-top-serifed-bottom-rounded-middle-serifed
-  round-body-diagonal-crossbar-falling-top-serifed-bottom-serifed
-  round-body-diagonal-crossbar-falling-top-serifed-bottom-serifed-middle-serifed
   round-body-diagonal-crossbar-falling-top-serifed-bottom-vertical-cut
   round-body-diagonal-crossbar-falling-top-serifed-bottom-vertical-cut-middle-serifed
   round-body-diagonal-crossbar-falling-top-vertical-cut-bottom-corner-hooked
@@ -4715,10 +4599,20 @@
   round-body-diagonal-crossbar-falling-top-vertical-cut-bottom-rounded-middle-serifed
   round-body-diagonal-crossbar-falling-top-vertical-cut-bottom-serifed
   round-body-diagonal-crossbar-falling-top-vertical-cut-bottom-serifed-middle-serifed
-  round-body-diagonal-crossbar-falling-top-vertical-cut-bottom-vertical-cut
-  round-body-diagonal-crossbar-falling-top-vertical-cut-bottom-vertical-cut-middle-serifed
-  round-body-diagonal-crossbar-rising-top-corner-hooked-bottom-corner-hooked
-  round-body-diagonal-crossbar-rising-top-corner-hooked-bottom-corner-hooked-middle-serifed
+  round-body-diagonal-crossbar-falling-vertical-cut
+  round-body-diagonal-crossbar-falling-vertical-cut-middle-serifed
+  round-body-diagonal-crossbar-rising-corner-hooked
+  round-body-diagonal-crossbar-rising-corner-hooked-middle-serifed
+  round-body-diagonal-crossbar-rising-diagonal-cut
+  round-body-diagonal-crossbar-rising-diagonal-cut-middle-serifed
+  round-body-diagonal-crossbar-rising-flat-hooked
+  round-body-diagonal-crossbar-rising-flat-hooked-middle-serifed
+  round-body-diagonal-crossbar-rising-inward-serifed
+  round-body-diagonal-crossbar-rising-inward-serifed-middle-serifed
+  round-body-diagonal-crossbar-rising-serifed
+  round-body-diagonal-crossbar-rising-serifed-middle-serifed
+  round-body-diagonal-crossbar-rising-serifless
+  round-body-diagonal-crossbar-rising-serifless-middle-serifed
   round-body-diagonal-crossbar-rising-top-corner-hooked-bottom-diagonal-cut
   round-body-diagonal-crossbar-rising-top-corner-hooked-bottom-diagonal-cut-middle-serifed
   round-body-diagonal-crossbar-rising-top-corner-hooked-bottom-flat-hooked
@@ -4733,8 +4627,6 @@
   round-body-diagonal-crossbar-rising-top-corner-hooked-bottom-vertical-cut-middle-serifed
   round-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-corner-hooked
   round-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-corner-hooked-middle-serifed
-  round-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-diagonal-cut
-  round-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-diagonal-cut-middle-serifed
   round-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-flat-hooked
   round-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-flat-hooked-middle-serifed
   round-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-inward-serifed
@@ -4749,8 +4641,6 @@
   round-body-diagonal-crossbar-rising-top-flat-hooked-bottom-corner-hooked-middle-serifed
   round-body-diagonal-crossbar-rising-top-flat-hooked-bottom-diagonal-cut
   round-body-diagonal-crossbar-rising-top-flat-hooked-bottom-diagonal-cut-middle-serifed
-  round-body-diagonal-crossbar-rising-top-flat-hooked-bottom-flat-hooked
-  round-body-diagonal-crossbar-rising-top-flat-hooked-bottom-flat-hooked-middle-serifed
   round-body-diagonal-crossbar-rising-top-flat-hooked-bottom-inward-serifed
   round-body-diagonal-crossbar-rising-top-flat-hooked-bottom-inward-serifed-middle-serifed
   round-body-diagonal-crossbar-rising-top-flat-hooked-bottom-rounded
@@ -4765,8 +4655,6 @@
   round-body-diagonal-crossbar-rising-top-inward-serifed-bottom-diagonal-cut-middle-serifed
   round-body-diagonal-crossbar-rising-top-inward-serifed-bottom-flat-hooked
   round-body-diagonal-crossbar-rising-top-inward-serifed-bottom-flat-hooked-middle-serifed
-  round-body-diagonal-crossbar-rising-top-inward-serifed-bottom-inward-serifed
-  round-body-diagonal-crossbar-rising-top-inward-serifed-bottom-inward-serifed-middle-serifed
   round-body-diagonal-crossbar-rising-top-inward-serifed-bottom-rounded
   round-body-diagonal-crossbar-rising-top-inward-serifed-bottom-rounded-middle-serifed
   round-body-diagonal-crossbar-rising-top-inward-serifed-bottom-serifed
@@ -4781,8 +4669,6 @@
   round-body-diagonal-crossbar-rising-top-rounded-bottom-flat-hooked-middle-serifed
   round-body-diagonal-crossbar-rising-top-rounded-bottom-inward-serifed
   round-body-diagonal-crossbar-rising-top-rounded-bottom-inward-serifed-middle-serifed
-  round-body-diagonal-crossbar-rising-top-rounded-bottom-rounded
-  round-body-diagonal-crossbar-rising-top-rounded-bottom-rounded-middle-serifed
   round-body-diagonal-crossbar-rising-top-rounded-bottom-serifed
   round-body-diagonal-crossbar-rising-top-rounded-bottom-serifed-middle-serifed
   round-body-diagonal-crossbar-rising-top-rounded-bottom-vertical-cut
@@ -4797,8 +4683,6 @@
   round-body-diagonal-crossbar-rising-top-serifed-bottom-inward-serifed-middle-serifed
   round-body-diagonal-crossbar-rising-top-serifed-bottom-rounded
   round-body-diagonal-crossbar-rising-top-serifed-bottom-rounded-middle-serifed
-  round-body-diagonal-crossbar-rising-top-serifed-bottom-serifed
-  round-body-diagonal-crossbar-rising-top-serifed-bottom-serifed-middle-serifed
   round-body-diagonal-crossbar-rising-top-serifed-bottom-vertical-cut
   round-body-diagonal-crossbar-rising-top-serifed-bottom-vertical-cut-middle-serifed
   round-body-diagonal-crossbar-rising-top-vertical-cut-bottom-corner-hooked
@@ -4813,10 +4697,18 @@
   round-body-diagonal-crossbar-rising-top-vertical-cut-bottom-rounded-middle-serifed
   round-body-diagonal-crossbar-rising-top-vertical-cut-bottom-serifed
   round-body-diagonal-crossbar-rising-top-vertical-cut-bottom-serifed-middle-serifed
-  round-body-diagonal-crossbar-rising-top-vertical-cut-bottom-vertical-cut
-  round-body-diagonal-crossbar-rising-top-vertical-cut-bottom-vertical-cut-middle-serifed
-  round-body-top-corner-hooked-bottom-corner-hooked
-  round-body-top-corner-hooked-bottom-corner-hooked-middle-serifed
+  round-body-diagonal-crossbar-rising-vertical-cut
+  round-body-diagonal-crossbar-rising-vertical-cut-middle-serifed
+  round-body-diagonal-cut
+  round-body-diagonal-cut-middle-serifed
+  round-body-flat-hooked
+  round-body-flat-hooked-middle-serifed
+  round-body-inward-serifed
+  round-body-inward-serifed-middle-serifed
+  round-body-serifed
+  round-body-serifed-middle-serifed
+  round-body-serifless
+  round-body-serifless-middle-serifed
   round-body-top-corner-hooked-bottom-diagonal-cut
   round-body-top-corner-hooked-bottom-diagonal-cut-middle-serifed
   round-body-top-corner-hooked-bottom-flat-hooked
@@ -4831,8 +4723,6 @@
   round-body-top-corner-hooked-bottom-vertical-cut-middle-serifed
   round-body-top-diagonal-cut-bottom-corner-hooked
   round-body-top-diagonal-cut-bottom-corner-hooked-middle-serifed
-  round-body-top-diagonal-cut-bottom-diagonal-cut
-  round-body-top-diagonal-cut-bottom-diagonal-cut-middle-serifed
   round-body-top-diagonal-cut-bottom-flat-hooked
   round-body-top-diagonal-cut-bottom-flat-hooked-middle-serifed
   round-body-top-diagonal-cut-bottom-inward-serifed
@@ -4847,8 +4737,6 @@
   round-body-top-flat-hooked-bottom-corner-hooked-middle-serifed
   round-body-top-flat-hooked-bottom-diagonal-cut
   round-body-top-flat-hooked-bottom-diagonal-cut-middle-serifed
-  round-body-top-flat-hooked-bottom-flat-hooked
-  round-body-top-flat-hooked-bottom-flat-hooked-middle-serifed
   round-body-top-flat-hooked-bottom-inward-serifed
   round-body-top-flat-hooked-bottom-inward-serifed-middle-serifed
   round-body-top-flat-hooked-bottom-rounded
@@ -4863,8 +4751,6 @@
   round-body-top-inward-serifed-bottom-diagonal-cut-middle-serifed
   round-body-top-inward-serifed-bottom-flat-hooked
   round-body-top-inward-serifed-bottom-flat-hooked-middle-serifed
-  round-body-top-inward-serifed-bottom-inward-serifed
-  round-body-top-inward-serifed-bottom-inward-serifed-middle-serifed
   round-body-top-inward-serifed-bottom-rounded
   round-body-top-inward-serifed-bottom-rounded-middle-serifed
   round-body-top-inward-serifed-bottom-serifed
@@ -4879,8 +4765,6 @@
   round-body-top-rounded-bottom-flat-hooked-middle-serifed
   round-body-top-rounded-bottom-inward-serifed
   round-body-top-rounded-bottom-inward-serifed-middle-serifed
-  round-body-top-rounded-bottom-rounded
-  round-body-top-rounded-bottom-rounded-middle-serifed
   round-body-top-rounded-bottom-serifed
   round-body-top-rounded-bottom-serifed-middle-serifed
   round-body-top-rounded-bottom-vertical-cut
@@ -4895,8 +4779,6 @@
   round-body-top-serifed-bottom-inward-serifed-middle-serifed
   round-body-top-serifed-bottom-rounded
   round-body-top-serifed-bottom-rounded-middle-serifed
-  round-body-top-serifed-bottom-serifed
-  round-body-top-serifed-bottom-serifed-middle-serifed
   round-body-top-serifed-bottom-vertical-cut
   round-body-top-serifed-bottom-vertical-cut-middle-serifed
   round-body-top-vertical-cut-bottom-corner-hooked
@@ -4911,11 +4793,12 @@
   round-body-top-vertical-cut-bottom-rounded-middle-serifed
   round-body-top-vertical-cut-bottom-serifed
   round-body-top-vertical-cut-bottom-serifed-middle-serifed
-  round-body-top-vertical-cut-bottom-vertical-cut
-  round-body-top-vertical-cut-bottom-vertical-cut-middle-serifed
+  round-body-vertical-cut
+  round-body-vertical-cut-middle-serifed
+  serifed
+  serifed-middle-serifed
   serifless
-  top-corner-hooked-bottom-corner-hooked
-  top-corner-hooked-bottom-corner-hooked-middle-serifed
+  serifless-middle-serifed
   top-corner-hooked-bottom-diagonal-cut
   top-corner-hooked-bottom-diagonal-cut-middle-serifed
   top-corner-hooked-bottom-flat-hooked
@@ -4930,8 +4813,6 @@
   top-corner-hooked-bottom-vertical-cut-middle-serifed
   top-diagonal-cut-bottom-corner-hooked
   top-diagonal-cut-bottom-corner-hooked-middle-serifed
-  top-diagonal-cut-bottom-diagonal-cut
-  top-diagonal-cut-bottom-diagonal-cut-middle-serifed
   top-diagonal-cut-bottom-flat-hooked
   top-diagonal-cut-bottom-flat-hooked-middle-serifed
   top-diagonal-cut-bottom-inward-serifed
@@ -4946,8 +4827,6 @@
   top-flat-hooked-bottom-corner-hooked-middle-serifed
   top-flat-hooked-bottom-diagonal-cut
   top-flat-hooked-bottom-diagonal-cut-middle-serifed
-  top-flat-hooked-bottom-flat-hooked
-  top-flat-hooked-bottom-flat-hooked-middle-serifed
   top-flat-hooked-bottom-inward-serifed
   top-flat-hooked-bottom-inward-serifed-middle-serifed
   top-flat-hooked-bottom-rounded
@@ -4962,8 +4841,6 @@
   top-inward-serifed-bottom-diagonal-cut-middle-serifed
   top-inward-serifed-bottom-flat-hooked
   top-inward-serifed-bottom-flat-hooked-middle-serifed
-  top-inward-serifed-bottom-inward-serifed
-  top-inward-serifed-bottom-inward-serifed-middle-serifed
   top-inward-serifed-bottom-rounded
   top-inward-serifed-bottom-rounded-middle-serifed
   top-inward-serifed-bottom-serifed
@@ -4978,8 +4855,6 @@
   top-rounded-bottom-flat-hooked-middle-serifed
   top-rounded-bottom-inward-serifed
   top-rounded-bottom-inward-serifed-middle-serifed
-  top-rounded-bottom-rounded
-  top-rounded-bottom-rounded-middle-serifed
   top-rounded-bottom-serifed
   top-rounded-bottom-serifed-middle-serifed
   top-rounded-bottom-vertical-cut
@@ -4994,8 +4869,6 @@
   top-serifed-bottom-inward-serifed-middle-serifed
   top-serifed-bottom-rounded
   top-serifed-bottom-rounded-middle-serifed
-  top-serifed-bottom-serifed
-  top-serifed-bottom-serifed-middle-serifed
   top-serifed-bottom-vertical-cut
   top-serifed-bottom-vertical-cut-middle-serifed
   top-vertical-cut-bottom-corner-hooked
@@ -5010,21 +4883,8 @@
   top-vertical-cut-bottom-rounded-middle-serifed
   top-vertical-cut-bottom-serifed
   top-vertical-cut-bottom-serifed-middle-serifed
-  top-vertical-cut-bottom-vertical-cut
-  top-vertical-cut-bottom-vertical-cut-middle-serifed
-  unilateral-bottom-inward-mid-serifed
-  unilateral-bottom-inward-serifed
-  unilateral-bottom-mid-serifed
-  unilateral-bottom-serifed
-  unilateral-inward-mid-serifed
-  unilateral-inward-serifed
-  unilateral-inward-serifed-corner-hooked
-  unilateral-inward-serifed-flat-hooked
-  unilateral-mid-serifed
-  unilateral-serifed
-  unilateral-serifed-corner-hooked
-  unilateral-serifed-flat-hooked
   vertical-cut
+  vertical-cut-middle-serifed
 
 [cyrl-capital-el] tag=VXBY sampler="Л"
   curly-motion-serifed
@@ -5342,6 +5202,11 @@
   casual-serifless
   casual-top-left-serifed
   casual-top-right-motion-serifed
+  casual-touching-bilateral-motion-serifed
+  casual-touching-motion-serifed
+  casual-touching-serifed
+  casual-touching-serifless
+  casual-touching-top-right-motion-serifed
   casual-turn-bilateral-motion-serifed
   casual-turn-motion-serifed
   casual-turn-serifed
@@ -5733,12 +5598,12 @@
   rounded-toothless-rounded-serifless-i-top-right-motion-serifed
 
 [cyrl-capital-ze] tag=VXCW sampler="З"
-  bilateral-inward-serifed
-  bilateral-serifed
   corner-hooked
+  diagonal-cut
   flat-hooked
+  inward-serifed
+  serifed
   serifless
-  top-corner-hooked-bottom-corner-hooked
   top-corner-hooked-bottom-diagonal-cut
   top-corner-hooked-bottom-flat-hooked
   top-corner-hooked-bottom-inward-serifed
@@ -5746,7 +5611,6 @@
   top-corner-hooked-bottom-serifed
   top-corner-hooked-bottom-vertical-cut
   top-diagonal-cut-bottom-corner-hooked
-  top-diagonal-cut-bottom-diagonal-cut
   top-diagonal-cut-bottom-flat-hooked
   top-diagonal-cut-bottom-inward-serifed
   top-diagonal-cut-bottom-rounded
@@ -5754,7 +5618,6 @@
   top-diagonal-cut-bottom-vertical-cut
   top-flat-hooked-bottom-corner-hooked
   top-flat-hooked-bottom-diagonal-cut
-  top-flat-hooked-bottom-flat-hooked
   top-flat-hooked-bottom-inward-serifed
   top-flat-hooked-bottom-rounded
   top-flat-hooked-bottom-serifed
@@ -5762,7 +5625,6 @@
   top-inward-serifed-bottom-corner-hooked
   top-inward-serifed-bottom-diagonal-cut
   top-inward-serifed-bottom-flat-hooked
-  top-inward-serifed-bottom-inward-serifed
   top-inward-serifed-bottom-rounded
   top-inward-serifed-bottom-serifed
   top-inward-serifed-bottom-vertical-cut
@@ -5770,7 +5632,6 @@
   top-rounded-bottom-diagonal-cut
   top-rounded-bottom-flat-hooked
   top-rounded-bottom-inward-serifed
-  top-rounded-bottom-rounded
   top-rounded-bottom-serifed
   top-rounded-bottom-vertical-cut
   top-serifed-bottom-corner-hooked
@@ -5778,7 +5639,6 @@
   top-serifed-bottom-flat-hooked
   top-serifed-bottom-inward-serifed
   top-serifed-bottom-rounded
-  top-serifed-bottom-serifed
   top-serifed-bottom-vertical-cut
   top-vertical-cut-bottom-corner-hooked
   top-vertical-cut-bottom-diagonal-cut
@@ -5786,19 +5646,7 @@
   top-vertical-cut-bottom-inward-serifed
   top-vertical-cut-bottom-rounded
   top-vertical-cut-bottom-serifed
-  top-vertical-cut-bottom-vertical-cut
-  unilateral-bottom-inward-serifed
-  unilateral-bottom-inward-serifed-corner-hooked
-  unilateral-bottom-inward-serifed-flat-hooked
-  unilateral-bottom-serifed
-  unilateral-bottom-serifed-corner-hooked
-  unilateral-bottom-serifed-flat-hooked
-  unilateral-inward-serifed
-  unilateral-inward-serifed-corner-hooked
-  unilateral-inward-serifed-flat-hooked
-  unilateral-serifed
-  unilateral-serifed-corner-hooked
-  unilateral-serifed-flat-hooked
+  vertical-cut
 
 [cyrl-capital-zhe] tag=VXCY sampler="Ж"
   asymmetric-bottom
@@ -6099,21 +5947,16 @@
   triangular-serifless
 
 [cyrl-e] tag=VXBW sampler="э"
-  bilateral-inward-mid-serifed
-  bilateral-inward-serifed
-  bilateral-mid-serifed
-  bilateral-serifed
   corner-hooked
-  diagonal-crossbar-falling
-  diagonal-crossbar-falling-bilateral-inward-mid-serifed
-  diagonal-crossbar-falling-bilateral-inward-serifed
-  diagonal-crossbar-falling-bilateral-mid-serifed
-  diagonal-crossbar-falling-bilateral-serifed
   diagonal-crossbar-falling-corner-hooked
   diagonal-crossbar-falling-diagonal-cut
   diagonal-crossbar-falling-flat-hooked
+  diagonal-crossbar-falling-inward-serifed
+  diagonal-crossbar-falling-inward-serifed-middle-serifed
   diagonal-crossbar-falling-middle-serifed
-  diagonal-crossbar-falling-top-corner-hooked-bottom-corner-hooked
+  diagonal-crossbar-falling-serifed
+  diagonal-crossbar-falling-serifed-middle-serifed
+  diagonal-crossbar-falling-serifless
   diagonal-crossbar-falling-top-corner-hooked-bottom-diagonal-cut
   diagonal-crossbar-falling-top-corner-hooked-bottom-flat-hooked
   diagonal-crossbar-falling-top-corner-hooked-bottom-inward-serifed
@@ -6121,7 +5964,6 @@
   diagonal-crossbar-falling-top-corner-hooked-bottom-serifed
   diagonal-crossbar-falling-top-corner-hooked-bottom-vertical-cut
   diagonal-crossbar-falling-top-diagonal-cut-bottom-corner-hooked
-  diagonal-crossbar-falling-top-diagonal-cut-bottom-diagonal-cut
   diagonal-crossbar-falling-top-diagonal-cut-bottom-flat-hooked
   diagonal-crossbar-falling-top-diagonal-cut-bottom-inward-serifed
   diagonal-crossbar-falling-top-diagonal-cut-bottom-rounded
@@ -6129,7 +5971,6 @@
   diagonal-crossbar-falling-top-diagonal-cut-bottom-vertical-cut
   diagonal-crossbar-falling-top-flat-hooked-bottom-corner-hooked
   diagonal-crossbar-falling-top-flat-hooked-bottom-diagonal-cut
-  diagonal-crossbar-falling-top-flat-hooked-bottom-flat-hooked
   diagonal-crossbar-falling-top-flat-hooked-bottom-inward-serifed
   diagonal-crossbar-falling-top-flat-hooked-bottom-rounded
   diagonal-crossbar-falling-top-flat-hooked-bottom-serifed
@@ -6137,23 +5978,24 @@
   diagonal-crossbar-falling-top-inward-serifed-bottom-corner-hooked
   diagonal-crossbar-falling-top-inward-serifed-bottom-diagonal-cut
   diagonal-crossbar-falling-top-inward-serifed-bottom-flat-hooked
-  diagonal-crossbar-falling-top-inward-serifed-bottom-inward-serifed
   diagonal-crossbar-falling-top-inward-serifed-bottom-rounded
+  diagonal-crossbar-falling-top-inward-serifed-bottom-rounded-middle-serifed
   diagonal-crossbar-falling-top-inward-serifed-bottom-serifed
   diagonal-crossbar-falling-top-inward-serifed-bottom-vertical-cut
   diagonal-crossbar-falling-top-rounded-bottom-corner-hooked
   diagonal-crossbar-falling-top-rounded-bottom-diagonal-cut
   diagonal-crossbar-falling-top-rounded-bottom-flat-hooked
   diagonal-crossbar-falling-top-rounded-bottom-inward-serifed
-  diagonal-crossbar-falling-top-rounded-bottom-rounded
+  diagonal-crossbar-falling-top-rounded-bottom-inward-serifed-middle-serifed
   diagonal-crossbar-falling-top-rounded-bottom-serifed
+  diagonal-crossbar-falling-top-rounded-bottom-serifed-middle-serifed
   diagonal-crossbar-falling-top-rounded-bottom-vertical-cut
   diagonal-crossbar-falling-top-serifed-bottom-corner-hooked
   diagonal-crossbar-falling-top-serifed-bottom-diagonal-cut
   diagonal-crossbar-falling-top-serifed-bottom-flat-hooked
   diagonal-crossbar-falling-top-serifed-bottom-inward-serifed
   diagonal-crossbar-falling-top-serifed-bottom-rounded
-  diagonal-crossbar-falling-top-serifed-bottom-serifed
+  diagonal-crossbar-falling-top-serifed-bottom-rounded-middle-serifed
   diagonal-crossbar-falling-top-serifed-bottom-vertical-cut
   diagonal-crossbar-falling-top-vertical-cut-bottom-corner-hooked
   diagonal-crossbar-falling-top-vertical-cut-bottom-diagonal-cut
@@ -6161,30 +6003,16 @@
   diagonal-crossbar-falling-top-vertical-cut-bottom-inward-serifed
   diagonal-crossbar-falling-top-vertical-cut-bottom-rounded
   diagonal-crossbar-falling-top-vertical-cut-bottom-serifed
-  diagonal-crossbar-falling-top-vertical-cut-bottom-vertical-cut
-  diagonal-crossbar-falling-unilateral-bottom-inward-mid-serifed
-  diagonal-crossbar-falling-unilateral-bottom-inward-serifed
-  diagonal-crossbar-falling-unilateral-bottom-mid-serifed
-  diagonal-crossbar-falling-unilateral-bottom-serifed
-  diagonal-crossbar-falling-unilateral-inward-mid-serifed
-  diagonal-crossbar-falling-unilateral-inward-serifed
-  diagonal-crossbar-falling-unilateral-inward-serifed-corner-hooked
-  diagonal-crossbar-falling-unilateral-inward-serifed-flat-hooked
-  diagonal-crossbar-falling-unilateral-mid-serifed
-  diagonal-crossbar-falling-unilateral-serifed
-  diagonal-crossbar-falling-unilateral-serifed-corner-hooked
-  diagonal-crossbar-falling-unilateral-serifed-flat-hooked
   diagonal-crossbar-falling-vertical-cut
-  diagonal-crossbar-rising
-  diagonal-crossbar-rising-bilateral-inward-mid-serifed
-  diagonal-crossbar-rising-bilateral-inward-serifed
-  diagonal-crossbar-rising-bilateral-mid-serifed
-  diagonal-crossbar-rising-bilateral-serifed
   diagonal-crossbar-rising-corner-hooked
   diagonal-crossbar-rising-diagonal-cut
   diagonal-crossbar-rising-flat-hooked
+  diagonal-crossbar-rising-inward-serifed
+  diagonal-crossbar-rising-inward-serifed-middle-serifed
   diagonal-crossbar-rising-middle-serifed
-  diagonal-crossbar-rising-top-corner-hooked-bottom-corner-hooked
+  diagonal-crossbar-rising-serifed
+  diagonal-crossbar-rising-serifed-middle-serifed
+  diagonal-crossbar-rising-serifless
   diagonal-crossbar-rising-top-corner-hooked-bottom-diagonal-cut
   diagonal-crossbar-rising-top-corner-hooked-bottom-flat-hooked
   diagonal-crossbar-rising-top-corner-hooked-bottom-inward-serifed
@@ -6192,7 +6020,6 @@
   diagonal-crossbar-rising-top-corner-hooked-bottom-serifed
   diagonal-crossbar-rising-top-corner-hooked-bottom-vertical-cut
   diagonal-crossbar-rising-top-diagonal-cut-bottom-corner-hooked
-  diagonal-crossbar-rising-top-diagonal-cut-bottom-diagonal-cut
   diagonal-crossbar-rising-top-diagonal-cut-bottom-flat-hooked
   diagonal-crossbar-rising-top-diagonal-cut-bottom-inward-serifed
   diagonal-crossbar-rising-top-diagonal-cut-bottom-rounded
@@ -6200,7 +6027,6 @@
   diagonal-crossbar-rising-top-diagonal-cut-bottom-vertical-cut
   diagonal-crossbar-rising-top-flat-hooked-bottom-corner-hooked
   diagonal-crossbar-rising-top-flat-hooked-bottom-diagonal-cut
-  diagonal-crossbar-rising-top-flat-hooked-bottom-flat-hooked
   diagonal-crossbar-rising-top-flat-hooked-bottom-inward-serifed
   diagonal-crossbar-rising-top-flat-hooked-bottom-rounded
   diagonal-crossbar-rising-top-flat-hooked-bottom-serifed
@@ -6208,23 +6034,24 @@
   diagonal-crossbar-rising-top-inward-serifed-bottom-corner-hooked
   diagonal-crossbar-rising-top-inward-serifed-bottom-diagonal-cut
   diagonal-crossbar-rising-top-inward-serifed-bottom-flat-hooked
-  diagonal-crossbar-rising-top-inward-serifed-bottom-inward-serifed
   diagonal-crossbar-rising-top-inward-serifed-bottom-rounded
+  diagonal-crossbar-rising-top-inward-serifed-bottom-rounded-middle-serifed
   diagonal-crossbar-rising-top-inward-serifed-bottom-serifed
   diagonal-crossbar-rising-top-inward-serifed-bottom-vertical-cut
   diagonal-crossbar-rising-top-rounded-bottom-corner-hooked
   diagonal-crossbar-rising-top-rounded-bottom-diagonal-cut
   diagonal-crossbar-rising-top-rounded-bottom-flat-hooked
   diagonal-crossbar-rising-top-rounded-bottom-inward-serifed
-  diagonal-crossbar-rising-top-rounded-bottom-rounded
+  diagonal-crossbar-rising-top-rounded-bottom-inward-serifed-middle-serifed
   diagonal-crossbar-rising-top-rounded-bottom-serifed
+  diagonal-crossbar-rising-top-rounded-bottom-serifed-middle-serifed
   diagonal-crossbar-rising-top-rounded-bottom-vertical-cut
   diagonal-crossbar-rising-top-serifed-bottom-corner-hooked
   diagonal-crossbar-rising-top-serifed-bottom-diagonal-cut
   diagonal-crossbar-rising-top-serifed-bottom-flat-hooked
   diagonal-crossbar-rising-top-serifed-bottom-inward-serifed
   diagonal-crossbar-rising-top-serifed-bottom-rounded
-  diagonal-crossbar-rising-top-serifed-bottom-serifed
+  diagonal-crossbar-rising-top-serifed-bottom-rounded-middle-serifed
   diagonal-crossbar-rising-top-serifed-bottom-vertical-cut
   diagonal-crossbar-rising-top-vertical-cut-bottom-corner-hooked
   diagonal-crossbar-rising-top-vertical-cut-bottom-diagonal-cut
@@ -6232,22 +6059,15 @@
   diagonal-crossbar-rising-top-vertical-cut-bottom-inward-serifed
   diagonal-crossbar-rising-top-vertical-cut-bottom-rounded
   diagonal-crossbar-rising-top-vertical-cut-bottom-serifed
-  diagonal-crossbar-rising-top-vertical-cut-bottom-vertical-cut
-  diagonal-crossbar-rising-unilateral-bottom-inward-mid-serifed
-  diagonal-crossbar-rising-unilateral-bottom-inward-serifed
-  diagonal-crossbar-rising-unilateral-bottom-mid-serifed
-  diagonal-crossbar-rising-unilateral-bottom-serifed
-  diagonal-crossbar-rising-unilateral-inward-mid-serifed
-  diagonal-crossbar-rising-unilateral-inward-serifed
-  diagonal-crossbar-rising-unilateral-inward-serifed-corner-hooked
-  diagonal-crossbar-rising-unilateral-inward-serifed-flat-hooked
-  diagonal-crossbar-rising-unilateral-mid-serifed
-  diagonal-crossbar-rising-unilateral-serifed
-  diagonal-crossbar-rising-unilateral-serifed-corner-hooked
-  diagonal-crossbar-rising-unilateral-serifed-flat-hooked
   diagonal-crossbar-rising-vertical-cut
   diagonal-cut
-  diamond-body-diagonal-crossbar-falling-top-corner-hooked-bottom-corner-hooked
+  diamond-body-corner-hooked
+  diamond-body-diagonal-crossbar-falling-corner-hooked
+  diamond-body-diagonal-crossbar-falling-diagonal-cut
+  diamond-body-diagonal-crossbar-falling-flat-hooked
+  diamond-body-diagonal-crossbar-falling-inward-serifed
+  diamond-body-diagonal-crossbar-falling-serifed
+  diamond-body-diagonal-crossbar-falling-serifless
   diamond-body-diagonal-crossbar-falling-top-corner-hooked-bottom-diagonal-cut
   diamond-body-diagonal-crossbar-falling-top-corner-hooked-bottom-flat-hooked
   diamond-body-diagonal-crossbar-falling-top-corner-hooked-bottom-inward-serifed
@@ -6255,7 +6075,6 @@
   diamond-body-diagonal-crossbar-falling-top-corner-hooked-bottom-serifed
   diamond-body-diagonal-crossbar-falling-top-corner-hooked-bottom-vertical-cut
   diamond-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-corner-hooked
-  diamond-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-diagonal-cut
   diamond-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-flat-hooked
   diamond-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-inward-serifed
   diamond-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-rounded
@@ -6263,7 +6082,6 @@
   diamond-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-vertical-cut
   diamond-body-diagonal-crossbar-falling-top-flat-hooked-bottom-corner-hooked
   diamond-body-diagonal-crossbar-falling-top-flat-hooked-bottom-diagonal-cut
-  diamond-body-diagonal-crossbar-falling-top-flat-hooked-bottom-flat-hooked
   diamond-body-diagonal-crossbar-falling-top-flat-hooked-bottom-inward-serifed
   diamond-body-diagonal-crossbar-falling-top-flat-hooked-bottom-rounded
   diamond-body-diagonal-crossbar-falling-top-flat-hooked-bottom-serifed
@@ -6271,7 +6089,6 @@
   diamond-body-diagonal-crossbar-falling-top-inward-serifed-bottom-corner-hooked
   diamond-body-diagonal-crossbar-falling-top-inward-serifed-bottom-diagonal-cut
   diamond-body-diagonal-crossbar-falling-top-inward-serifed-bottom-flat-hooked
-  diamond-body-diagonal-crossbar-falling-top-inward-serifed-bottom-inward-serifed
   diamond-body-diagonal-crossbar-falling-top-inward-serifed-bottom-rounded
   diamond-body-diagonal-crossbar-falling-top-inward-serifed-bottom-serifed
   diamond-body-diagonal-crossbar-falling-top-inward-serifed-bottom-vertical-cut
@@ -6279,7 +6096,6 @@
   diamond-body-diagonal-crossbar-falling-top-rounded-bottom-diagonal-cut
   diamond-body-diagonal-crossbar-falling-top-rounded-bottom-flat-hooked
   diamond-body-diagonal-crossbar-falling-top-rounded-bottom-inward-serifed
-  diamond-body-diagonal-crossbar-falling-top-rounded-bottom-rounded
   diamond-body-diagonal-crossbar-falling-top-rounded-bottom-serifed
   diamond-body-diagonal-crossbar-falling-top-rounded-bottom-vertical-cut
   diamond-body-diagonal-crossbar-falling-top-serifed-bottom-corner-hooked
@@ -6287,7 +6103,6 @@
   diamond-body-diagonal-crossbar-falling-top-serifed-bottom-flat-hooked
   diamond-body-diagonal-crossbar-falling-top-serifed-bottom-inward-serifed
   diamond-body-diagonal-crossbar-falling-top-serifed-bottom-rounded
-  diamond-body-diagonal-crossbar-falling-top-serifed-bottom-serifed
   diamond-body-diagonal-crossbar-falling-top-serifed-bottom-vertical-cut
   diamond-body-diagonal-crossbar-falling-top-vertical-cut-bottom-corner-hooked
   diamond-body-diagonal-crossbar-falling-top-vertical-cut-bottom-diagonal-cut
@@ -6295,8 +6110,13 @@
   diamond-body-diagonal-crossbar-falling-top-vertical-cut-bottom-inward-serifed
   diamond-body-diagonal-crossbar-falling-top-vertical-cut-bottom-rounded
   diamond-body-diagonal-crossbar-falling-top-vertical-cut-bottom-serifed
-  diamond-body-diagonal-crossbar-falling-top-vertical-cut-bottom-vertical-cut
-  diamond-body-diagonal-crossbar-rising-top-corner-hooked-bottom-corner-hooked
+  diamond-body-diagonal-crossbar-falling-vertical-cut
+  diamond-body-diagonal-crossbar-rising-corner-hooked
+  diamond-body-diagonal-crossbar-rising-diagonal-cut
+  diamond-body-diagonal-crossbar-rising-flat-hooked
+  diamond-body-diagonal-crossbar-rising-inward-serifed
+  diamond-body-diagonal-crossbar-rising-serifed
+  diamond-body-diagonal-crossbar-rising-serifless
   diamond-body-diagonal-crossbar-rising-top-corner-hooked-bottom-diagonal-cut
   diamond-body-diagonal-crossbar-rising-top-corner-hooked-bottom-flat-hooked
   diamond-body-diagonal-crossbar-rising-top-corner-hooked-bottom-inward-serifed
@@ -6304,7 +6124,6 @@
   diamond-body-diagonal-crossbar-rising-top-corner-hooked-bottom-serifed
   diamond-body-diagonal-crossbar-rising-top-corner-hooked-bottom-vertical-cut
   diamond-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-corner-hooked
-  diamond-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-diagonal-cut
   diamond-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-flat-hooked
   diamond-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-inward-serifed
   diamond-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-rounded
@@ -6312,7 +6131,6 @@
   diamond-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-vertical-cut
   diamond-body-diagonal-crossbar-rising-top-flat-hooked-bottom-corner-hooked
   diamond-body-diagonal-crossbar-rising-top-flat-hooked-bottom-diagonal-cut
-  diamond-body-diagonal-crossbar-rising-top-flat-hooked-bottom-flat-hooked
   diamond-body-diagonal-crossbar-rising-top-flat-hooked-bottom-inward-serifed
   diamond-body-diagonal-crossbar-rising-top-flat-hooked-bottom-rounded
   diamond-body-diagonal-crossbar-rising-top-flat-hooked-bottom-serifed
@@ -6320,7 +6138,6 @@
   diamond-body-diagonal-crossbar-rising-top-inward-serifed-bottom-corner-hooked
   diamond-body-diagonal-crossbar-rising-top-inward-serifed-bottom-diagonal-cut
   diamond-body-diagonal-crossbar-rising-top-inward-serifed-bottom-flat-hooked
-  diamond-body-diagonal-crossbar-rising-top-inward-serifed-bottom-inward-serifed
   diamond-body-diagonal-crossbar-rising-top-inward-serifed-bottom-rounded
   diamond-body-diagonal-crossbar-rising-top-inward-serifed-bottom-serifed
   diamond-body-diagonal-crossbar-rising-top-inward-serifed-bottom-vertical-cut
@@ -6328,7 +6145,6 @@
   diamond-body-diagonal-crossbar-rising-top-rounded-bottom-diagonal-cut
   diamond-body-diagonal-crossbar-rising-top-rounded-bottom-flat-hooked
   diamond-body-diagonal-crossbar-rising-top-rounded-bottom-inward-serifed
-  diamond-body-diagonal-crossbar-rising-top-rounded-bottom-rounded
   diamond-body-diagonal-crossbar-rising-top-rounded-bottom-serifed
   diamond-body-diagonal-crossbar-rising-top-rounded-bottom-vertical-cut
   diamond-body-diagonal-crossbar-rising-top-serifed-bottom-corner-hooked
@@ -6336,7 +6152,6 @@
   diamond-body-diagonal-crossbar-rising-top-serifed-bottom-flat-hooked
   diamond-body-diagonal-crossbar-rising-top-serifed-bottom-inward-serifed
   diamond-body-diagonal-crossbar-rising-top-serifed-bottom-rounded
-  diamond-body-diagonal-crossbar-rising-top-serifed-bottom-serifed
   diamond-body-diagonal-crossbar-rising-top-serifed-bottom-vertical-cut
   diamond-body-diagonal-crossbar-rising-top-vertical-cut-bottom-corner-hooked
   diamond-body-diagonal-crossbar-rising-top-vertical-cut-bottom-diagonal-cut
@@ -6344,8 +6159,12 @@
   diamond-body-diagonal-crossbar-rising-top-vertical-cut-bottom-inward-serifed
   diamond-body-diagonal-crossbar-rising-top-vertical-cut-bottom-rounded
   diamond-body-diagonal-crossbar-rising-top-vertical-cut-bottom-serifed
-  diamond-body-diagonal-crossbar-rising-top-vertical-cut-bottom-vertical-cut
-  diamond-body-top-corner-hooked-bottom-corner-hooked
+  diamond-body-diagonal-crossbar-rising-vertical-cut
+  diamond-body-diagonal-cut
+  diamond-body-flat-hooked
+  diamond-body-inward-serifed
+  diamond-body-serifed
+  diamond-body-serifless
   diamond-body-top-corner-hooked-bottom-diagonal-cut
   diamond-body-top-corner-hooked-bottom-flat-hooked
   diamond-body-top-corner-hooked-bottom-inward-serifed
@@ -6353,7 +6172,6 @@
   diamond-body-top-corner-hooked-bottom-serifed
   diamond-body-top-corner-hooked-bottom-vertical-cut
   diamond-body-top-diagonal-cut-bottom-corner-hooked
-  diamond-body-top-diagonal-cut-bottom-diagonal-cut
   diamond-body-top-diagonal-cut-bottom-flat-hooked
   diamond-body-top-diagonal-cut-bottom-inward-serifed
   diamond-body-top-diagonal-cut-bottom-rounded
@@ -6361,7 +6179,6 @@
   diamond-body-top-diagonal-cut-bottom-vertical-cut
   diamond-body-top-flat-hooked-bottom-corner-hooked
   diamond-body-top-flat-hooked-bottom-diagonal-cut
-  diamond-body-top-flat-hooked-bottom-flat-hooked
   diamond-body-top-flat-hooked-bottom-inward-serifed
   diamond-body-top-flat-hooked-bottom-rounded
   diamond-body-top-flat-hooked-bottom-serifed
@@ -6369,7 +6186,6 @@
   diamond-body-top-inward-serifed-bottom-corner-hooked
   diamond-body-top-inward-serifed-bottom-diagonal-cut
   diamond-body-top-inward-serifed-bottom-flat-hooked
-  diamond-body-top-inward-serifed-bottom-inward-serifed
   diamond-body-top-inward-serifed-bottom-rounded
   diamond-body-top-inward-serifed-bottom-serifed
   diamond-body-top-inward-serifed-bottom-vertical-cut
@@ -6377,7 +6193,6 @@
   diamond-body-top-rounded-bottom-diagonal-cut
   diamond-body-top-rounded-bottom-flat-hooked
   diamond-body-top-rounded-bottom-inward-serifed
-  diamond-body-top-rounded-bottom-rounded
   diamond-body-top-rounded-bottom-serifed
   diamond-body-top-rounded-bottom-vertical-cut
   diamond-body-top-serifed-bottom-corner-hooked
@@ -6385,7 +6200,6 @@
   diamond-body-top-serifed-bottom-flat-hooked
   diamond-body-top-serifed-bottom-inward-serifed
   diamond-body-top-serifed-bottom-rounded
-  diamond-body-top-serifed-bottom-serifed
   diamond-body-top-serifed-bottom-vertical-cut
   diamond-body-top-vertical-cut-bottom-corner-hooked
   diamond-body-top-vertical-cut-bottom-diagonal-cut
@@ -6393,10 +6207,18 @@
   diamond-body-top-vertical-cut-bottom-inward-serifed
   diamond-body-top-vertical-cut-bottom-rounded
   diamond-body-top-vertical-cut-bottom-serifed
-  diamond-body-top-vertical-cut-bottom-vertical-cut
+  diamond-body-vertical-cut
   flat-hooked
+  inward-serifed
+  inward-serifed-middle-serifed
   middle-serifed
-  round-body-diagonal-crossbar-falling-top-corner-hooked-bottom-corner-hooked
+  round-body-corner-hooked
+  round-body-diagonal-crossbar-falling-corner-hooked
+  round-body-diagonal-crossbar-falling-diagonal-cut
+  round-body-diagonal-crossbar-falling-flat-hooked
+  round-body-diagonal-crossbar-falling-inward-serifed
+  round-body-diagonal-crossbar-falling-serifed
+  round-body-diagonal-crossbar-falling-serifless
   round-body-diagonal-crossbar-falling-top-corner-hooked-bottom-diagonal-cut
   round-body-diagonal-crossbar-falling-top-corner-hooked-bottom-flat-hooked
   round-body-diagonal-crossbar-falling-top-corner-hooked-bottom-inward-serifed
@@ -6404,7 +6226,6 @@
   round-body-diagonal-crossbar-falling-top-corner-hooked-bottom-serifed
   round-body-diagonal-crossbar-falling-top-corner-hooked-bottom-vertical-cut
   round-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-corner-hooked
-  round-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-diagonal-cut
   round-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-flat-hooked
   round-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-inward-serifed
   round-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-rounded
@@ -6412,7 +6233,6 @@
   round-body-diagonal-crossbar-falling-top-diagonal-cut-bottom-vertical-cut
   round-body-diagonal-crossbar-falling-top-flat-hooked-bottom-corner-hooked
   round-body-diagonal-crossbar-falling-top-flat-hooked-bottom-diagonal-cut
-  round-body-diagonal-crossbar-falling-top-flat-hooked-bottom-flat-hooked
   round-body-diagonal-crossbar-falling-top-flat-hooked-bottom-inward-serifed
   round-body-diagonal-crossbar-falling-top-flat-hooked-bottom-rounded
   round-body-diagonal-crossbar-falling-top-flat-hooked-bottom-serifed
@@ -6420,7 +6240,6 @@
   round-body-diagonal-crossbar-falling-top-inward-serifed-bottom-corner-hooked
   round-body-diagonal-crossbar-falling-top-inward-serifed-bottom-diagonal-cut
   round-body-diagonal-crossbar-falling-top-inward-serifed-bottom-flat-hooked
-  round-body-diagonal-crossbar-falling-top-inward-serifed-bottom-inward-serifed
   round-body-diagonal-crossbar-falling-top-inward-serifed-bottom-rounded
   round-body-diagonal-crossbar-falling-top-inward-serifed-bottom-serifed
   round-body-diagonal-crossbar-falling-top-inward-serifed-bottom-vertical-cut
@@ -6428,7 +6247,6 @@
   round-body-diagonal-crossbar-falling-top-rounded-bottom-diagonal-cut
   round-body-diagonal-crossbar-falling-top-rounded-bottom-flat-hooked
   round-body-diagonal-crossbar-falling-top-rounded-bottom-inward-serifed
-  round-body-diagonal-crossbar-falling-top-rounded-bottom-rounded
   round-body-diagonal-crossbar-falling-top-rounded-bottom-serifed
   round-body-diagonal-crossbar-falling-top-rounded-bottom-vertical-cut
   round-body-diagonal-crossbar-falling-top-serifed-bottom-corner-hooked
@@ -6436,7 +6254,6 @@
   round-body-diagonal-crossbar-falling-top-serifed-bottom-flat-hooked
   round-body-diagonal-crossbar-falling-top-serifed-bottom-inward-serifed
   round-body-diagonal-crossbar-falling-top-serifed-bottom-rounded
-  round-body-diagonal-crossbar-falling-top-serifed-bottom-serifed
   round-body-diagonal-crossbar-falling-top-serifed-bottom-vertical-cut
   round-body-diagonal-crossbar-falling-top-vertical-cut-bottom-corner-hooked
   round-body-diagonal-crossbar-falling-top-vertical-cut-bottom-diagonal-cut
@@ -6444,8 +6261,13 @@
   round-body-diagonal-crossbar-falling-top-vertical-cut-bottom-inward-serifed
   round-body-diagonal-crossbar-falling-top-vertical-cut-bottom-rounded
   round-body-diagonal-crossbar-falling-top-vertical-cut-bottom-serifed
-  round-body-diagonal-crossbar-falling-top-vertical-cut-bottom-vertical-cut
-  round-body-diagonal-crossbar-rising-top-corner-hooked-bottom-corner-hooked
+  round-body-diagonal-crossbar-falling-vertical-cut
+  round-body-diagonal-crossbar-rising-corner-hooked
+  round-body-diagonal-crossbar-rising-diagonal-cut
+  round-body-diagonal-crossbar-rising-flat-hooked
+  round-body-diagonal-crossbar-rising-inward-serifed
+  round-body-diagonal-crossbar-rising-serifed
+  round-body-diagonal-crossbar-rising-serifless
   round-body-diagonal-crossbar-rising-top-corner-hooked-bottom-diagonal-cut
   round-body-diagonal-crossbar-rising-top-corner-hooked-bottom-flat-hooked
   round-body-diagonal-crossbar-rising-top-corner-hooked-bottom-inward-serifed
@@ -6453,7 +6275,6 @@
   round-body-diagonal-crossbar-rising-top-corner-hooked-bottom-serifed
   round-body-diagonal-crossbar-rising-top-corner-hooked-bottom-vertical-cut
   round-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-corner-hooked
-  round-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-diagonal-cut
   round-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-flat-hooked
   round-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-inward-serifed
   round-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-rounded
@@ -6461,7 +6282,6 @@
   round-body-diagonal-crossbar-rising-top-diagonal-cut-bottom-vertical-cut
   round-body-diagonal-crossbar-rising-top-flat-hooked-bottom-corner-hooked
   round-body-diagonal-crossbar-rising-top-flat-hooked-bottom-diagonal-cut
-  round-body-diagonal-crossbar-rising-top-flat-hooked-bottom-flat-hooked
   round-body-diagonal-crossbar-rising-top-flat-hooked-bottom-inward-serifed
   round-body-diagonal-crossbar-rising-top-flat-hooked-bottom-rounded
   round-body-diagonal-crossbar-rising-top-flat-hooked-bottom-serifed
@@ -6469,7 +6289,6 @@
   round-body-diagonal-crossbar-rising-top-inward-serifed-bottom-corner-hooked
   round-body-diagonal-crossbar-rising-top-inward-serifed-bottom-diagonal-cut
   round-body-diagonal-crossbar-rising-top-inward-serifed-bottom-flat-hooked
-  round-body-diagonal-crossbar-rising-top-inward-serifed-bottom-inward-serifed
   round-body-diagonal-crossbar-rising-top-inward-serifed-bottom-rounded
   round-body-diagonal-crossbar-rising-top-inward-serifed-bottom-serifed
   round-body-diagonal-crossbar-rising-top-inward-serifed-bottom-vertical-cut
@@ -6477,7 +6296,6 @@
   round-body-diagonal-crossbar-rising-top-rounded-bottom-diagonal-cut
   round-body-diagonal-crossbar-rising-top-rounded-bottom-flat-hooked
   round-body-diagonal-crossbar-rising-top-rounded-bottom-inward-serifed
-  round-body-diagonal-crossbar-rising-top-rounded-bottom-rounded
   round-body-diagonal-crossbar-rising-top-rounded-bottom-serifed
   round-body-diagonal-crossbar-rising-top-rounded-bottom-vertical-cut
   round-body-diagonal-crossbar-rising-top-serifed-bottom-corner-hooked
@@ -6485,7 +6303,6 @@
   round-body-diagonal-crossbar-rising-top-serifed-bottom-flat-hooked
   round-body-diagonal-crossbar-rising-top-serifed-bottom-inward-serifed
   round-body-diagonal-crossbar-rising-top-serifed-bottom-rounded
-  round-body-diagonal-crossbar-rising-top-serifed-bottom-serifed
   round-body-diagonal-crossbar-rising-top-serifed-bottom-vertical-cut
   round-body-diagonal-crossbar-rising-top-vertical-cut-bottom-corner-hooked
   round-body-diagonal-crossbar-rising-top-vertical-cut-bottom-diagonal-cut
@@ -6493,8 +6310,12 @@
   round-body-diagonal-crossbar-rising-top-vertical-cut-bottom-inward-serifed
   round-body-diagonal-crossbar-rising-top-vertical-cut-bottom-rounded
   round-body-diagonal-crossbar-rising-top-vertical-cut-bottom-serifed
-  round-body-diagonal-crossbar-rising-top-vertical-cut-bottom-vertical-cut
-  round-body-top-corner-hooked-bottom-corner-hooked
+  round-body-diagonal-crossbar-rising-vertical-cut
+  round-body-diagonal-cut
+  round-body-flat-hooked
+  round-body-inward-serifed
+  round-body-serifed
+  round-body-serifless
   round-body-top-corner-hooked-bottom-diagonal-cut
   round-body-top-corner-hooked-bottom-flat-hooked
   round-body-top-corner-hooked-bottom-inward-serifed
@@ -6502,7 +6323,6 @@
   round-body-top-corner-hooked-bottom-serifed
   round-body-top-corner-hooked-bottom-vertical-cut
   round-body-top-diagonal-cut-bottom-corner-hooked
-  round-body-top-diagonal-cut-bottom-diagonal-cut
   round-body-top-diagonal-cut-bottom-flat-hooked
   round-body-top-diagonal-cut-bottom-inward-serifed
   round-body-top-diagonal-cut-bottom-rounded
@@ -6510,7 +6330,6 @@
   round-body-top-diagonal-cut-bottom-vertical-cut
   round-body-top-flat-hooked-bottom-corner-hooked
   round-body-top-flat-hooked-bottom-diagonal-cut
-  round-body-top-flat-hooked-bottom-flat-hooked
   round-body-top-flat-hooked-bottom-inward-serifed
   round-body-top-flat-hooked-bottom-rounded
   round-body-top-flat-hooked-bottom-serifed
@@ -6518,7 +6337,6 @@
   round-body-top-inward-serifed-bottom-corner-hooked
   round-body-top-inward-serifed-bottom-diagonal-cut
   round-body-top-inward-serifed-bottom-flat-hooked
-  round-body-top-inward-serifed-bottom-inward-serifed
   round-body-top-inward-serifed-bottom-rounded
   round-body-top-inward-serifed-bottom-serifed
   round-body-top-inward-serifed-bottom-vertical-cut
@@ -6526,7 +6344,6 @@
   round-body-top-rounded-bottom-diagonal-cut
   round-body-top-rounded-bottom-flat-hooked
   round-body-top-rounded-bottom-inward-serifed
-  round-body-top-rounded-bottom-rounded
   round-body-top-rounded-bottom-serifed
   round-body-top-rounded-bottom-vertical-cut
   round-body-top-serifed-bottom-corner-hooked
@@ -6534,7 +6351,6 @@
   round-body-top-serifed-bottom-flat-hooked
   round-body-top-serifed-bottom-inward-serifed
   round-body-top-serifed-bottom-rounded
-  round-body-top-serifed-bottom-serifed
   round-body-top-serifed-bottom-vertical-cut
   round-body-top-vertical-cut-bottom-corner-hooked
   round-body-top-vertical-cut-bottom-diagonal-cut
@@ -6542,9 +6358,10 @@
   round-body-top-vertical-cut-bottom-inward-serifed
   round-body-top-vertical-cut-bottom-rounded
   round-body-top-vertical-cut-bottom-serifed
-  round-body-top-vertical-cut-bottom-vertical-cut
+  round-body-vertical-cut
+  serifed
+  serifed-middle-serifed
   serifless
-  top-corner-hooked-bottom-corner-hooked
   top-corner-hooked-bottom-diagonal-cut
   top-corner-hooked-bottom-flat-hooked
   top-corner-hooked-bottom-inward-serifed
@@ -6552,7 +6369,6 @@
   top-corner-hooked-bottom-serifed
   top-corner-hooked-bottom-vertical-cut
   top-diagonal-cut-bottom-corner-hooked
-  top-diagonal-cut-bottom-diagonal-cut
   top-diagonal-cut-bottom-flat-hooked
   top-diagonal-cut-bottom-inward-serifed
   top-diagonal-cut-bottom-rounded
@@ -6560,7 +6376,6 @@
   top-diagonal-cut-bottom-vertical-cut
   top-flat-hooked-bottom-corner-hooked
   top-flat-hooked-bottom-diagonal-cut
-  top-flat-hooked-bottom-flat-hooked
   top-flat-hooked-bottom-inward-serifed
   top-flat-hooked-bottom-rounded
   top-flat-hooked-bottom-serifed
@@ -6568,23 +6383,24 @@
   top-inward-serifed-bottom-corner-hooked
   top-inward-serifed-bottom-diagonal-cut
   top-inward-serifed-bottom-flat-hooked
-  top-inward-serifed-bottom-inward-serifed
   top-inward-serifed-bottom-rounded
+  top-inward-serifed-bottom-rounded-middle-serifed
   top-inward-serifed-bottom-serifed
   top-inward-serifed-bottom-vertical-cut
   top-rounded-bottom-corner-hooked
   top-rounded-bottom-diagonal-cut
   top-rounded-bottom-flat-hooked
   top-rounded-bottom-inward-serifed
-  top-rounded-bottom-rounded
+  top-rounded-bottom-inward-serifed-middle-serifed
   top-rounded-bottom-serifed
+  top-rounded-bottom-serifed-middle-serifed
   top-rounded-bottom-vertical-cut
   top-serifed-bottom-corner-hooked
   top-serifed-bottom-diagonal-cut
   top-serifed-bottom-flat-hooked
   top-serifed-bottom-inward-serifed
   top-serifed-bottom-rounded
-  top-serifed-bottom-serifed
+  top-serifed-bottom-rounded-middle-serifed
   top-serifed-bottom-vertical-cut
   top-vertical-cut-bottom-corner-hooked
   top-vertical-cut-bottom-diagonal-cut
@@ -6592,19 +6408,6 @@
   top-vertical-cut-bottom-inward-serifed
   top-vertical-cut-bottom-rounded
   top-vertical-cut-bottom-serifed
-  top-vertical-cut-bottom-vertical-cut
-  unilateral-bottom-inward-mid-serifed
-  unilateral-bottom-inward-serifed
-  unilateral-bottom-mid-serifed
-  unilateral-bottom-serifed
-  unilateral-inward-mid-serifed
-  unilateral-inward-serifed
-  unilateral-inward-serifed-corner-hooked
-  unilateral-inward-serifed-flat-hooked
-  unilateral-mid-serifed
-  unilateral-serifed
-  unilateral-serifed-corner-hooked
-  unilateral-serifed-flat-hooked
   vertical-cut
 
 [cyrl-ef] tag=VXBX sampler="ф"
@@ -7389,30 +7192,54 @@
 
 [cyrl-sha] tag=VXCL sampler="ш щ"
   bilateral-motion-serifed
-  cursive-flat-bottom-bilateral-motion-serifed
-  cursive-flat-bottom-bottom-cut-bilateral-motion-serifed
-  cursive-flat-bottom-bottom-cut-motion-serifed
-  cursive-flat-bottom-bottom-cut-serifless
-  cursive-flat-bottom-bottom-cut-short-stem-bilateral-motion-serifed
-  cursive-flat-bottom-bottom-cut-short-stem-motion-serifed
-  cursive-flat-bottom-bottom-cut-short-stem-serifless
-  cursive-flat-bottom-bottom-cut-short-stem-top-right-motion-serifed
-  cursive-flat-bottom-bottom-cut-short-stem-trilateral-motion-serifed
-  cursive-flat-bottom-bottom-cut-top-right-motion-serifed
-  cursive-flat-bottom-bottom-cut-trilateral-motion-serifed
-  cursive-flat-bottom-bottom-right-serifed
-  cursive-flat-bottom-motion-serifed
-  cursive-flat-bottom-serifed
-  cursive-flat-bottom-serifless
-  cursive-flat-bottom-short-stem-bilateral-motion-serifed
-  cursive-flat-bottom-short-stem-bottom-right-serifed
-  cursive-flat-bottom-short-stem-motion-serifed
-  cursive-flat-bottom-short-stem-serifed
-  cursive-flat-bottom-short-stem-serifless
-  cursive-flat-bottom-short-stem-top-right-motion-serifed
-  cursive-flat-bottom-short-stem-trilateral-motion-serifed
-  cursive-flat-bottom-top-right-motion-serifed
-  cursive-flat-bottom-trilateral-motion-serifed
+  cursive-flat-bottom-double-arch-bilateral-motion-serifed
+  cursive-flat-bottom-double-arch-bottom-cut-bilateral-motion-serifed
+  cursive-flat-bottom-double-arch-bottom-cut-motion-serifed
+  cursive-flat-bottom-double-arch-bottom-cut-serifless
+  cursive-flat-bottom-double-arch-bottom-cut-short-stem-bilateral-motion-serifed
+  cursive-flat-bottom-double-arch-bottom-cut-short-stem-motion-serifed
+  cursive-flat-bottom-double-arch-bottom-cut-short-stem-serifless
+  cursive-flat-bottom-double-arch-bottom-cut-short-stem-top-right-motion-serifed
+  cursive-flat-bottom-double-arch-bottom-cut-short-stem-trilateral-motion-serifed
+  cursive-flat-bottom-double-arch-bottom-cut-top-right-motion-serifed
+  cursive-flat-bottom-double-arch-bottom-cut-trilateral-motion-serifed
+  cursive-flat-bottom-double-arch-bottom-right-serifed
+  cursive-flat-bottom-double-arch-motion-serifed
+  cursive-flat-bottom-double-arch-serifed
+  cursive-flat-bottom-double-arch-serifless
+  cursive-flat-bottom-double-arch-short-stem-bilateral-motion-serifed
+  cursive-flat-bottom-double-arch-short-stem-bottom-right-serifed
+  cursive-flat-bottom-double-arch-short-stem-motion-serifed
+  cursive-flat-bottom-double-arch-short-stem-serifed
+  cursive-flat-bottom-double-arch-short-stem-serifless
+  cursive-flat-bottom-double-arch-short-stem-top-right-motion-serifed
+  cursive-flat-bottom-double-arch-short-stem-trilateral-motion-serifed
+  cursive-flat-bottom-double-arch-top-right-motion-serifed
+  cursive-flat-bottom-double-arch-trilateral-motion-serifed
+  cursive-flat-bottom-single-arch-bilateral-motion-serifed
+  cursive-flat-bottom-single-arch-bottom-cut-bilateral-motion-serifed
+  cursive-flat-bottom-single-arch-bottom-cut-motion-serifed
+  cursive-flat-bottom-single-arch-bottom-cut-serifless
+  cursive-flat-bottom-single-arch-bottom-cut-short-stem-bilateral-motion-serifed
+  cursive-flat-bottom-single-arch-bottom-cut-short-stem-motion-serifed
+  cursive-flat-bottom-single-arch-bottom-cut-short-stem-serifless
+  cursive-flat-bottom-single-arch-bottom-cut-short-stem-top-right-motion-serifed
+  cursive-flat-bottom-single-arch-bottom-cut-short-stem-trilateral-motion-serifed
+  cursive-flat-bottom-single-arch-bottom-cut-top-right-motion-serifed
+  cursive-flat-bottom-single-arch-bottom-cut-trilateral-motion-serifed
+  cursive-flat-bottom-single-arch-bottom-right-serifed
+  cursive-flat-bottom-single-arch-motion-serifed
+  cursive-flat-bottom-single-arch-serifed
+  cursive-flat-bottom-single-arch-serifless
+  cursive-flat-bottom-single-arch-short-stem-bilateral-motion-serifed
+  cursive-flat-bottom-single-arch-short-stem-bottom-right-serifed
+  cursive-flat-bottom-single-arch-short-stem-motion-serifed
+  cursive-flat-bottom-single-arch-short-stem-serifed
+  cursive-flat-bottom-single-arch-short-stem-serifless
+  cursive-flat-bottom-single-arch-short-stem-top-right-motion-serifed
+  cursive-flat-bottom-single-arch-short-stem-trilateral-motion-serifed
+  cursive-flat-bottom-single-arch-top-right-motion-serifed
+  cursive-flat-bottom-single-arch-trilateral-motion-serifed
   cursive-tailed-bilateral-motion-serifed
   cursive-tailed-motion-serifed
   cursive-tailed-serifed
@@ -7594,24 +7421,42 @@
   cursive-flat-eared-single-arch-short-leg-tailed-serifless
   cursive-flat-eared-single-arch-tailed-serifed
   cursive-flat-eared-single-arch-tailed-serifless
-  cursive-flat-top-serifed
-  cursive-flat-top-serifless
-  cursive-flat-top-short-leg-serifed
-  cursive-flat-top-short-leg-serifless
-  cursive-flat-top-short-leg-tailed-serifed
-  cursive-flat-top-short-leg-tailed-serifless
-  cursive-flat-top-short-leg-tailed-top-left-serifed
-  cursive-flat-top-short-leg-top-left-and-bottom-right-serifed
-  cursive-flat-top-short-leg-top-left-serifed
-  cursive-flat-top-tailed-serifed
-  cursive-flat-top-tailed-serifless
-  cursive-flat-top-tailed-top-left-serifed
-  cursive-flat-top-top-cut-serifless
-  cursive-flat-top-top-cut-short-leg-serifless
-  cursive-flat-top-top-cut-short-leg-tailed-serifless
-  cursive-flat-top-top-cut-tailed-serifless
-  cursive-flat-top-top-left-and-bottom-right-serifed
-  cursive-flat-top-top-left-serifed
+  cursive-flat-top-double-arch-serifed
+  cursive-flat-top-double-arch-serifless
+  cursive-flat-top-double-arch-short-leg-serifed
+  cursive-flat-top-double-arch-short-leg-serifless
+  cursive-flat-top-double-arch-short-leg-tailed-serifed
+  cursive-flat-top-double-arch-short-leg-tailed-serifless
+  cursive-flat-top-double-arch-short-leg-tailed-top-left-serifed
+  cursive-flat-top-double-arch-short-leg-top-left-and-bottom-right-serifed
+  cursive-flat-top-double-arch-short-leg-top-left-serifed
+  cursive-flat-top-double-arch-tailed-serifed
+  cursive-flat-top-double-arch-tailed-serifless
+  cursive-flat-top-double-arch-tailed-top-left-serifed
+  cursive-flat-top-double-arch-top-cut-serifless
+  cursive-flat-top-double-arch-top-cut-short-leg-serifless
+  cursive-flat-top-double-arch-top-cut-short-leg-tailed-serifless
+  cursive-flat-top-double-arch-top-cut-tailed-serifless
+  cursive-flat-top-double-arch-top-left-and-bottom-right-serifed
+  cursive-flat-top-double-arch-top-left-serifed
+  cursive-flat-top-single-arch-serifed
+  cursive-flat-top-single-arch-serifless
+  cursive-flat-top-single-arch-short-leg-serifed
+  cursive-flat-top-single-arch-short-leg-serifless
+  cursive-flat-top-single-arch-short-leg-tailed-serifed
+  cursive-flat-top-single-arch-short-leg-tailed-serifless
+  cursive-flat-top-single-arch-short-leg-tailed-top-left-serifed
+  cursive-flat-top-single-arch-short-leg-top-left-and-bottom-right-serifed
+  cursive-flat-top-single-arch-short-leg-top-left-serifed
+  cursive-flat-top-single-arch-tailed-serifed
+  cursive-flat-top-single-arch-tailed-serifless
+  cursive-flat-top-single-arch-tailed-top-left-serifed
+  cursive-flat-top-single-arch-top-cut-serifless
+  cursive-flat-top-single-arch-top-cut-short-leg-serifless
+  cursive-flat-top-single-arch-top-cut-short-leg-tailed-serifless
+  cursive-flat-top-single-arch-top-cut-tailed-serifless
+  cursive-flat-top-single-arch-top-left-and-bottom-right-serifed
+  cursive-flat-top-single-arch-top-left-serifed
   cursive-serifed
   cursive-serifless
   cursive-short-leg-serifed
@@ -7690,6 +7535,11 @@
   top-right-motion-serifed
 
 [cyrl-u] tag=VXCQ sampler="у"
+  casual-touching-bilateral-motion-serifed
+  casual-touching-motion-serifed
+  casual-touching-serifed
+  casual-touching-serifless
+  casual-touching-top-right-motion-serifed
   curly-bilateral-motion-serifed
   curly-motion-serifed
   curly-serifed
@@ -8785,17 +8635,18 @@
   rounded-toothless-rounded-serifless-tailed-i-top-right-motion-serifed
 
 [cyrl-ze] tag=VXCX sampler="з"
-  bilateral-inward-serifed
-  bilateral-serifed
   corner-hooked
+  diagonal-cut
   flat-hooked
+  inward-serifed
+  serifed
   serifless
-  tall-bilateral-inward-serifed
-  tall-bilateral-serifed
   tall-corner-hooked
+  tall-diagonal-cut
   tall-flat-hooked
+  tall-inward-serifed
+  tall-serifed
   tall-serifless
-  tall-top-corner-hooked-bottom-corner-hooked
   tall-top-corner-hooked-bottom-diagonal-cut
   tall-top-corner-hooked-bottom-flat-hooked
   tall-top-corner-hooked-bottom-inward-serifed
@@ -8803,7 +8654,6 @@
   tall-top-corner-hooked-bottom-serifed
   tall-top-corner-hooked-bottom-vertical-cut
   tall-top-diagonal-cut-bottom-corner-hooked
-  tall-top-diagonal-cut-bottom-diagonal-cut
   tall-top-diagonal-cut-bottom-flat-hooked
   tall-top-diagonal-cut-bottom-inward-serifed
   tall-top-diagonal-cut-bottom-rounded
@@ -8811,7 +8661,6 @@
   tall-top-diagonal-cut-bottom-vertical-cut
   tall-top-flat-hooked-bottom-corner-hooked
   tall-top-flat-hooked-bottom-diagonal-cut
-  tall-top-flat-hooked-bottom-flat-hooked
   tall-top-flat-hooked-bottom-inward-serifed
   tall-top-flat-hooked-bottom-rounded
   tall-top-flat-hooked-bottom-serifed
@@ -8819,7 +8668,6 @@
   tall-top-inward-serifed-bottom-corner-hooked
   tall-top-inward-serifed-bottom-diagonal-cut
   tall-top-inward-serifed-bottom-flat-hooked
-  tall-top-inward-serifed-bottom-inward-serifed
   tall-top-inward-serifed-bottom-rounded
   tall-top-inward-serifed-bottom-serifed
   tall-top-inward-serifed-bottom-vertical-cut
@@ -8827,7 +8675,6 @@
   tall-top-rounded-bottom-diagonal-cut
   tall-top-rounded-bottom-flat-hooked
   tall-top-rounded-bottom-inward-serifed
-  tall-top-rounded-bottom-rounded
   tall-top-rounded-bottom-serifed
   tall-top-rounded-bottom-vertical-cut
   tall-top-serifed-bottom-corner-hooked
@@ -8835,7 +8682,6 @@
   tall-top-serifed-bottom-flat-hooked
   tall-top-serifed-bottom-inward-serifed
   tall-top-serifed-bottom-rounded
-  tall-top-serifed-bottom-serifed
   tall-top-serifed-bottom-vertical-cut
   tall-top-vertical-cut-bottom-corner-hooked
   tall-top-vertical-cut-bottom-diagonal-cut
@@ -8843,20 +8689,7 @@
   tall-top-vertical-cut-bottom-inward-serifed
   tall-top-vertical-cut-bottom-rounded
   tall-top-vertical-cut-bottom-serifed
-  tall-top-vertical-cut-bottom-vertical-cut
-  tall-unilateral-bottom-inward-serifed
-  tall-unilateral-bottom-inward-serifed-corner-hooked
-  tall-unilateral-bottom-inward-serifed-flat-hooked
-  tall-unilateral-bottom-serifed
-  tall-unilateral-bottom-serifed-corner-hooked
-  tall-unilateral-bottom-serifed-flat-hooked
-  tall-unilateral-inward-serifed
-  tall-unilateral-inward-serifed-corner-hooked
-  tall-unilateral-inward-serifed-flat-hooked
-  tall-unilateral-serifed
-  tall-unilateral-serifed-corner-hooked
-  tall-unilateral-serifed-flat-hooked
-  top-corner-hooked-bottom-corner-hooked
+  tall-vertical-cut
   top-corner-hooked-bottom-diagonal-cut
   top-corner-hooked-bottom-flat-hooked
   top-corner-hooked-bottom-inward-serifed
@@ -8864,7 +8697,6 @@
   top-corner-hooked-bottom-serifed
   top-corner-hooked-bottom-vertical-cut
   top-diagonal-cut-bottom-corner-hooked
-  top-diagonal-cut-bottom-diagonal-cut
   top-diagonal-cut-bottom-flat-hooked
   top-diagonal-cut-bottom-inward-serifed
   top-diagonal-cut-bottom-rounded
@@ -8872,7 +8704,6 @@
   top-diagonal-cut-bottom-vertical-cut
   top-flat-hooked-bottom-corner-hooked
   top-flat-hooked-bottom-diagonal-cut
-  top-flat-hooked-bottom-flat-hooked
   top-flat-hooked-bottom-inward-serifed
   top-flat-hooked-bottom-rounded
   top-flat-hooked-bottom-serifed
@@ -8880,7 +8711,6 @@
   top-inward-serifed-bottom-corner-hooked
   top-inward-serifed-bottom-diagonal-cut
   top-inward-serifed-bottom-flat-hooked
-  top-inward-serifed-bottom-inward-serifed
   top-inward-serifed-bottom-rounded
   top-inward-serifed-bottom-serifed
   top-inward-serifed-bottom-vertical-cut
@@ -8888,7 +8718,6 @@
   top-rounded-bottom-diagonal-cut
   top-rounded-bottom-flat-hooked
   top-rounded-bottom-inward-serifed
-  top-rounded-bottom-rounded
   top-rounded-bottom-serifed
   top-rounded-bottom-vertical-cut
   top-serifed-bottom-corner-hooked
@@ -8896,7 +8725,6 @@
   top-serifed-bottom-flat-hooked
   top-serifed-bottom-inward-serifed
   top-serifed-bottom-rounded
-  top-serifed-bottom-serifed
   top-serifed-bottom-vertical-cut
   top-vertical-cut-bottom-corner-hooked
   top-vertical-cut-bottom-diagonal-cut
@@ -8904,19 +8732,7 @@
   top-vertical-cut-bottom-inward-serifed
   top-vertical-cut-bottom-rounded
   top-vertical-cut-bottom-serifed
-  top-vertical-cut-bottom-vertical-cut
-  unilateral-bottom-inward-serifed
-  unilateral-bottom-inward-serifed-corner-hooked
-  unilateral-bottom-inward-serifed-flat-hooked
-  unilateral-bottom-serifed
-  unilateral-bottom-serifed-corner-hooked
-  unilateral-bottom-serifed-flat-hooked
-  unilateral-inward-serifed
-  unilateral-inward-serifed-corner-hooked
-  unilateral-inward-serifed-flat-hooked
-  unilateral-serifed
-  unilateral-serifed-corner-hooked
-  unilateral-serifed-flat-hooked
+  vertical-cut
 
 [cyrl-zhe] tag=VXCZ sampler="ж"
   asymmetric-bottom
@@ -9743,6 +9559,30 @@
   closed-serifless
   closed-serifless-falling
   closed-serifless-rising
+  open-flat-top-non-crossing-serifed
+  open-flat-top-non-crossing-serifed-falling
+  open-flat-top-non-crossing-serifed-rising
+  open-flat-top-non-crossing-serifless
+  open-flat-top-non-crossing-serifless-falling
+  open-flat-top-non-crossing-serifless-rising
+  open-flat-top-serifed
+  open-flat-top-serifed-falling
+  open-flat-top-serifed-rising
+  open-flat-top-serifless
+  open-flat-top-serifless-falling
+  open-flat-top-serifless-rising
+  open-long-neck-non-crossing-serifed
+  open-long-neck-non-crossing-serifed-falling
+  open-long-neck-non-crossing-serifed-rising
+  open-long-neck-non-crossing-serifless
+  open-long-neck-non-crossing-serifless-falling
+  open-long-neck-non-crossing-serifless-rising
+  open-long-neck-serifed
+  open-long-neck-serifed-falling
+  open-long-neck-serifed-rising
+  open-long-neck-serifless
+  open-long-neck-serifless-falling
+  open-long-neck-serifless-rising
   open-non-crossing-serifed
   open-non-crossing-serifed-falling
   open-non-crossing-serifed-rising
@@ -9755,6 +9595,30 @@
   open-serifless
   open-serifless-falling
   open-serifless-rising
+  semi-open-flat-top-non-crossing-serifed
+  semi-open-flat-top-non-crossing-serifed-falling
+  semi-open-flat-top-non-crossing-serifed-rising
+  semi-open-flat-top-non-crossing-serifless
+  semi-open-flat-top-non-crossing-serifless-falling
+  semi-open-flat-top-non-crossing-serifless-rising
+  semi-open-flat-top-serifed
+  semi-open-flat-top-serifed-falling
+  semi-open-flat-top-serifed-rising
+  semi-open-flat-top-serifless
+  semi-open-flat-top-serifless-falling
+  semi-open-flat-top-serifless-rising
+  semi-open-long-neck-non-crossing-serifed
+  semi-open-long-neck-non-crossing-serifed-falling
+  semi-open-long-neck-non-crossing-serifed-rising
+  semi-open-long-neck-non-crossing-serifless
+  semi-open-long-neck-non-crossing-serifless-falling
+  semi-open-long-neck-non-crossing-serifless-rising
+  semi-open-long-neck-serifed
+  semi-open-long-neck-serifed-falling
+  semi-open-long-neck-serifed-rising
+  semi-open-long-neck-serifless
+  semi-open-long-neck-serifless-falling
+  semi-open-long-neck-serifless-rising
   semi-open-non-crossing-serifed
   semi-open-non-crossing-serifed-falling
   semi-open-non-crossing-serifed-rising
@@ -11056,12 +10920,12 @@
   toothless-rounded
 
 [lower-epsilon] tag=VXGL sampler="ε"
-  bilateral-inward-serifed
-  bilateral-serifed
   corner-hooked
+  diagonal-cut
   flat-hooked
+  inward-serifed
+  serifed
   serifless
-  top-corner-hooked-bottom-corner-hooked
   top-corner-hooked-bottom-diagonal-cut
   top-corner-hooked-bottom-flat-hooked
   top-corner-hooked-bottom-inward-serifed
@@ -11069,7 +10933,6 @@
   top-corner-hooked-bottom-serifed
   top-corner-hooked-bottom-vertical-cut
   top-diagonal-cut-bottom-corner-hooked
-  top-diagonal-cut-bottom-diagonal-cut
   top-diagonal-cut-bottom-flat-hooked
   top-diagonal-cut-bottom-inward-serifed
   top-diagonal-cut-bottom-rounded
@@ -11077,7 +10940,6 @@
   top-diagonal-cut-bottom-vertical-cut
   top-flat-hooked-bottom-corner-hooked
   top-flat-hooked-bottom-diagonal-cut
-  top-flat-hooked-bottom-flat-hooked
   top-flat-hooked-bottom-inward-serifed
   top-flat-hooked-bottom-rounded
   top-flat-hooked-bottom-serifed
@@ -11085,7 +10947,6 @@
   top-inward-serifed-bottom-corner-hooked
   top-inward-serifed-bottom-diagonal-cut
   top-inward-serifed-bottom-flat-hooked
-  top-inward-serifed-bottom-inward-serifed
   top-inward-serifed-bottom-rounded
   top-inward-serifed-bottom-serifed
   top-inward-serifed-bottom-vertical-cut
@@ -11093,7 +10954,6 @@
   top-rounded-bottom-diagonal-cut
   top-rounded-bottom-flat-hooked
   top-rounded-bottom-inward-serifed
-  top-rounded-bottom-rounded
   top-rounded-bottom-serifed
   top-rounded-bottom-vertical-cut
   top-serifed-bottom-corner-hooked
@@ -11101,7 +10961,6 @@
   top-serifed-bottom-flat-hooked
   top-serifed-bottom-inward-serifed
   top-serifed-bottom-rounded
-  top-serifed-bottom-serifed
   top-serifed-bottom-vertical-cut
   top-vertical-cut-bottom-corner-hooked
   top-vertical-cut-bottom-diagonal-cut
@@ -11109,19 +10968,7 @@
   top-vertical-cut-bottom-inward-serifed
   top-vertical-cut-bottom-rounded
   top-vertical-cut-bottom-serifed
-  top-vertical-cut-bottom-vertical-cut
-  unilateral-bottom-inward-serifed
-  unilateral-bottom-inward-serifed-corner-hooked
-  unilateral-bottom-inward-serifed-flat-hooked
-  unilateral-bottom-serifed
-  unilateral-bottom-serifed-corner-hooked
-  unilateral-bottom-serifed-flat-hooked
-  unilateral-inward-serifed
-  unilateral-inward-serifed-corner-hooked
-  unilateral-inward-serifed-flat-hooked
-  unilateral-serifed
-  unilateral-serifed-corner-hooked
-  unilateral-serifed-flat-hooked
+  vertical-cut
 
 [lower-esh] tag=VXFT sampler="ʃ"
   compact
@@ -11656,6 +11503,11 @@
   casual-serifless
   casual-top-left-serifed
   casual-top-right-motion-serifed
+  casual-touching-bilateral-motion-serifed
+  casual-touching-motion-serifed
+  casual-touching-serifed
+  casual-touching-serifless
+  casual-touching-top-right-motion-serifed
   casual-turn-bilateral-motion-serifed
   casual-turn-motion-serifed
   casual-turn-serifed
@@ -12113,24 +11965,42 @@
   flat-eared-single-arch-short-leg-tailed-serifless
   flat-eared-single-arch-tailed-serifed
   flat-eared-single-arch-tailed-serifless
-  flat-top-serifed
-  flat-top-serifless
-  flat-top-short-leg-serifed
-  flat-top-short-leg-serifless
-  flat-top-short-leg-tailed-serifed
-  flat-top-short-leg-tailed-serifless
-  flat-top-short-leg-tailed-top-left-serifed
-  flat-top-short-leg-top-left-and-bottom-right-serifed
-  flat-top-short-leg-top-left-serifed
-  flat-top-tailed-serifed
-  flat-top-tailed-serifless
-  flat-top-tailed-top-left-serifed
-  flat-top-top-cut-serifless
-  flat-top-top-cut-short-leg-serifless
-  flat-top-top-cut-short-leg-tailed-serifless
-  flat-top-top-cut-tailed-serifless
-  flat-top-top-left-and-bottom-right-serifed
-  flat-top-top-left-serifed
+  flat-top-double-arch-serifed
+  flat-top-double-arch-serifless
+  flat-top-double-arch-short-leg-serifed
+  flat-top-double-arch-short-leg-serifless
+  flat-top-double-arch-short-leg-tailed-serifed
+  flat-top-double-arch-short-leg-tailed-serifless
+  flat-top-double-arch-short-leg-tailed-top-left-serifed
+  flat-top-double-arch-short-leg-top-left-and-bottom-right-serifed
+  flat-top-double-arch-short-leg-top-left-serifed
+  flat-top-double-arch-tailed-serifed
+  flat-top-double-arch-tailed-serifless
+  flat-top-double-arch-tailed-top-left-serifed
+  flat-top-double-arch-top-cut-serifless
+  flat-top-double-arch-top-cut-short-leg-serifless
+  flat-top-double-arch-top-cut-short-leg-tailed-serifless
+  flat-top-double-arch-top-cut-tailed-serifless
+  flat-top-double-arch-top-left-and-bottom-right-serifed
+  flat-top-double-arch-top-left-serifed
+  flat-top-single-arch-serifed
+  flat-top-single-arch-serifless
+  flat-top-single-arch-short-leg-serifed
+  flat-top-single-arch-short-leg-serifless
+  flat-top-single-arch-short-leg-tailed-serifed
+  flat-top-single-arch-short-leg-tailed-serifless
+  flat-top-single-arch-short-leg-tailed-top-left-serifed
+  flat-top-single-arch-short-leg-top-left-and-bottom-right-serifed
+  flat-top-single-arch-short-leg-top-left-serifed
+  flat-top-single-arch-tailed-serifed
+  flat-top-single-arch-tailed-serifless
+  flat-top-single-arch-tailed-top-left-serifed
+  flat-top-single-arch-top-cut-serifless
+  flat-top-single-arch-top-cut-short-leg-serifless
+  flat-top-single-arch-top-cut-short-leg-tailed-serifless
+  flat-top-single-arch-top-cut-tailed-serifless
+  flat-top-single-arch-top-left-and-bottom-right-serifed
+  flat-top-single-arch-top-left-serifed
   serifed
   serifless
   short-leg-serifed
@@ -12707,13 +12577,18 @@
   vertical-cut-top-serifed
 
 [s] tag=cv63 sampler="s"
-  bilateral-inward-serifed
-  bilateral-serifed
   corner-hooked
+  diagonal-cut
   flat-hooked
+  inward-serifed
+  serifed
   serifless
-  straight-neck
-  straight-neck-top-corner-hooked-bottom-corner-hooked
+  straight-neck-corner-hooked
+  straight-neck-diagonal-cut
+  straight-neck-flat-hooked
+  straight-neck-inward-serifed
+  straight-neck-serifed
+  straight-neck-serifless
   straight-neck-top-corner-hooked-bottom-diagonal-cut
   straight-neck-top-corner-hooked-bottom-flat-hooked
   straight-neck-top-corner-hooked-bottom-inward-serifed
@@ -12721,7 +12596,6 @@
   straight-neck-top-corner-hooked-bottom-serifed
   straight-neck-top-corner-hooked-bottom-vertical-cut
   straight-neck-top-diagonal-cut-bottom-corner-hooked
-  straight-neck-top-diagonal-cut-bottom-diagonal-cut
   straight-neck-top-diagonal-cut-bottom-flat-hooked
   straight-neck-top-diagonal-cut-bottom-inward-serifed
   straight-neck-top-diagonal-cut-bottom-rounded
@@ -12729,7 +12603,6 @@
   straight-neck-top-diagonal-cut-bottom-vertical-cut
   straight-neck-top-flat-hooked-bottom-corner-hooked
   straight-neck-top-flat-hooked-bottom-diagonal-cut
-  straight-neck-top-flat-hooked-bottom-flat-hooked
   straight-neck-top-flat-hooked-bottom-inward-serifed
   straight-neck-top-flat-hooked-bottom-rounded
   straight-neck-top-flat-hooked-bottom-serifed
@@ -12737,7 +12610,6 @@
   straight-neck-top-inward-serifed-bottom-corner-hooked
   straight-neck-top-inward-serifed-bottom-diagonal-cut
   straight-neck-top-inward-serifed-bottom-flat-hooked
-  straight-neck-top-inward-serifed-bottom-inward-serifed
   straight-neck-top-inward-serifed-bottom-rounded
   straight-neck-top-inward-serifed-bottom-serifed
   straight-neck-top-inward-serifed-bottom-vertical-cut
@@ -12745,7 +12617,6 @@
   straight-neck-top-rounded-bottom-diagonal-cut
   straight-neck-top-rounded-bottom-flat-hooked
   straight-neck-top-rounded-bottom-inward-serifed
-  straight-neck-top-rounded-bottom-rounded
   straight-neck-top-rounded-bottom-serifed
   straight-neck-top-rounded-bottom-vertical-cut
   straight-neck-top-serifed-bottom-corner-hooked
@@ -12753,7 +12624,6 @@
   straight-neck-top-serifed-bottom-flat-hooked
   straight-neck-top-serifed-bottom-inward-serifed
   straight-neck-top-serifed-bottom-rounded
-  straight-neck-top-serifed-bottom-serifed
   straight-neck-top-serifed-bottom-vertical-cut
   straight-neck-top-vertical-cut-bottom-corner-hooked
   straight-neck-top-vertical-cut-bottom-diagonal-cut
@@ -12761,8 +12631,7 @@
   straight-neck-top-vertical-cut-bottom-inward-serifed
   straight-neck-top-vertical-cut-bottom-rounded
   straight-neck-top-vertical-cut-bottom-serifed
-  straight-neck-top-vertical-cut-bottom-vertical-cut
-  top-corner-hooked-bottom-corner-hooked
+  straight-neck-vertical-cut
   top-corner-hooked-bottom-diagonal-cut
   top-corner-hooked-bottom-flat-hooked
   top-corner-hooked-bottom-inward-serifed
@@ -12770,7 +12639,6 @@
   top-corner-hooked-bottom-serifed
   top-corner-hooked-bottom-vertical-cut
   top-diagonal-cut-bottom-corner-hooked
-  top-diagonal-cut-bottom-diagonal-cut
   top-diagonal-cut-bottom-flat-hooked
   top-diagonal-cut-bottom-inward-serifed
   top-diagonal-cut-bottom-rounded
@@ -12778,7 +12646,6 @@
   top-diagonal-cut-bottom-vertical-cut
   top-flat-hooked-bottom-corner-hooked
   top-flat-hooked-bottom-diagonal-cut
-  top-flat-hooked-bottom-flat-hooked
   top-flat-hooked-bottom-inward-serifed
   top-flat-hooked-bottom-rounded
   top-flat-hooked-bottom-serifed
@@ -12786,7 +12653,6 @@
   top-inward-serifed-bottom-corner-hooked
   top-inward-serifed-bottom-diagonal-cut
   top-inward-serifed-bottom-flat-hooked
-  top-inward-serifed-bottom-inward-serifed
   top-inward-serifed-bottom-rounded
   top-inward-serifed-bottom-serifed
   top-inward-serifed-bottom-vertical-cut
@@ -12794,7 +12660,6 @@
   top-rounded-bottom-diagonal-cut
   top-rounded-bottom-flat-hooked
   top-rounded-bottom-inward-serifed
-  top-rounded-bottom-rounded
   top-rounded-bottom-serifed
   top-rounded-bottom-vertical-cut
   top-serifed-bottom-corner-hooked
@@ -12802,7 +12667,6 @@
   top-serifed-bottom-flat-hooked
   top-serifed-bottom-inward-serifed
   top-serifed-bottom-rounded
-  top-serifed-bottom-serifed
   top-serifed-bottom-vertical-cut
   top-vertical-cut-bottom-corner-hooked
   top-vertical-cut-bottom-diagonal-cut
@@ -12810,13 +12674,7 @@
   top-vertical-cut-bottom-inward-serifed
   top-vertical-cut-bottom-rounded
   top-vertical-cut-bottom-serifed
-  top-vertical-cut-bottom-vertical-cut
-  unilateral-inward-serifed
-  unilateral-inward-serifed-corner-hooked
-  unilateral-inward-serifed-flat-hooked
-  unilateral-serifed
-  unilateral-serifed-corner-hooked
-  unilateral-serifed-flat-hooked
+  vertical-cut
 
 [section] tag=VXAS sampler="§"
   corner-hooked
@@ -13525,6 +13383,11 @@
   casual-serifless
   casual-top-left-serifed
   casual-top-right-motion-serifed
+  casual-touching-bilateral-motion-serifed
+  casual-touching-motion-serifed
+  casual-touching-serifed
+  casual-touching-serifless
+  casual-touching-top-right-motion-serifed
   casual-turn-bilateral-motion-serifed
   casual-turn-motion-serifed
   casual-turn-serifed
