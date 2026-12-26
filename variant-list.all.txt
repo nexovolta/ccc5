@@ -6644,75 +6644,147 @@
   triangular-tailed-serifless
 
 [cyrl-em] tag=VXCA sampler="м"
+  almost-flat-bottom-leftward-tailed-motion-serifed
+  almost-flat-bottom-leftward-tailed-serifed
+  almost-flat-bottom-leftward-tailed-serifless
   almost-flat-bottom-motion-serifed
   almost-flat-bottom-serifed
   almost-flat-bottom-serifless
+  almost-flat-bottom-tailed-leftward-tailed-motion-serifed
+  almost-flat-bottom-tailed-leftward-tailed-serifed
+  almost-flat-bottom-tailed-leftward-tailed-serifless
   almost-flat-bottom-tailed-motion-serifed
   almost-flat-bottom-tailed-serifed
   almost-flat-bottom-tailed-serifless
+  flat-bottom-leftward-tailed-motion-serifed
+  flat-bottom-leftward-tailed-serifed
+  flat-bottom-leftward-tailed-serifless
   flat-bottom-motion-serifed
   flat-bottom-serifed
   flat-bottom-serifless
+  flat-bottom-tailed-leftward-tailed-motion-serifed
+  flat-bottom-tailed-leftward-tailed-serifed
+  flat-bottom-tailed-leftward-tailed-serifless
   flat-bottom-tailed-motion-serifed
   flat-bottom-tailed-serifed
   flat-bottom-tailed-serifless
+  hanging-leftward-tailed-motion-serifed
+  hanging-leftward-tailed-serifed
+  hanging-leftward-tailed-serifless
   hanging-motion-serifed
   hanging-serifed
   hanging-serifless
+  hanging-tailed-leftward-tailed-motion-serifed
+  hanging-tailed-leftward-tailed-serifed
+  hanging-tailed-leftward-tailed-serifless
   hanging-tailed-motion-serifed
   hanging-tailed-serifed
   hanging-tailed-serifless
+  slanted-sides-almost-flat-bottom-leftward-tailed-motion-serifed
+  slanted-sides-almost-flat-bottom-leftward-tailed-serifed
+  slanted-sides-almost-flat-bottom-leftward-tailed-serifless
   slanted-sides-almost-flat-bottom-motion-serifed
   slanted-sides-almost-flat-bottom-serifed
   slanted-sides-almost-flat-bottom-serifless
+  slanted-sides-flat-bottom-leftward-tailed-motion-serifed
+  slanted-sides-flat-bottom-leftward-tailed-serifed
+  slanted-sides-flat-bottom-leftward-tailed-serifless
   slanted-sides-flat-bottom-motion-serifed
   slanted-sides-flat-bottom-serifed
   slanted-sides-flat-bottom-serifless
+  slanted-sides-hanging-leftward-tailed-motion-serifed
+  slanted-sides-hanging-leftward-tailed-serifed
+  slanted-sides-hanging-leftward-tailed-serifless
   slanted-sides-hanging-motion-serifed
   slanted-sides-hanging-serifed
   slanted-sides-hanging-serifless
+  slanted-sides-vertical-middle-almost-flat-bottom-leftward-tailed-motion-serifed
+  slanted-sides-vertical-middle-almost-flat-bottom-leftward-tailed-serifed
+  slanted-sides-vertical-middle-almost-flat-bottom-leftward-tailed-serifless
   slanted-sides-vertical-middle-almost-flat-bottom-motion-serifed
   slanted-sides-vertical-middle-almost-flat-bottom-serifed
   slanted-sides-vertical-middle-almost-flat-bottom-serifless
+  slanted-sides-vertical-middle-flat-bottom-leftward-tailed-motion-serifed
+  slanted-sides-vertical-middle-flat-bottom-leftward-tailed-serifed
+  slanted-sides-vertical-middle-flat-bottom-leftward-tailed-serifless
   slanted-sides-vertical-middle-flat-bottom-motion-serifed
   slanted-sides-vertical-middle-flat-bottom-serifed
   slanted-sides-vertical-middle-flat-bottom-serifless
+  slanted-sides-vertical-middle-hanging-leftward-tailed-motion-serifed
+  slanted-sides-vertical-middle-hanging-leftward-tailed-serifed
+  slanted-sides-vertical-middle-hanging-leftward-tailed-serifless
   slanted-sides-vertical-middle-hanging-motion-serifed
   slanted-sides-vertical-middle-hanging-serifed
   slanted-sides-vertical-middle-hanging-serifless
+  slanted-sides-yshaped-almost-flat-leftward-tailed-motion-serifed
+  slanted-sides-yshaped-almost-flat-leftward-tailed-serifed
+  slanted-sides-yshaped-almost-flat-leftward-tailed-serifless
   slanted-sides-yshaped-almost-flat-motion-serifed
   slanted-sides-yshaped-almost-flat-serifed
   slanted-sides-yshaped-almost-flat-serifless
+  slanted-sides-yshaped-leftward-tailed-motion-serifed
+  slanted-sides-yshaped-leftward-tailed-serifed
+  slanted-sides-yshaped-leftward-tailed-serifless
   slanted-sides-yshaped-motion-serifed
   slanted-sides-yshaped-serifed
   slanted-sides-yshaped-serifless
+  vertical-middle-almost-flat-bottom-leftward-tailed-motion-serifed
+  vertical-middle-almost-flat-bottom-leftward-tailed-serifed
+  vertical-middle-almost-flat-bottom-leftward-tailed-serifless
   vertical-middle-almost-flat-bottom-motion-serifed
   vertical-middle-almost-flat-bottom-serifed
   vertical-middle-almost-flat-bottom-serifless
+  vertical-middle-almost-flat-bottom-tailed-leftward-tailed-motion-serifed
+  vertical-middle-almost-flat-bottom-tailed-leftward-tailed-serifed
+  vertical-middle-almost-flat-bottom-tailed-leftward-tailed-serifless
   vertical-middle-almost-flat-bottom-tailed-motion-serifed
   vertical-middle-almost-flat-bottom-tailed-serifed
   vertical-middle-almost-flat-bottom-tailed-serifless
+  vertical-middle-flat-bottom-leftward-tailed-motion-serifed
+  vertical-middle-flat-bottom-leftward-tailed-serifed
+  vertical-middle-flat-bottom-leftward-tailed-serifless
   vertical-middle-flat-bottom-motion-serifed
   vertical-middle-flat-bottom-serifed
   vertical-middle-flat-bottom-serifless
+  vertical-middle-flat-bottom-tailed-leftward-tailed-motion-serifed
+  vertical-middle-flat-bottom-tailed-leftward-tailed-serifed
+  vertical-middle-flat-bottom-tailed-leftward-tailed-serifless
   vertical-middle-flat-bottom-tailed-motion-serifed
   vertical-middle-flat-bottom-tailed-serifed
   vertical-middle-flat-bottom-tailed-serifless
+  vertical-middle-hanging-leftward-tailed-motion-serifed
+  vertical-middle-hanging-leftward-tailed-serifed
+  vertical-middle-hanging-leftward-tailed-serifless
   vertical-middle-hanging-motion-serifed
   vertical-middle-hanging-serifed
   vertical-middle-hanging-serifless
+  vertical-middle-hanging-tailed-leftward-tailed-motion-serifed
+  vertical-middle-hanging-tailed-leftward-tailed-serifed
+  vertical-middle-hanging-tailed-leftward-tailed-serifless
   vertical-middle-hanging-tailed-motion-serifed
   vertical-middle-hanging-tailed-serifed
   vertical-middle-hanging-tailed-serifless
+  yshaped-almost-flat-leftward-tailed-motion-serifed
+  yshaped-almost-flat-leftward-tailed-serifed
+  yshaped-almost-flat-leftward-tailed-serifless
   yshaped-almost-flat-motion-serifed
   yshaped-almost-flat-serifed
   yshaped-almost-flat-serifless
+  yshaped-almost-flat-tailed-leftward-tailed-motion-serifed
+  yshaped-almost-flat-tailed-leftward-tailed-serifed
+  yshaped-almost-flat-tailed-leftward-tailed-serifless
   yshaped-almost-flat-tailed-motion-serifed
   yshaped-almost-flat-tailed-serifed
   yshaped-almost-flat-tailed-serifless
+  yshaped-leftward-tailed-motion-serifed
+  yshaped-leftward-tailed-serifed
+  yshaped-leftward-tailed-serifless
   yshaped-motion-serifed
   yshaped-serifed
   yshaped-serifless
+  yshaped-tailed-leftward-tailed-motion-serifed
+  yshaped-tailed-leftward-tailed-serifed
+  yshaped-tailed-leftward-tailed-serifless
   yshaped-tailed-motion-serifed
   yshaped-tailed-serifed
   yshaped-tailed-serifless
