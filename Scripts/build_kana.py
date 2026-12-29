@@ -247,6 +247,7 @@ MKANA_OVERRIDE_CHARS: frozenset[str] = frozenset(
         "な",
         "に",
         "こ",
+        "り",
         "ゑ",
         "く",
         "へ",

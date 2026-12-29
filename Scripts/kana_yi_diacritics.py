@@ -81,7 +81,8 @@ KANA_SLOT_DIRS: Dict[str, Tuple[float, float]] = {
     "bl": (-_INV_SQRT2, -_INV_SQRT2),
 }
 
-# Primary marks for contour-based gap / extent (Japanese voicing).
+# Preferred contours for Japanese voicing-mark spacing, not an inventory
+# filter; Kana and Yi use the Unicode 18 inventory from the shared mark loader.
 _KANA_DAKUTEN_MARK_CPS: Tuple[int, ...] = (
     0x3099,
     0x309A,

@@ -9,11 +9,14 @@ from fontTools.pens.ttGlyphPen import TTGlyphPen
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from hangul_diacritics import (
+    CGJ_CP,
     combining_mark_codepoints_from_font,
     dakuten_mark_label,
     iter_dakuten_codepoints,
     load_dakuten_marks,
+    load_dakuten_marks_from_stack,
 )
+from kana_yi_diacritics import kana_representative_mark_points
 
 
 class Unicode18MarksTest(unittest.TestCase):
@@ -72,8 +75,12 @@ class Unicode18MarksTest(unittest.TestCase):
             builder.save(path)
             self.assertEqual(combining_mark_codepoints_from_font(path), [0x1ADE])
             cps, glyphs = load_dakuten_marks(path, 1000)
+            stack_cps, stack_glyphs = load_dakuten_marks_from_stack([path], 1000)
         self.assertEqual(cps, [0x1ADE])
         self.assertEqual(set(glyphs), {0x1ADE})
+        self.assertEqual(stack_cps, [CGJ_CP, 0x1ADE])
+        self.assertEqual(set(stack_glyphs), {CGJ_CP, 0x1ADE})
+        self.assertTrue(kana_representative_mark_points(stack_glyphs))
 
 
 if __name__ == "__main__":
