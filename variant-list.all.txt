@@ -2969,21 +2969,39 @@
   almost-flat-bottom-motion-serifed
   almost-flat-bottom-serifed
   almost-flat-bottom-serifless
+  asymmetric-motion-serifed
+  asymmetric-serifed
+  asymmetric-serifless
+  double-v-motion-serifed
+  double-v-serifed
+  double-v-serifless
   flat-bottom-motion-serifed
   flat-bottom-serifed
   flat-bottom-serifless
   hanging-motion-serifed
   hanging-serifed
   hanging-serifless
+  reverse-asymmetric-motion-serifed
+  reverse-asymmetric-serifed
+  reverse-asymmetric-serifless
   slanted-sides-almost-flat-bottom-motion-serifed
   slanted-sides-almost-flat-bottom-serifed
   slanted-sides-almost-flat-bottom-serifless
+  slanted-sides-asymmetric-motion-serifed
+  slanted-sides-asymmetric-serifed
+  slanted-sides-asymmetric-serifless
+  slanted-sides-double-v-motion-serifed
+  slanted-sides-double-v-serifed
+  slanted-sides-double-v-serifless
   slanted-sides-flat-bottom-motion-serifed
   slanted-sides-flat-bottom-serifed
   slanted-sides-flat-bottom-serifless
   slanted-sides-hanging-motion-serifed
   slanted-sides-hanging-serifed
   slanted-sides-hanging-serifless
+  slanted-sides-reverse-asymmetric-motion-serifed
+  slanted-sides-reverse-asymmetric-serifed
+  slanted-sides-reverse-asymmetric-serifless
   slanted-sides-vertical-middle-almost-flat-bottom-motion-serifed
   slanted-sides-vertical-middle-almost-flat-bottom-serifed
   slanted-sides-vertical-middle-almost-flat-bottom-serifless
@@ -6656,6 +6674,30 @@
   almost-flat-bottom-tailed-motion-serifed
   almost-flat-bottom-tailed-serifed
   almost-flat-bottom-tailed-serifless
+  asymmetric-leftward-tailed-motion-serifed
+  asymmetric-leftward-tailed-serifed
+  asymmetric-leftward-tailed-serifless
+  asymmetric-motion-serifed
+  asymmetric-serifed
+  asymmetric-serifless
+  asymmetric-tailed-leftward-tailed-motion-serifed
+  asymmetric-tailed-leftward-tailed-serifed
+  asymmetric-tailed-leftward-tailed-serifless
+  asymmetric-tailed-motion-serifed
+  asymmetric-tailed-serifed
+  asymmetric-tailed-serifless
+  double-v-leftward-tailed-motion-serifed
+  double-v-leftward-tailed-serifed
+  double-v-leftward-tailed-serifless
+  double-v-motion-serifed
+  double-v-serifed
+  double-v-serifless
+  double-v-tailed-leftward-tailed-motion-serifed
+  double-v-tailed-leftward-tailed-serifed
+  double-v-tailed-leftward-tailed-serifless
+  double-v-tailed-motion-serifed
+  double-v-tailed-serifed
+  double-v-tailed-serifless
   flat-bottom-leftward-tailed-motion-serifed
   flat-bottom-leftward-tailed-serifed
   flat-bottom-leftward-tailed-serifless
@@ -6680,12 +6722,36 @@
   hanging-tailed-motion-serifed
   hanging-tailed-serifed
   hanging-tailed-serifless
+  reverse-asymmetric-leftward-tailed-motion-serifed
+  reverse-asymmetric-leftward-tailed-serifed
+  reverse-asymmetric-leftward-tailed-serifless
+  reverse-asymmetric-motion-serifed
+  reverse-asymmetric-serifed
+  reverse-asymmetric-serifless
+  reverse-asymmetric-tailed-leftward-tailed-motion-serifed
+  reverse-asymmetric-tailed-leftward-tailed-serifed
+  reverse-asymmetric-tailed-leftward-tailed-serifless
+  reverse-asymmetric-tailed-motion-serifed
+  reverse-asymmetric-tailed-serifed
+  reverse-asymmetric-tailed-serifless
   slanted-sides-almost-flat-bottom-leftward-tailed-motion-serifed
   slanted-sides-almost-flat-bottom-leftward-tailed-serifed
   slanted-sides-almost-flat-bottom-leftward-tailed-serifless
   slanted-sides-almost-flat-bottom-motion-serifed
   slanted-sides-almost-flat-bottom-serifed
   slanted-sides-almost-flat-bottom-serifless
+  slanted-sides-asymmetric-leftward-tailed-motion-serifed
+  slanted-sides-asymmetric-leftward-tailed-serifed
+  slanted-sides-asymmetric-leftward-tailed-serifless
+  slanted-sides-asymmetric-motion-serifed
+  slanted-sides-asymmetric-serifed
+  slanted-sides-asymmetric-serifless
+  slanted-sides-double-v-leftward-tailed-motion-serifed
+  slanted-sides-double-v-leftward-tailed-serifed
+  slanted-sides-double-v-leftward-tailed-serifless
+  slanted-sides-double-v-motion-serifed
+  slanted-sides-double-v-serifed
+  slanted-sides-double-v-serifless
   slanted-sides-flat-bottom-leftward-tailed-motion-serifed
   slanted-sides-flat-bottom-leftward-tailed-serifed
   slanted-sides-flat-bottom-leftward-tailed-serifless
@@ -6698,6 +6764,12 @@
   slanted-sides-hanging-motion-serifed
   slanted-sides-hanging-serifed
   slanted-sides-hanging-serifless
+  slanted-sides-reverse-asymmetric-leftward-tailed-motion-serifed
+  slanted-sides-reverse-asymmetric-leftward-tailed-serifed
+  slanted-sides-reverse-asymmetric-leftward-tailed-serifless
+  slanted-sides-reverse-asymmetric-motion-serifed
+  slanted-sides-reverse-asymmetric-serifed
+  slanted-sides-reverse-asymmetric-serifless
   slanted-sides-vertical-middle-almost-flat-bottom-leftward-tailed-motion-serifed
   slanted-sides-vertical-middle-almost-flat-bottom-leftward-tailed-serifed
   slanted-sides-vertical-middle-almost-flat-bottom-leftward-tailed-serifless
@@ -7607,11 +7679,23 @@
   top-right-motion-serifed
 
 [cyrl-u] tag=VXCQ sampler="у"
+  casual-bilateral-motion-serifed
+  casual-motion-serifed
+  casual-serifed
+  casual-serifless
+  casual-top-left-serifed
+  casual-top-right-motion-serifed
   casual-touching-bilateral-motion-serifed
   casual-touching-motion-serifed
   casual-touching-serifed
   casual-touching-serifless
   casual-touching-top-right-motion-serifed
+  casual-turn-bilateral-motion-serifed
+  casual-turn-motion-serifed
+  casual-turn-serifed
+  casual-turn-serifless
+  casual-turn-top-left-serifed
+  casual-turn-top-right-motion-serifed
   curly-bilateral-motion-serifed
   curly-motion-serifed
   curly-serifed
@@ -9063,9 +9147,9 @@
   round
   square
 
-[diacritic-line] tag= sampler="áâàǎ"
-  diagonal-terminal
-  horizontal-terminal
+[diacritic-line] tag= sampler="áâàǎã"
+  compact
+  legacy
 
 [digit-form] tag= sampler=""
   lining
@@ -12974,6 +13058,12 @@
   hookless-asymmetric-shorter-neck
   hookless-short-neck
   hookless-shorter-neck
+  hooky
+  hooky-asymmetric
+  hooky-asymmetric-short-neck
+  hooky-asymmetric-shorter-neck
+  hooky-short-neck
+  hooky-shorter-neck
   narrow-bent-hook
   narrow-bent-hook-asymmetric
   narrow-bent-hook-asymmetric-short-neck
